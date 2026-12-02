@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-02",
+  "resources": [
+    {
+      "name": "OpenAlex",
+      "group": "data",
+      "url": "https://openalex.org/",
+      "docs_url": "https://help.openalex.org/",
+      "description_en": "Linking works, authors, institutions and topics for bibliometric research.",
+      "description_zh": "连接论文、作者、机构和主题，支持科学计量分析。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://help.openalex.org/",
+        "https://arxiv.org/abs/2205.01833"
+      ]
+    },
+    {
+      "name": "Semantic Scholar / S2ORC",
+      "group": "data",
+      "url": "https://github.com/allenai/s2orc",
+      "docs_url": "https://api.semanticscholar.org/api-docs/datasets",
+      "description_en": "Scholarly metadata, paper relationships and structured full text; current distribution is described through the Semantic Scholar datasets service.",
+      "description_zh": "获取学术元数据、论文关系和结构化全文；当前分发方式见 Semantic Scholar 数据服务说明。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://aclanthology.org/2020.acl-main.447/",
+        "https://api.semanticscholar.org/api-docs/datasets"
+      ]
+    },
+    {
+      "name": "SciSciNet",
+      "group": "data",
+      "url": "https://doi.org/10.6084/m9.figshare.c.6076908.v1",
+      "docs_url": "https://www.nature.com/articles/s41597-023-02198-9",
+      "description_en": "Linking publications to funding and downstream uses, with documented bibliometric measures.",
+      "description_zh": "连接科研论文、资助和后续应用，并提供有文档说明的计量指标。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://doi.org/10.6084/m9.figshare.c.6076908.v1"
+      ]
+    },
+    {
+      "name": "Crossref",
+      "group": "data",
+      "url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+      "docs_url": null,
+      "description_en": "Checking DOI metadata, publication dates, references and post-publication updates.",
+      "description_zh": "核对 DOI 元数据、发表日期、参考文献和发表后更新。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://www.crossref.org/documentation/retrieve-metadata/rest-api/"
+      ]
+    },
+    {
+      "name": "OpenCitations",
+      "group": "data",
+      "url": "https://opencitations.net/",
+      "docs_url": null,
+      "description_en": "Building and analysing citation networks from openly available citation metadata.",
+      "description_zh": "利用开放引文元数据构建和分析引文网络。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://opencitations.net/"
+      ]
+    },
+    {
+      "name": "OpenReview",
+      "group": "data",
+      "url": "https://openreview.net/",
+      "docs_url": "https://docs.openreview.net/",
+      "description_en": "Studying submissions, reviews and discussions where a venue makes them public; availability differs across venues.",
+      "description_zh": "研究各会议公开的投稿、评审与讨论；不同会议的开放范围有所不同。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://openreview.net/"
+      ]
+    },
+    {
+      "name": "PeerRead",
+      "group": "benchmarks",
+      "url": "https://github.com/allenai/PeerRead",
+      "docs_url": "https://aclanthology.org/N18-1149/",
+      "description_en": "Paper drafts, reviews and decisions for computational studies of peer review.",
+      "description_zh": "用于计算同行评审研究的论文初稿、评审意见和决定。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://aclanthology.org/N18-1149/",
+        "https://github.com/allenai/PeerRead"
+      ]
+    },
+    {
+      "name": "NLPeer",
+      "group": "benchmarks",
+      "url": "https://github.com/UKPLab/nlpeer",
+      "docs_url": "https://aclanthology.org/2023.acl-long.277/",
+      "description_en": "Structured papers, reviews and annotations assembled across several publication venues.",
+      "description_zh": "整合多个发表渠道的结构化论文、评审与标注。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://aclanthology.org/2023.acl-long.277/",
+        "https://github.com/UKPLab/nlpeer"
+      ]
+    },
+    {
+      "name": "NovBench",
+      "group": "benchmarks",
+      "url": "https://github.com/njust-winchy/llm4novelty",
+      "docs_url": "https://aclanthology.org/2026.findings-acl.1607/",
+      "description_en": "Evaluating the quality of novelty assessments against expert review evidence.",
+      "description_zh": "参照专家评审证据，评价模型生成的新颖性意见。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://aclanthology.org/2026.findings-acl.1607/",
+        "https://github.com/njust-winchy/llm4novelty"
+      ]
+    },
+    {
+      "name": "RINoBench",
+      "group": "benchmarks",
+      "url": "https://github.com/TimSchopf/RINoBench",
+      "docs_url": "https://aclanthology.org/2026.lrec-1.370/",
+      "description_en": "Expert judgments of research ideas for testing novelty scores and explanations.",
+      "description_zh": "提供研究想法的专家判断，用于测试新颖性评分与解释。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://aclanthology.org/2026.lrec-1.370/",
+        "https://arxiv.org/abs/2603.10303"
+      ]
+    },
+    {
+      "name": "SciTaste-Bench",
+      "group": "benchmarks",
+      "url": "https://huggingface.co/datasets/skylenage/SciTaste-benchmark",
+      "docs_url": "https://arxiv.org/abs/2610.28653",
+      "description_en": "Research-value judgments with bibliometric proxy labels; independent expert labels are not provided.",
+      "description_zh": "使用科学计量代理标签检验研究价值判断，尚未提供独立专家标签。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://arxiv.org/abs/2610.28653",
+        "https://arxiv.org/html/2610.28653v1",
+        "https://huggingface.co/datasets/skylenage/SciTaste-benchmark"
+      ]
+    },
+    {
+      "name": "SciCite",
+      "group": "benchmarks",
+      "url": "https://github.com/allenai/scicite",
+      "docs_url": "https://aclanthology.org/N19-1361/",
+      "description_en": "Classifying citation statements as background, method use or results comparison.",
+      "description_zh": "识别引文在提供背景、使用方法或比较结果中的作用。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://aclanthology.org/N19-1361/"
+      ]
+    },
+    {
+      "name": "SciREX",
+      "group": "benchmarks",
+      "url": "https://github.com/allenai/SciREX",
+      "docs_url": "https://aclanthology.org/2020.acl-main.670/",
+      "description_en": "Extracting scientific entities and relations from complete research papers.",
+      "description_zh": "从完整论文中提取科学实体及其关系。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://aclanthology.org/2020.acl-main.670/"
+      ]
+    },
+    {
+      "name": "ClaimFlow",
+      "group": "benchmarks",
+      "url": "https://github.com/UKPLab/emnlp2026-claim-flow",
+      "docs_url": "https://aclanthology.org/2026.emnlp-main.67/",
+      "description_en": "Studying relationships between scientific claims across citing and cited NLP papers; the project is under development.",
+      "description_zh": "研究 NLP 论文之间科学论断的联系；项目仍在开发中。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://aclanthology.org/2026.emnlp-main.67/"
+      ]
+    },
+    {
+      "name": "PaperBench",
+      "group": "benchmarks",
+      "url": "https://github.com/openai/preparedness",
+      "docs_url": "https://proceedings.mlr.press/v267/starace25a.html",
+      "description_en": "Assessing whether agents can reproduce machine-learning research from papers and detailed rubrics.",
+      "description_zh": "依据论文与细化标准，评估智能体复现机器学习研究的能力。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://proceedings.mlr.press/v267/starace25a.html",
+        "https://openai.com/index/paperbench/"
+      ]
+    },
+    {
+      "name": "ScienceAgentBench",
+      "group": "benchmarks",
+      "url": "https://github.com/OSU-NLP-Group/ScienceAgentBench",
+      "docs_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/f12b4df26344f3be803c06b555252efe-Abstract-Conference.html",
+      "description_en": "Testing scientific data-analysis programs; check the release version when comparing scores.",
+      "description_zh": "测试科学数据分析程序；比较分数时需区分基准版本。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2025/hash/f12b4df26344f3be803c06b555252efe-Abstract-Conference.html",
+        "https://github.com/OSU-NLP-Group/ScienceAgentBench"
+      ]
+    },
+    {
+      "name": "DiscoveryBench",
+      "group": "benchmarks",
+      "url": "https://github.com/allenai/discoverybench",
+      "docs_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/0d70af566e69f1dfb687791ecf955e28-Abstract-Conference.html",
+      "description_en": "Evaluating data-driven hypothesis discovery and supporting analytical evidence.",
+      "description_zh": "评价从数据中形成科学假设及提供分析证据的能力。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2025/hash/0d70af566e69f1dfb687791ecf955e28-Abstract-Conference.html"
+      ]
+    },
+    {
+      "name": "AstaBench",
+      "group": "benchmarks",
+      "url": "https://github.com/allenai/asta-bench",
+      "docs_url": "https://arxiv.org/abs/2510.21652",
+      "description_en": "Running a shared suite of scientific research tasks for agent evaluation.",
+      "description_zh": "利用统一的科学研究任务套件评估智能体。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://arxiv.org/abs/2510.21652",
+        "https://allenai.org/asta/bench",
+        "https://github.com/allenai/asta-bench"
+      ]
+    },
+    {
+      "name": "ScholarQABench",
+      "group": "benchmarks",
+      "url": "https://github.com/AkariAsai/ScholarQABench/tree/main/data",
+      "docs_url": "https://www.nature.com/articles/s41586-025-10072-4",
+      "description_en": "Evaluating scientific literature synthesis and the evidence cited in answers.",
+      "description_zh": "评估科学文献综合及回答所引用的证据。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://www.nature.com/articles/s41586-025-10072-4",
+        "https://doi.org/10.1038/s41586-025-10072-4"
+      ]
+    },
+    {
+      "name": "SciSciGPT",
+      "group": "tools",
+      "url": "https://github.com/Northwestern-CSSI/SciSciGPT",
+      "docs_url": "https://www.nature.com/articles/s43588-025-00906-6",
+      "description_en": "An open assistant for literature, data and analysis workflows in science-of-science research.",
+      "description_zh": "面向科学学文献、数据和分析工作流的开放助手。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://github.com/Northwestern-CSSI/SciSciGPT"
+      ]
+    },
+    {
+      "name": "SPECTER2",
+      "group": "tools",
+      "url": "https://huggingface.co/allenai/specter2",
+      "docs_url": "https://aclanthology.org/2023.emnlp-main.338/",
+      "description_en": "Scientific paper embeddings with task-specific adapters for retrieval and analysis.",
+      "description_zh": "通过任务适配器生成科学论文表征，用于检索和分析。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://huggingface.co/allenai/specter2"
+      ]
+    },
+    {
+      "name": "GROBID",
+      "group": "tools",
+      "url": "https://github.com/kermitt2/grobid",
+      "docs_url": "https://grobid.readthedocs.io/en/latest/",
+      "description_en": "Extracting structured text, metadata and bibliographic references from scholarly PDFs.",
+      "description_zh": "从学术 PDF 中提取结构化文本、元数据和参考文献。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://github.com/kermitt2/grobid"
+      ]
+    }
+  ]
+}
