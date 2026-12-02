@@ -5,7 +5,7 @@
 
 <h1>Awesome AI Metascience</h1>
 
-**How is AI changing science? Can it understand, measure and evaluate scientific contributions?**
+**A curated collection of papers, datasets, benchmarks and tools at the intersection of AI and metascience.**
 
 **English** · [简体中文](README.zh-CN.md)
 
@@ -16,11 +16,11 @@
 
 </div>
 
-This collection starts with two questions: **How does AI change scientific work and the development of knowledge? Can AI understand, measure and evaluate scientific contributions?**
+Metascience studies how scientific knowledge is produced, shared and developed, and how research is organized and evaluated. AI offers new ways to study these processes while changing how research itself is done.
 
-It brings together research papers, reports, datasets, benchmarks and tools from metascience, scientometrics and research on scientific AI. Work on research agents, scientific text analysis and research measurement provides the wider context. Each entry has a short note to help you decide what to read.
+This repository brings together research and resources on AI’s effects on science, AI-based evaluation of scientific contributions, scientific agents and their capabilities, and AI methods and data for metascience.
 
-Two companion catalogues are being developed. The initial collection is available in full on this page:
+**Related repositories**
 
 | Companion catalogue | Focus |
 | --- | --- |
@@ -30,7 +30,7 @@ Two companion catalogues are being developed. The initial collection is availabl
 <a id="updates"></a>
 ## Updates
 
-- **2026-12-02** — Initial bilingual collection: **149 publications** and **22 resource entries**.
+- **2026-12-02** — **149 publications** and **22 resource entries**.
 
 <a id="contents"></a>
 ## Contents
@@ -436,17 +436,9 @@ Direct entry points for research. Some resources accompany papers listed above a
 <a id="scope"></a>
 ## Scope
 
-We prioritize work that helps explain scientific behaviour, knowledge, evaluation and institutions, together with methods and resources for studying them. The scientific-agent section focuses on general research processes and capability evaluation; it is not a catalogue of every application model.
-
-A preprint and its published version normally share one entry, with the verified publication as the main reference. Notes are based on primary abstracts, papers or official reports. They distinguish associations from causal evidence, self-reported benefits from measured outcomes, and evaluation scores from scientific validity. Inclusion signals relevance, not endorsement of every conclusion.
-
-This is a broadly researched initial collection, with inevitable gaps, rather than an exhaustive systematic review. Source and version notes are retained in the [structured catalogue](data/papers.json); the search coverage is described in the [maintenance notes](CONTRIBUTING.md).
+The collection covers research on scientific practice, knowledge production, evaluation and institutions, together with methods, data and tools for studying them. Published versions are preferred when available.
 
 <a id="contributing"></a>
 ## Contributing
 
-Suggestions and corrections are welcome through an [issue](https://github.com/jennygogogo/Awesome-AI-Metascience/issues) or pull request. Include the primary link, publication status, a suggested section and a sentence or two explaining the connection to this collection. English and Chinese contributions are both welcome.
-
-The English and Chinese pages are generated from one catalogue. See [CONTRIBUTING.md](CONTRIBUTING.md) for the update process. Please cite the original sources when using the research listed here.
-
-The page structure takes inspiration from [Awesome DNA Foundation Models](https://github.com/QIANJINYDX/Awesome-DNA-Foundation-Models). Thanks to the researchers who make their papers, data and tools available.
+Additions and corrections are welcome through an [issue](https://github.com/jennygogogo/Awesome-AI-Metascience/issues) or pull request.

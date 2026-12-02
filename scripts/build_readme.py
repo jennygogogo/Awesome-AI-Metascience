@@ -118,7 +118,7 @@ def render(catalogue, resources, lang):
              '<div align="center">', '',
              '<img src="assets/logo.svg" alt="AI Metascience logo" width="128">', '',
              '<h1>Awesome AI Metascience</h1>', '',
-             '**AI 如何改变科学？它能否理解、测量和评价科学贡献？**' if zh else '**How is AI changing science? Can it understand, measure and evaluate scientific contributions?**', '',
+             '**汇集 AI × 科学学领域的论文、数据集、评测基准与工具。**' if zh else '**A curated collection of papers, datasets, benchmarks and tools at the intersection of AI and metascience.**', '',
              '[English](README.md) · **简体中文**' if zh else '**English** · [简体中文](README.zh-CN.md)', '',
              f'[![Publications](https://img.shields.io/badge/Publications-{len(papers)}-4338ca)](#contents)',
              f'[![Resources](https://img.shields.io/badge/Resources-{len(resources["resources"])}-0f766e)](#resources)',
@@ -126,18 +126,18 @@ def render(catalogue, resources, lang):
              '[![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)', '',
              '</div>', '']
     if zh:
-        lines += ['这个仓库关注 AI 与科学学交叉处的两个问题：**AI 的使用如何改变科研活动与科学发展？AI 能否理解、测量和评价科学贡献？**', '',
-                  '这里汇集相关论文、报告、数据集、评测基准与工具，也收录科研智能体、科学文本分析和科学学测量的代表性工作。每篇文献附有一句简介，方便读者找到值得进一步阅读的内容。', '',
-                  '两个专题仓库正在建设中，本页提供完整的首版目录：', '']
+        lines += ['科学学研究科学知识如何产生、传播和发展，以及科研活动如何组织和评价。AI 为研究这些问题提供了新的方法，也正在改变科学研究本身。', '',
+                  '本仓库收录 AI 与科学学交叉领域的文献和资源，涵盖 AI 对科研的影响、科学贡献的理解与评价、科研智能体及其能力评测，以及科学学研究中的 AI 方法与数据。', '',
+                  '**相关专题**', '']
     else:
-        lines += ['This collection starts with two questions: **How does AI change scientific work and the development of knowledge? Can AI understand, measure and evaluate scientific contributions?**', '',
-                  'It brings together research papers, reports, datasets, benchmarks and tools from metascience, scientometrics and research on scientific AI. Work on research agents, scientific text analysis and research measurement provides the wider context. Each entry has a short note to help you decide what to read.', '',
-                  'Two companion catalogues are being developed. The initial collection is available in full on this page:', '']
+        lines += ['Metascience studies how scientific knowledge is produced, shared and developed, and how research is organized and evaluated. AI offers new ways to study these processes while changing how research itself is done.', '',
+                  'This repository brings together research and resources on AI’s effects on science, AI-based evaluation of scientific contributions, scientific agents and their capabilities, and AI methods and data for metascience.', '',
+                  '**Related repositories**', '']
     lines += ['| ' + ('专题 | 主要问题 |' if zh else 'Companion catalogue | Focus |'), '| --- | --- |',
               '| [Awesome AI Impact on Science](https://github.com/jennygogogo/Awesome-AI-Impact-on-Science) | ' + ('AI 如何改变科研行为、知识生产和科学制度。' if zh else 'Changes in research practice, knowledge production and scientific institutions.') + ' |',
               '| [Awesome AI for Scientific Evaluation](https://github.com/jennygogogo/Awesome-AI-for-Scientific-Evaluation) | ' + ('AI 对科学贡献的理解、测量和评价能力。' if zh else 'AI’s ability to understand, measure and assess scientific contributions.') + ' |', '',
               '<a id="updates"></a>', '## ' + ('更新' if zh else 'Updates'), '',
-              f'- **{date}** — ' + (f'发布中英双语首版，收录 **{len(papers)} 篇文献**及 **{len(resources["resources"])} 个资源入口**。' if zh else f'Initial bilingual collection: **{len(papers)} publications** and **{len(resources["resources"])} resource entries**.'), '',
+              f'- **{date}** — ' + (f'收录 **{len(papers)} 篇文献**及 **{len(resources["resources"])} 个资源入口**。' if zh else f'**{len(papers)} publications** and **{len(resources["resources"])} resource entries**.'), '',
               '<a id="contents"></a>', '## ' + ('目录' if zh else 'Contents'), '',
               '| ' + ('方向 | 文献数 |' if zh else 'Research area | Publications |'), '| --- | ---: |']
     for key, section in SECTIONS.items():
@@ -195,22 +195,11 @@ def render(catalogue, resources, lang):
         lines += ['']
     lines += ['<a id="scope"></a>', '## ' + ('收录范围' if zh else 'Scope'), '']
     if zh:
-        lines += ['优先收录能够帮助理解科研行为、科学知识、评价与科研制度的研究，以及可用于这些问题的方法和资源。科研智能体只选择与通用科研过程或能力评测直接相关的工作；各学科应用模型不逐一罗列。', '',
-                  '同一研究的预印本与正式发表版本通常合并为一条，以已核实的正式版本为主。简介依据原论文摘要、正文或官方报告撰写；相关性、因果识别、自报收益和模型评测在表述上加以区分。收录表示与主题有关，并不代表认可所有结论。', '',
-                  '这是一次广泛检索形成的首版目录，仍会有遗漏，并非穷尽性的系统综述。核查来源和版本说明保留在[结构化目录](data/papers.json)中，检索范围见[维护说明](CONTRIBUTING.md)。', '']
+        lines += ['收录与科研过程、知识生产、科学评价和科研制度相关的研究，以及支持这些研究的方法、数据与工具。同一研究优先链接正式发表版本。', '']
     else:
-        lines += ['We prioritize work that helps explain scientific behaviour, knowledge, evaluation and institutions, together with methods and resources for studying them. The scientific-agent section focuses on general research processes and capability evaluation; it is not a catalogue of every application model.', '',
-                  'A preprint and its published version normally share one entry, with the verified publication as the main reference. Notes are based on primary abstracts, papers or official reports. They distinguish associations from causal evidence, self-reported benefits from measured outcomes, and evaluation scores from scientific validity. Inclusion signals relevance, not endorsement of every conclusion.', '',
-                  'This is a broadly researched initial collection, with inevitable gaps, rather than an exhaustive systematic review. Source and version notes are retained in the [structured catalogue](data/papers.json); the search coverage is described in the [maintenance notes](CONTRIBUTING.md).', '']
-    lines += ['<a id="contributing"></a>', '## ' + ('参与维护' if zh else 'Contributing'), '']
-    if zh:
-        lines += ['欢迎通过 [Issue](https://github.com/jennygogogo/Awesome-AI-Metascience/issues) 或 Pull Request 补充文献、纠正信息。请提供原文链接、发表状态、建议分类，以及一两句说明它与本仓库的关系。两种语言都可以。', '',
-                  '中英文页面使用同一份目录生成，更新方法见 [CONTRIBUTING.md](CONTRIBUTING.md)。引用具体研究时，请引用原始文献。', '',
-                  '页面组织参考了 [Awesome DNA Foundation Models](https://github.com/QIANJINYDX/Awesome-DNA-Foundation-Models)。感谢所有开放论文、数据和工具的研究者。', '']
-    else:
-        lines += ['Suggestions and corrections are welcome through an [issue](https://github.com/jennygogogo/Awesome-AI-Metascience/issues) or pull request. Include the primary link, publication status, a suggested section and a sentence or two explaining the connection to this collection. English and Chinese contributions are both welcome.', '',
-                  'The English and Chinese pages are generated from one catalogue. See [CONTRIBUTING.md](CONTRIBUTING.md) for the update process. Please cite the original sources when using the research listed here.', '',
-                  'The page structure takes inspiration from [Awesome DNA Foundation Models](https://github.com/QIANJINYDX/Awesome-DNA-Foundation-Models). Thanks to the researchers who make their papers, data and tools available.', '']
+        lines += ['The collection covers research on scientific practice, knowledge production, evaluation and institutions, together with methods, data and tools for studying them. Published versions are preferred when available.', '']
+    lines += ['<a id="contributing"></a>', '## ' + ('参与维护' if zh else 'Contributing'), '',
+              '欢迎通过 [Issue](https://github.com/jennygogogo/Awesome-AI-Metascience/issues) 或 Pull Request 补充文献、纠正信息。' if zh else 'Additions and corrections are welcome through an [issue](https://github.com/jennygogogo/Awesome-AI-Metascience/issues) or pull request.', '']
     return '\n'.join(lines)
 
 
