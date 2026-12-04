@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "scope": "AI and metascience: changes in science, assessment of scientific contributions, research capabilities, methods and selected foundations.",
   "counting": "Each publication is counted once. Known preprint/published versions are merged. Resource entries and reading-guide links do not create additional publications.",
   "verification": "Primary-source bibliographic and abstract/content checks, with per-record notes; not a claim of complete full-text reading, replication or exhaustive systematic coverage.",
@@ -68,7 +68,7 @@
       "category": "impact",
       "subcategory": "adoption",
       "summary_en": "Measures AI use and associated scientific benefits across disciplines, revealing gaps in expertise and uneven access to those benefits.",
-      "summary_zh": "测量不同学科的 AI 使用及其相关收益，并揭示技能供给与受益群体之间的不均衡。",
+      "summary_zh": "测量不同学科的 AI 使用及其相关收益，并揭示 AI 技能培养与科研应用的脱节，以及不同群体的获益差异。",
       "source_urls": [
         "https://www.nature.com/articles/s41562-024-02020-5",
         "https://kellogg-cssi.github.io/ai4science/"
@@ -1406,11 +1406,12 @@
       "summary_en": "Builds marketing and NLP novelty datasets and studies retrieval that matches research ideas rather than surface wording.",
       "summary_zh": "构建营销学和 NLP 新颖性数据集，探索按研究想法而非表面措辞检索相关工作。",
       "source_urls": [
-        "https://arxiv.org/abs/2505.24615"
+        "https://arxiv.org/abs/2505.24615",
+        "https://github.com/SenticNet/novelty-detection"
       ],
-      "verification_note": "arXiv abstract and submission metadata checked; no formal publication verified. Anonymous code URL omitted.",
-      "code_url": null,
-      "data_url": null,
+      "verification_note": "arXiv abstract and submission metadata checked; no formal publication verified. Anonymous code URL omitted. On 2026-12-02, the public SenticNet implementation was verified against its title and README; it provides code and datasets, superseding the earlier omitted anonymous URL. No formal venue verified.",
+      "code_url": "https://github.com/SenticNet/novelty-detection",
+      "data_url": "https://github.com/SenticNet/novelty-detection",
       "id": "p-harnessing-large-language-models-for-scientific-043582",
       "verified_on": "2026-12-02",
       "tags": [
@@ -1507,7 +1508,7 @@
       "category": "evaluation",
       "subcategory": "peer-review",
       "summary_en": "Distributes full papers across specialized agents and evaluates the specificity and usefulness of their feedback in a user study.",
-      "summary_zh": "将论文内容分配给不同专长的智能体，通过用户研究评估反馈的具体程度与帮助。",
+      "summary_zh": "将论文内容分配给不同专长的智能体，通过用户研究评估反馈的具体程度和实用性。",
       "source_urls": [
         "https://arxiv.org/abs/2401.04259",
         "https://github.com/allenai/marg-reviewer"
@@ -2534,24 +2535,25 @@
     },
     {
       "title": "The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas",
-      "year": 2025,
-      "venue": "arXiv",
-      "publication_type": "preprint",
-      "url": "https://arxiv.org/abs/2506.20803",
+      "year": 2026,
+      "venue": "ICLR",
+      "publication_type": "conference",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html",
       "doi": null,
       "arxiv_id": "2506.20803",
       "category": "capabilities",
       "subcategory": "ideas",
-      "summary_en": "Follows researchers implementing human- and LLM-generated ideas and finds that the initial novelty advantage of generated ideas weakens after execution.",
-      "summary_zh": "跟踪研究者实际实施人类和模型提出的想法，发现模型想法在构思阶段的新颖性优势在执行后减弱。",
+      "summary_en": "Randomly assigns research ideas to 43 expert researchers for implementation and blind evaluation, finding that the initial advantage of LLM-generated ideas diminishes after execution.",
+      "summary_zh": "将人类与 LLM 提出的研究想法随机分配给 43 名专家实施，再经盲评发现模型想法在构思阶段的优势在执行后减弱。",
       "source_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html",
         "https://arxiv.org/abs/2506.20803"
       ],
-      "verification_note": "Verified on 2026-12-02 against primary-source abstract and publication metadata. arXiv abstract and metadata checked; no subsequent formal publication was established in this search.",
+      "verification_note": "Official ICLR 2026 proceedings and author/title match confirmed on 2026-12-04; 2025 arXiv:2506.20803 retained as earlier version. Conference abstract reports randomized assignment of 43 expert researchers and blinded evaluations.",
       "code_url": null,
       "data_url": null,
       "id": "p-the-ideation-execution-gap-execution-outcomes-of-36204e",
-      "verified_on": "2026-12-02",
+      "verified_on": "2026-12-04",
       "tags": [
         "capabilities",
         "ideas"
@@ -3541,7 +3543,7 @@
       "category": "methods",
       "subcategory": "citations",
       "summary_en": "Describes a citation index that classifies statements as supporting, contrasting or mentioning earlier work.",
-      "summary_zh": "介绍结合引文语境和深度学习的索引，将引文区分为支持、对照或提及前人研究。",
+      "summary_zh": "介绍结合引文语境和深度学习的索引，区分引文是提供支持证据、相反证据，还是仅提及前人研究。",
       "source_urls": [
         "https://doi.org/10.1162/qss_a_00146"
       ],
@@ -3828,6 +3830,889 @@
       "tags": [
         "methods",
         "data"
+      ]
+    },
+    {
+      "title": "Artificial intelligence in academic research: Adoption, productivity, and skill perceptions",
+      "year": 2026,
+      "venue": "Technology in Society",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1016/j.techsoc.2026.103536",
+      "doi": "10.1016/j.techsoc.2026.103536",
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "adoption",
+      "summary_en": "Surveys 5,938 Italian academics about AI use across research stages, its association with productivity and perceived changes in research skills.",
+      "summary_zh": "调查 5,938 名意大利学者在不同科研阶段使用 AI 的情况，以及它与科研产出和技能变化感知之间的关系。",
+      "source_urls": [
+        "https://doi.org/10.1016/j.techsoc.2026.103536",
+        "https://www.sciencedirect.com/science/article/pii/S0160791X26003258",
+        "https://ifi.u-tokyo.ac.jp/en/news/14876/"
+      ],
+      "verification_note": "Publisher indexed abstract and author institution announcement checked. Survey associations and perceived skill effects are not causal estimates.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "tags": [
+        "impact",
+        "adoption",
+        "survey",
+        "skills"
+      ],
+      "id": "p-artificial-intelligence-in-academic-research-ado-43af14"
+    },
+    {
+      "title": "Generative AI adoption and scientific output: Quasi-experimental evidence on heterogeneous changes across 26 disciplines",
+      "year": 2026,
+      "venue": "Journal of Informetrics",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1016/j.joi.2026.101890",
+      "doi": "10.1016/j.joi.2026.101890",
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "productivity",
+      "summary_en": "Finds heterogeneous field-level publication changes after ChatGPT, with no significant pooled increase and sensitivity to how AI adoption is measured.",
+      "summary_zh": "比较 ChatGPT 发布后 26 个学科的论文产出变化，发现总体增幅不显著，不同学科的变化有所差异，估计结果也受 AI 采用测量方式影响。",
+      "source_urls": [
+        "https://doi.org/10.1016/j.joi.2026.101890",
+        "https://www.sciencedirect.com/science/article/pii/S1751157726001240"
+      ],
+      "verification_note": "Publisher indexed abstract, publication metadata and data availability checked: Journal of Informetrics 20(4), December 2026, 101890. The pooled estimate is statistically indistinguishable from zero; avoid presenting heterogeneous estimates as a universal productivity gain.",
+      "code_url": null,
+      "data_url": "https://doi.org/10.5281/zenodo.23478840",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "impact",
+        "productivity",
+        "quasi-experiment",
+        "measurement"
+      ],
+      "id": "p-generative-ai-adoption-and-scientific-output-qua-3a123a"
+    },
+    {
+      "title": "LLM-assisted writing and citation advantage: evidence from scientific publications before and after ChatGPT release",
+      "year": 2026,
+      "venue": "Scientometrics",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1007/s11192-026-05805-9",
+      "doi": "10.1007/s11192-026-05805-9",
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "publishing",
+      "summary_en": "Relates detected LLM-writing patterns to later citation counts and examines how AI-assisted presentation may affect bibliometric rewards.",
+      "summary_zh": "分析论文中检测到的 LLM 写作特征与后续被引次数的关系，考察 AI 辅助表达如何影响学术可见度与计量评价。",
+      "source_urls": [
+        "https://doi.org/10.1007/s11192-026-05805-9",
+        "https://link.springer.com/article/10.1007/s11192-026-05805-9"
+      ],
+      "verification_note": "Publisher indexed full text and abstract checked. The study uses detected writing signals, controls and counterfactual prediction; the summary deliberately describes an association rather than verified causal improvement in scientific quality.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "tags": [
+        "impact",
+        "publishing",
+        "citations",
+        "measurement"
+      ],
+      "id": "p-llm-assisted-writing-and-citation-advantage-evid-c7359e"
+    },
+    {
+      "title": "AI-assisted teams outperform AI-led teams but not human-only teams in assessing research reproducibility in quantitative social science",
+      "year": 2026,
+      "venue": "PNAS",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1073/pnas.2524747123",
+      "doi": "10.1073/pnas.2524747123",
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "productivity",
+      "summary_en": "Randomizes researchers into human-only, AI-assisted and AI-led teams to reproduce published results; AI-assisted teams show no overall advantage over human-only teams, while AI-led teams perform worse under the tested protocol.",
+      "summary_zh": "随机分配研究者以纯人工、AI 辅助或 AI 主导方式复核已发表研究；在该实验设置下，AI 辅助组整体表现未优于纯人工组，AI 主导组表现较弱。",
+      "source_urls": [
+        "https://doi.org/10.1073/pnas.2524747123",
+        "https://pubmed.ncbi.nlm.nih.gov/42207915/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13367822/",
+        "https://github.com/I4Replication/AI-Games"
+      ],
+      "verification_note": "Publisher article and PubMed metadata checked; 288 researchers, 103 teams, 2024 study sessions. July 2026 correction (10.1073/pnas.2621051123) was read and only corrects three authors' affiliations, not findings. The AI-led arm had a restrictive protocol and is not a claim about all present-day autonomous agents.",
+      "code_url": "https://github.com/I4Replication/AI-Games",
+      "data_url": "https://osf.io/sz2g8/",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "impact",
+        "productivity",
+        "randomized-trial",
+        "reproducibility"
+      ],
+      "id": "p-ai-assisted-teams-outperform-ai-led-teams-but-no-faddf0"
+    },
+    {
+      "title": "AI in peer review: can artificial intelligence be an ally in reducing gender and geographical gaps in peer review? A randomized trial",
+      "year": 2025,
+      "venue": "Research Integrity and Peer Review",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1186/s41073-025-00182-y",
+      "doi": "10.1186/s41073-025-00182-y",
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "inequality",
+      "summary_en": "Tests how diversity prompts change the gender and geographical composition of reviewer candidates suggested by GPT-4o for biomedical manuscripts.",
+      "summary_zh": "比较不同提示下 GPT-4o 为生物医学稿件推荐的审稿人名单，考察性别与地域多样性要求如何改变推荐结果。",
+      "source_urls": [
+        "https://doi.org/10.1186/s41073-025-00182-y"
+      ],
+      "verification_note": "Publisher abstract and methods checked: 50 biomedical articles and repeated reviewer-name generation with/without DEI prompts. This is an experiment on suggested candidates, not on actual review assignments or review quality.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "tags": [
+        "impact",
+        "inequality",
+        "reviewer-selection",
+        "gender",
+        "geography"
+      ],
+      "id": "p-ai-in-peer-review-can-artificial-intelligence-be-82ef69"
+    },
+    {
+      "title": "LLMs and the Organization of Scientific Work",
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2611.02996",
+      "doi": null,
+      "arxiv_id": "2611.02996",
+      "category": "impact",
+      "subcategory": "productivity",
+      "summary_en": "Uses CRediT statements to document narrower individual task portfolios and less overlap within scientific teams after ChatGPT, especially among newly formed teams.",
+      "summary_zh": "利用 CRediT 作者贡献声明，考察 ChatGPT 发布后科研团队中的任务专门化与分工变化，发现新组建团队的变化更明显。",
+      "source_urls": [
+        "https://arxiv.org/abs/2611.02996"
+      ],
+      "verification_note": "Primary arXiv indexed abstract checked, submitted 2 November 2026. Uses roughly 120,000 PLOS ONE papers from 2018–2025; observational trend changes around ChatGPT release do not identify individual AI use or a causal adoption effect.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "tags": [
+        "impact",
+        "productivity",
+        "teams",
+        "division-of-labor"
+      ],
+      "id": "p-llms-and-the-organization-of-scientific-work-5af957"
+    },
+    {
+      "title": "Human-AI Collaboration in Science at Scale: A Global Large-scale Randomized Field Experiment",
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2605.24180",
+      "doi": null,
+      "arxiv_id": "2605.24180",
+      "category": "impact",
+      "subcategory": "publishing",
+      "summary_en": "A global randomized experiment finds that offering AI-generated manuscript feedback increases revisions and later AI use, with larger responses among early-career authors and those outside English-dominant research regions.",
+      "summary_zh": "通过全球随机实地实验发现，向作者提供 AI 生成的稿件反馈会增加修订及后续 AI 使用，职业生涯早期及非英语主导地区作者的反应更明显。",
+      "source_urls": [
+        "https://arxiv.org/abs/2605.24180",
+        "https://bingluwang.com/",
+        "https://journals.aom.org/doi/10.5465/AMPROC.2026.21478abstract"
+      ],
+      "verification_note": "Primary arXiv abstract and lead author website checked. The AOM 2026 proceedings entry is an abstract-only version of the same study with different sample descriptions; retained as one entry pointing to the full preprint, without mixing sample counts across versions. Distinct from the ICLR 2025 reviewer-feedback intervention in Nature Machine Intelligence.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "tags": [
+        "impact",
+        "publishing",
+        "randomized-trial",
+        "feedback",
+        "inequality"
+      ],
+      "id": "p-human-ai-collaboration-in-science-at-scale-a-glo-39276c"
+    },
+    {
+      "title": "Harnessing GPT for Enhanced Academic Writing: Evidence from a Field Experiment with Early-Career Researchers in the Social Sciences",
+      "year": 2025,
+      "venue": "SSRN",
+      "publication_type": "preprint",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5313034",
+      "doi": "10.2139/ssrn.5313034",
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "adoption",
+      "summary_en": "A small randomized writing experiment with 22 early-career social scientists finds gains in clarity and coherence, with no detected gains in the other assessed dimensions.",
+      "summary_zh": "以 22 名青年社科学者开展随机写作实验，发现 GPT 辅助改善了清晰度与连贯性，其他评价维度未检出显著提升。",
+      "source_urls": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5313034",
+        "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5313034&mirid=1",
+        "https://doi.org/10.21203/rs.3.rs-6937665/v1",
+        "https://www.mzes.uni-mannheim.de/en/news/events/detail/harnessing-gpt-for-enhanced-academic-writing-evidence-from-a-field-experiment-with-early-career-researchers-in-the-social-sciences"
+      ],
+      "verification_note": "SSRN metadata (written 20 June 2025, posted 27 June 2025), Research Square v1 cover and author institution abstract checked. The Research Square and SSRN deposits are merged as one study. No formal journal publication established; small sample, not proof of no effect on originality.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "tags": [
+        "impact",
+        "adoption",
+        "randomized-trial",
+        "writing"
+      ],
+      "id": "p-harnessing-gpt-for-enhanced-academic-writing-evi-97292c"
+    },
+    {
+      "title": "Automation, Research Technology, and Researchers’ Trajectories: Evidence from Computer Science and Electrical Engineering",
+      "year": 2020,
+      "venue": "Organization Science",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1287/orsc.2019.1308",
+      "doi": "10.1287/orsc.2019.1308",
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "knowledge",
+      "summary_en": "Uses the arrival of Kinect motion-sensing technology to study how automating research tasks changes idea production and researchers’ movement into new topics.",
+      "summary_zh": "以 Kinect 动作感知技术的出现为契机，研究科研任务自动化如何改变知识产出，并推动研究者进入新的选题方向。",
+      "source_urls": [
+        "https://doi.org/10.1287/orsc.2019.1308",
+        "https://pubsonline.informs.org/doi/10.1287/orsc.2019.1308"
+      ],
+      "verification_note": "Publisher abstract and metadata checked: Organization Science 31(2):330–354, 2020. Included as background on research automation and trajectories, not as an LLM study.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "tags": [
+        "impact",
+        "knowledge",
+        "research-automation",
+        "background"
+      ],
+      "id": "p-automation-research-technology-and-researchers-t-90648c"
+    },
+    {
+      "title": "Artificial Intelligence in Science: Challenges, Opportunities and the Future of Research",
+      "year": 2023,
+      "venue": "OECD",
+      "publication_type": "report",
+      "url": "https://doi.org/10.1787/a8d820bd-en",
+      "doi": "10.1787/a8d820bd-en",
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "knowledge",
+      "summary_en": "Collects research and policy perspectives on AI in science, including productivity, access, infrastructure, research careers and governance.",
+      "summary_zh": "汇集 AI 在科学中应用的研究与政策讨论，涉及科研生产力、资源获取、基础设施、科研职业与治理。",
+      "source_urls": [
+        "https://doi.org/10.1787/a8d820bd-en",
+        "https://www.oecd.org/en/publications/artificial-intelligence-in-science_a8d820bd-en.html"
+      ],
+      "verification_note": "Official OECD report page, abstract and executive summary checked. Report, not an original empirical estimate of AI productivity.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "tags": [
+        "impact",
+        "knowledge",
+        "overview",
+        "governance",
+        "foundations"
+      ],
+      "id": "p-artificial-intelligence-in-science-challenges-op-1b7481"
+    },
+    {
+      "title": "The Impact of Artificial Intelligence on Innovation: An Exploratory Analysis",
+      "year": 2019,
+      "venue": "The Economics of Artificial Intelligence: An Agenda",
+      "publication_type": "book-chapter",
+      "url": "https://www.nber.org/books-and-chapters/economics-artificial-intelligence-agenda/impact-artificial-intelligence-innovation-exploratory-analysis",
+      "doi": null,
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "productivity",
+      "summary_en": "Develops the idea of AI as a general method of invention and examines its implications for research organization, data access and competition.",
+      "summary_zh": "提出将 AI 视为通用发明方法的分析框架，讨论其对研发组织、数据获取与创新竞争的影响。",
+      "source_urls": [
+        "https://www.nber.org/books-and-chapters/economics-artificial-intelligence-agenda/impact-artificial-intelligence-innovation-exploratory-analysis",
+        "https://www.nber.org/system/files/chapters/c14006/c14006.pdf",
+        "https://academic.oup.com/chicago-scholarship-online/book/34158/chapter-abstract/289499723",
+        "https://www.nber.org/papers/w24449"
+      ],
+      "verification_note": "NBER published chapter and publisher abstract checked; volume publication date May 2019. The 2018 NBER working paper w24449 is merged into this published chapter. Retained as conceptual background linking AI to research and invention.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "tags": [
+        "impact",
+        "productivity",
+        "background",
+        "organization",
+        "theory",
+        "foundations"
+      ],
+      "id": "p-the-impact-of-artificial-intelligence-on-innovat-a1bc19"
+    },
+    {
+      "title": "Generative Artificial Intelligence (GenAI) in the research process – A survey of researchers’ practices and perceptions",
+      "year": 2025,
+      "venue": "Technology in Society",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1016/j.techsoc.2025.102813",
+      "doi": "10.1016/j.techsoc.2025.102813",
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "adoption",
+      "summary_en": "Surveys Danish researchers about 32 uses of generative AI across the research process and how they judge the integrity of those practices.",
+      "summary_zh": "调查丹麦研究者在科研流程中的 32 类生成式 AI 用法，以及他们对这些做法是否符合科研规范的判断。",
+      "source_urls": [
+        "https://doi.org/10.1016/j.techsoc.2025.102813",
+        "https://www.sciencedirect.com/science/article/pii/S0160791X2500003X",
+        "https://pure.au.dk/portal/en/publications/generative-artificial-intelligence-genai-in-the-research-process--2/"
+      ],
+      "verification_note": "Publisher abstract and author institution bibliographic record checked: Technology in Society 81, 102813, June 2025. The September 2024 preprint is the same study; use the journal version. 2,534 survey responses; no significant gender difference in this sample, unlike some other survey settings.",
+      "code_url": null,
+      "data_url": "https://doi.org/10.17605/OSF.IO/6HTFS",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "impact",
+        "adoption",
+        "survey",
+        "research-integrity"
+      ],
+      "id": "p-generative-artificial-intelligence-genai-in-the-4b59d7"
+    },
+    {
+      "title": "Is generative AI reshaping academic practices worldwide? A survey of adoption, benefits, and concerns",
+      "year": 2026,
+      "venue": "Information Processing & Management",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1016/j.ipm.2025.104350",
+      "doi": "10.1016/j.ipm.2025.104350",
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "inequality",
+      "summary_en": "Compares generative AI use among publishing academics in 20 countries, documenting differences across gender, research fields, countries and academic roles.",
+      "summary_zh": "比较 20 个国家有论文发表经历的学者使用生成式 AI 的情况，呈现性别、学科、国家与学术角色之间的差异。",
+      "source_urls": [
+        "https://doi.org/10.1016/j.ipm.2025.104350",
+        "https://www.sciencedirect.com/science/article/pii/S0306457325002912",
+        "https://eprints.whiterose.ac.uk/id/eprint/230433/"
+      ],
+      "verification_note": "Publisher abstract and University of Sheffield repository metadata checked. Online publication 15 August 2025; journal issue 63(1), January 2026, so catalogue year follows the issue year. Survey findings are self-reported and context-dependent.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "tags": [
+        "impact",
+        "inequality",
+        "survey",
+        "gender",
+        "geography"
+      ],
+      "id": "p-is-generative-ai-reshaping-academic-practices-wo-9db86b"
+    },
+    {
+      "title": "Gender disparities in the impact of generative artificial intelligence: Evidence from academia",
+      "year": 2025,
+      "venue": "PNAS Nexus",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1093/pnasnexus/pgae591",
+      "doi": "10.1093/pnasnexus/pgae591",
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "inequality",
+      "summary_en": "Uses preprint records and a researcher survey to examine gender differences in publication changes after ChatGPT and in reported AI use.",
+      "summary_zh": "结合预印本记录与研究者调查，考察 ChatGPT 出现后论文产出变化及自报 AI 使用中的性别差异。",
+      "source_urls": [
+        "https://doi.org/10.1093/pnasnexus/pgae591",
+        "https://pubmed.ncbi.nlm.nih.gov/39935593/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11812021/"
+      ],
+      "verification_note": "PubMed metadata and primary article abstract checked: PNAS Nexus 4(2), pgae591, February 2025. Difference-in-differences using SSRN preprints plus a survey; do not generalize the estimated gender gap to all disciplines or treat population-wide ChatGPT availability as direct observation of adoption.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "tags": [
+        "impact",
+        "inequality",
+        "gender",
+        "productivity",
+        "quasi-experiment"
+      ],
+      "id": "p-gender-disparities-in-the-impact-of-generative-a-642180"
+    },
+    {
+      "title": "Algorithmic management in scientific research",
+      "year": 2024,
+      "venue": "Research Policy",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1016/j.respol.2024.104985",
+      "doi": "10.1016/j.respol.2024.104985",
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "productivity",
+      "summary_en": "Studies how crowd-science projects use AI for task allocation, coordination, motivation and learning, and compares organizational features of projects that adopt it.",
+      "summary_zh": "研究众包科研项目如何用 AI 分配任务、协调协作、激励参与和支持学习，并比较采用这类管理方式的项目特征。",
+      "source_urls": [
+        "https://doi.org/10.1016/j.respol.2024.104985",
+        "https://www.sciencedirect.com/science/article/pii/S0048733324000349"
+      ],
+      "verification_note": "Publisher indexed abstract and methods discussion checked. Mixed conceptual/case-comparison study, with no systematic counterfactual estimate of productivity gains.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "tags": [
+        "impact",
+        "productivity",
+        "organization",
+        "crowd-science"
+      ],
+      "id": "p-algorithmic-management-in-scientific-research-db2e7a"
+    },
+    {
+      "title": "Fact or Fiction: Verifying Scientific Claims",
+      "year": 2020,
+      "venue": "EMNLP",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2020.emnlp-main.609/",
+      "doi": "10.18653/v1/2020.emnlp-main.609",
+      "arxiv_id": null,
+      "category": "methods",
+      "subcategory": "extraction",
+      "summary_en": "Introduces SciFact, pairing expert-written scientific claims with abstracts and evidence spans that support or refute them.",
+      "summary_zh": "提出 SciFact，将专家撰写的科学论断与支持或反驳它们的摘要及证据片段对应起来。",
+      "source_urls": [
+        "https://aclanthology.org/2020.emnlp-main.609/",
+        "https://github.com/allenai/scifact"
+      ],
+      "verification_note": "Official EMNLP proceedings metadata and abstract checked. Claim-evidence entailment is distinct from independently establishing the truth or research quality of the underlying study.",
+      "code_url": "https://github.com/allenai/scifact",
+      "data_url": "https://github.com/allenai/scifact",
+      "verified_on": "2026-12-02",
+      "id": "p-fact-or-fiction-verifying-scientific-claims-c2d8cb",
+      "tags": [
+        "evaluation",
+        "evidence"
+      ]
+    },
+    {
+      "title": "SciFact-Open: Towards open-domain scientific claim verification",
+      "year": 2022,
+      "venue": "Findings of EMNLP",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2022.findings-emnlp.347/",
+      "doi": "10.18653/v1/2022.findings-emnlp.347",
+      "arxiv_id": null,
+      "category": "methods",
+      "subcategory": "extraction",
+      "summary_en": "Tests scientific claim verification against 500,000 abstracts, exposing retrieval and generalization problems hidden by smaller evidence collections.",
+      "summary_zh": "在 50 万篇摘要中检验科学论断核查，揭示小规模证据库难以呈现的检索与泛化问题。",
+      "source_urls": [
+        "https://aclanthology.org/2022.findings-emnlp.347/",
+        "https://github.com/dwadden/scifact-open"
+      ],
+      "verification_note": "Official proceedings metadata and abstract checked. Evidence labels are collected through pooled system predictions, not exhaustive annotation of the whole corpus.",
+      "code_url": "https://github.com/dwadden/scifact-open",
+      "data_url": "https://github.com/dwadden/scifact-open",
+      "verified_on": "2026-12-02",
+      "id": "p-scifact-open-towards-open-domain-scientific-clai-87943a",
+      "tags": [
+        "evaluation",
+        "evidence"
+      ]
+    },
+    {
+      "title": "Can AI Validate Science? Benchmarking LLMs on Claim →Evidence Reasoning in AI Papers",
+      "year": 2025,
+      "venue": "IJCNLP–AACL",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2025.ijcnlp-long.127/",
+      "doi": "10.18653/v1/2025.ijcnlp-long.127",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "benchmarks",
+      "summary_en": "Introduces CLAIM-BENCH to test whether models can identify scientific claims and connect them to supporting evidence distributed across a paper.",
+      "summary_zh": "提出 CLAIM-BENCH，检验模型能否识别论文中的科学论断，并将其与分散在全文中的支持证据对应起来。",
+      "source_urls": [
+        "https://aclanthology.org/2025.ijcnlp-long.127/"
+      ],
+      "verification_note": "Official December 2025 proceedings metadata and abstract checked. More than 300 claim-evidence pairs; this evaluates scientific argument comprehension, not direct experimental replication.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-can-ai-validate-science-benchmarking-llms-on-cla-442d60",
+      "tags": [
+        "evaluation",
+        "evidence"
+      ]
+    },
+    {
+      "title": "PaperAudit-Bench: Benchmarking Error Detection in Research Papers for Critical Automated Peer Review",
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2026.emnlp-main.474/",
+      "doi": "10.18653/2026.emnlp-main.474",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "benchmarks",
+      "summary_en": "Inserts controlled scientific errors into 220 AI/ML papers to test error detection and whether manuscript-grounded evidence improves automated reviews.",
+      "summary_zh": "在 220 篇 AI/ML 论文中加入受控错误，检验模型找错的能力，以及基于原文证据的分析能否改进自动评审。",
+      "source_urls": [
+        "https://aclanthology.org/2026.emnlp-main.474/",
+        "https://github.com/TU2021/PaperAudit"
+      ],
+      "verification_note": "Official October 2026 proceedings metadata and abstract checked. Primary benchmark contains synthetic errors; a PubPeer transfer study is supplementary. The DOI shown by ACL lacks the /v1/ segment and is transcribed exactly.",
+      "code_url": "https://github.com/TU2021/PaperAudit",
+      "data_url": "https://github.com/TU2021/PaperAudit",
+      "verified_on": "2026-12-02",
+      "id": "p-paperaudit-bench-benchmarking-error-detection-in-3a628c",
+      "tags": [
+        "evaluation",
+        "evidence"
+      ]
+    },
+    {
+      "title": "SemNovel - A new approach to detecting semantic novelty of biomedical publications using embeddings of large language models",
+      "year": 2025,
+      "venue": "Journal of Biomedical Informatics",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1016/j.jbi.2025.104952",
+      "doi": "10.1016/j.jbi.2025.104952",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "summary_en": "Measures distance from prior biomedical literature in an embedding space and examines its association with later citations and landmark discoveries.",
+      "summary_zh": "以嵌入空间中论文与既有生物医学文献的距离衡量语义新颖性，并考察其与后续引文及标志性发现的关系。",
+      "source_urls": [
+        "https://doi.org/10.1016/j.jbi.2025.104952",
+        "https://pubmed.ncbi.nlm.nih.gov/41242670/"
+      ],
+      "verification_note": "Original abstract and bibliographic metadata checked through PubMed. Published online 14 November 2025; December 2025 issue. Citation association and Nobel-paper comparisons do not provide independent expert novelty labels for every article.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-semnovel-a-new-approach-to-detecting-semantic-no-bc3406",
+      "tags": [
+        "evaluation",
+        "novelty"
+      ]
+    },
+    {
+      "title": "Measuring novelty in science with word embedding",
+      "year": 2021,
+      "venue": "PLOS ONE",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1371/journal.pone.0254034",
+      "doi": "10.1371/journal.pone.0254034",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "summary_en": "Measures recombinant novelty from semantic distances between cited references and validates the measure against researcher self-reports and later citations.",
+      "summary_zh": "根据参考文献之间的语义距离测量组合新颖性，并与研究者自评和后续引文进行比较。",
+      "source_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0254034",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0341474"
+      ],
+      "verification_note": "Publisher full text and metadata checked. The 30 January 2026 correction restores Table 4 cells omitted during production; it is not a retraction or a change to the study design. Survey ratings are researcher self-reports.",
+      "code_url": "https://github.com/DeyunYinWIPO/Novelty/",
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-measuring-novelty-in-science-with-word-embedding-e0a2a6",
+      "tags": [
+        "evaluation",
+        "novelty"
+      ]
+    },
+    {
+      "title": "Measuring the novelty of scientific publications: A fastText and local outlier factor approach",
+      "year": 2023,
+      "venue": "Journal of Informetrics",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1016/j.joi.2023.101450",
+      "doi": "10.1016/j.joi.2023.101450",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "summary_en": "Combines title embeddings with local outlier detection and compares the resulting novelty scores with Faculty Opinions tags in a biomedical journal.",
+      "summary_zh": "结合标题嵌入与局部异常检测计算新颖性，并在一本生物医学期刊中与 Faculty Opinions 的专家标签比较。",
+      "source_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S1751157723000755",
+        "https://doi.org/10.1016/j.joi.2023.101450"
+      ],
+      "verification_note": "Publisher-indexed abstract, metadata and methods checked. Journal of Informetrics 17(4), November 2023, 101450. Validation is a single-journal case study of 15,653 papers, not a cross-disciplinary gold standard.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-measuring-the-novelty-of-scientific-publications-d08a57",
+      "tags": [
+        "evaluation",
+        "novelty"
+      ]
+    },
+    {
+      "title": "Identify novel elements of knowledge with word embedding",
+      "year": 2023,
+      "venue": "PLOS ONE",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1371/journal.pone.0284567",
+      "doi": "10.1371/journal.pone.0284567",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "summary_en": "Distinguishes new knowledge elements from new combinations, validating an embedding-based measure against novelty self-reports from 800 scientists.",
+      "summary_zh": "区分新知识元素与知识的新组合，并用 800 位研究者的新颖性自评检验基于词嵌入的测度。",
+      "source_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0284567"
+      ],
+      "verification_note": "Publisher metadata, abstract and methods checked. Validation uses researcher self-reports across fields; it should not be relabeled independent blind expert judgment.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-identify-novel-elements-of-knowledge-with-word-e-f7f2ce",
+      "tags": [
+        "evaluation",
+        "novelty"
+      ]
+    },
+    {
+      "title": "Combination of research questions and methods: A new measurement of scientific novelty",
+      "year": 2022,
+      "venue": "Journal of Informetrics",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1016/j.joi.2022.101282",
+      "doi": "10.1016/j.joi.2022.101282",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "summary_en": "Measures novelty through combinations of research questions and methods, using their age, frequency and semantic similarity.",
+      "summary_zh": "从研究问题与方法的组合入手，结合术语的年龄、频率和语义相似性测量论文新颖性。",
+      "source_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S1751157722000347",
+        "https://doi.org/10.1016/j.joi.2022.101282"
+      ],
+      "verification_note": "Publisher-indexed metadata and abstract checked; direct fetch was unavailable. Journal of Informetrics 16(2), May 2022, 101282. Validation uses ACM Digital Library case studies and statistical analyses.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-combination-of-research-questions-and-methods-a-916ea6",
+      "tags": [
+        "evaluation",
+        "novelty"
+      ]
+    },
+    {
+      "title": "Old Ideas, Novel Problems: The Instability of LLM-Based Novelty Evaluation",
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2610.02022",
+      "doi": null,
+      "arxiv_id": "2610.02022",
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "summary_en": "Shows how prompts, retrieval and evaluation format alter novelty judgments, using reviewer-derived labels and a separate, weakly labeled set of generated ideas.",
+      "summary_zh": "检验提示、检索与评价形式如何改变新颖性判断，分别使用从评审提取的标签和带弱标签的生成想法进行比较。",
+      "source_urls": [
+        "https://arxiv.org/abs/2610.02022",
+        "https://arxiv.org/html/2610.02022v3",
+        "https://huggingface.co/blog/allenai/novelty-bench"
+      ],
+      "verification_note": "arXiv metadata, abstract and limitations checked. v1 1 October 2026, v3 26 October 2026. Human-only labels come from unanimous novelty signals in extreme-scoring ICLR 2026 papers; Human+Generated labels are assumptions, with a limited 30-pair expert check. No formal venue verified.",
+      "code_url": "https://github.com/allenai/novelty-eval",
+      "data_url": "https://huggingface.co/datasets/allenai/novelty-judge-bench",
+      "verified_on": "2026-12-02",
+      "id": "p-old-ideas-novel-problems-the-instability-of-llm-0ba53e",
+      "tags": [
+        "evaluation",
+        "novelty"
+      ]
+    },
+    {
+      "title": "A discipline-wide investigation of the replicability of Psychology papers over the past two decades",
+      "year": 2023,
+      "venue": "PNAS",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1073/pnas.2208863120",
+      "doi": "10.1073/pnas.2208863120",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "quality",
+      "summary_en": "Applies a text-based model to estimate replication probabilities across psychology; its discipline-wide inferences prompted debate about training data and generalization.",
+      "summary_zh": "将文本模型用于估计心理学论文的复现概率，其对心理学各分支的推断引发了关于训练数据与泛化能力的讨论。",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/36716367/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9963456/",
+        "https://doi.org/10.1073/pnas.2307596120",
+        "https://doi.org/10.1073/pnas.2308195120"
+      ],
+      "verification_note": "Original article abstract and metadata checked through PubMed and author institutional repository. These are predicted replication probabilities, not observed replication outcomes for the full corpus. Related critique by Crockett et al. and authors reply linked for context.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-a-discipline-wide-investigation-of-the-replicabi-aee186",
+      "tags": [
+        "evaluation",
+        "quality"
+      ]
+    },
+    {
+      "title": "The limitations of machine learning models for predicting scientific replicability",
+      "year": 2023,
+      "venue": "PNAS",
+      "publication_type": "perspective",
+      "url": "https://doi.org/10.1073/pnas.2307596120",
+      "doi": "10.1073/pnas.2307596120",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "quality",
+      "summary_en": "Questions discipline-wide replication forecasts trained on small, selective datasets, focusing on representativeness, statistical reporting and prediction validity.",
+      "summary_zh": "讨论以小规模、选择性样本训练的模型能否推断整个学科的可复现性，指出代表性、统计报告和预测效度问题。",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/37549293/",
+        "https://static1.squarespace.com/static/538ca3ade4b090f9ef331978/t/64d9a1f0be73a555a8ef3fa5/1691984368912/pnas.2307596120.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10433270/"
+      ],
+      "verification_note": "PNAS Letter, 15 August 2023 issue, online 7 August. Metadata checked through PubMed; text checked in author-hosted original PDF. Critiques Youyou et al. 2023; authors reply is 10.1073/pnas.2308195120. Classified as perspective to distinguish from a new empirical validation.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-the-limitations-of-machine-learning-models-for-p-e0ca6f",
+      "tags": [
+        "evaluation",
+        "quality"
+      ]
+    },
+    {
+      "title": "Innovations in machine assessment of replicability",
+      "year": 2026,
+      "venue": "MetaArXiv",
+      "publication_type": "preprint",
+      "url": "https://osf.io/preprints/metaarxiv/bdmte_v1",
+      "doi": null,
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "quality",
+      "summary_en": "Compares three automated approaches to replication assessment in SCORE, finding some alignment with human forecasts but little discrimination of replication outcomes.",
+      "summary_zh": "比较 SCORE 项目中的三种自动复现评价方法，发现它们与人工预测有一定一致性，却难以区分实际复现结果。",
+      "source_urls": [
+        "https://osf.io/preprints/metaarxiv/bdmte_v1",
+        "https://www.cos.io/score-evidence",
+        "https://www.isi.edu/results/publications/64348/innovations-in-machine-assessment-of-replicability/"
+      ],
+      "verification_note": "Original abstract and authors checked on USC Information Sciences Institute author-institution page; year, title, preprint status and canonical OSF URL confirmed by Center for Open Science SCORE evidence page. OSF direct fetch unavailable. Distinguishes predicting human judgments from predicting actual outcomes; no journal publication verified.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-innovations-in-machine-assessment-of-replicabili-ca82d3",
+      "tags": [
+        "evaluation",
+        "quality"
+      ]
+    },
+    {
+      "title": "Human-AI Collaboration for Estimating Scientific Replicability",
+      "year": 2026,
+      "venue": "HHAI",
+      "publication_type": "conference",
+      "url": "https://doi.org/10.3233/FAIA260502",
+      "doi": "10.3233/FAIA260502",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "quality",
+      "summary_en": "Tests prediction markets where people and trained algorithmic agents jointly forecast replication outcomes, comparing hybrid, human-only and artificial-only markets.",
+      "summary_zh": "让研究者与受训算法智能体在预测市场中共同判断复现结果，比较人机协作、纯人工与纯算法市场的表现。",
+      "source_urls": [
+        "https://journals.sagepub.com/doi/10.3233/FAIA260502"
+      ],
+      "verification_note": "Publisher full text, metadata and abstract checked. Conference proceedings HHAI 2026, online 19 August 2026. Algorithmic agents are trained on replication outcomes; do not call them LLM agents. Reported hybrid advantage is mainly versus artificial-only markets and varies by discipline.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-human-ai-collaboration-for-estimating-scientific-63969a",
+      "tags": [
+        "evaluation",
+        "quality"
+      ]
+    },
+    {
+      "title": "Generative AI bias against scientific novelty: a cautionary tale from a small-sample evaluation of research proposals",
+      "year": 2026,
+      "venue": "Scientometrics",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1007/s11192-026-05792-x",
+      "doi": "10.1007/s11192-026-05792-x",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "reliability",
+      "summary_en": "Compares GPT-4o rankings with expert scores and funding decisions for 139 proposals, finding that disagreement concentrates on proposals experts rate as more novel.",
+      "summary_zh": "比较 GPT-4o 对 139 份申请书的排序与专家评分、资助决定，发现分歧更多出现在专家认为较新颖的申请上。",
+      "source_urls": [
+        "https://link.springer.com/article/10.1007/s11192-026-05792-x"
+      ],
+      "verification_note": "Publisher abstract and study design checked. Published 27 August 2026. Austrian Science Fund proposals from 2021 in four fields. Small sample and observational disagreement analysis; cannot identify why the model differs or prove a general causal bias against novelty.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-generative-ai-bias-against-scientific-novelty-a-0f1ee4",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ]
+    },
+    {
+      "id": "p-what-ai-editing-changes-in-scientific-abstracts-002690",
+      "title": "What AI editing changes in scientific abstracts, and what remains when the AI is asked to sound human",
+      "year": 2026,
+      "venue": "Research Integrity and Peer Review",
+      "publication_type": "journal",
+      "publication_status": "article-in-press",
+      "url": "https://doi.org/10.1186/s41073-026-00269-0",
+      "doi": "10.1186/s41073-026-00269-0",
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "adoption",
+      "summary_en": "Compares controlled Claude edits of 1,501 dental abstracts with the originals, finding persistent phrase and readability changes even under human-like writing instructions; not a validated detector for individual manuscripts.",
+      "summary_zh": "对 1,501 篇牙科摘要进行 Claude 控制改写，发现模仿人类写作的指令仅部分消除措辞与可读性变化；不能据此判定单篇论文是否使用 AI。",
+      "source_urls": [
+        "https://link.springer.com/article/10.1186/s41073-026-00269-0",
+        "https://link.springer.com/content/pdf/10.1186/s41073-026-00269-0_reference.pdf"
+      ],
+      "verification_note": "Publisher's peer-reviewed full Article in Press published 17 November 2026, permanent DOI; final edited version pending. Methods, results and limitations checked. Paired rewrites of 1,501 abstracts from six dental journals, held-out phrase validation; one model and one specialty, no individual-paper detector validation. Data link reported by authors, not independently downloaded.",
+      "code_url": null,
+      "data_url": "https://doi.org/10.5281/zenodo.21651882",
+      "verified_on": "2026-12-04",
+      "tags": [
+        "impact",
+        "adoption",
+        "writing",
+        "measurement"
+      ]
+    },
+    {
+      "id": "p-systematically-evaluating-llm-based-title-abstract-033972",
+      "title": "Systematically evaluating LLM-based title-abstract screening configurations: toward a workflow for systematic reviews",
+      "year": 2026,
+      "venue": "Systematic Reviews",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1186/s13643-026-03397-2",
+      "doi": "10.1186/s13643-026-03397-2",
+      "arxiv_id": null,
+      "category": "methods",
+      "subcategory": "extraction",
+      "summary_en": "Tests model settings, batching and decision formats on 5,000 human-screened education records and proposes a calibrated human–LLM screening workflow, with uncertainty at low inclusion rates.",
+      "summary_zh": "以 5,000 条经人工双人筛选的教育研究记录比较模型参数、批处理与判定方式，提出经任务校准的人机筛选流程，指出低纳入率场景的不确定性。",
+      "source_urls": [
+        "https://link.springer.com/article/10.1186/s13643-026-03397-2",
+        "https://doi.org/10.17605/OSF.IO/NDWG7"
+      ],
+      "verification_note": "Publisher version of record dated 26 November 2026, volume 15 article 314. Full methods, human reference labels, results and limitations checked: single dataset and retrospective simulations; generalizability at low prevalence remains limited. Data and analysis scripts linked in article; not independently run.",
+      "code_url": "https://doi.org/10.17605/OSF.IO/NDWG7",
+      "data_url": "https://doi.org/10.17605/OSF.IO/NDWG7",
+      "verified_on": "2026-12-04",
+      "tags": [
+        "methods",
+        "extraction",
+        "literature-screening"
       ]
     }
   ]

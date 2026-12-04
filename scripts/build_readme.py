@@ -68,8 +68,8 @@ SECTIONS = {
 }
 
 TYPE_LABELS = {
-    'en': {'preprint': 'Preprint', 'report': 'Report', 'perspective': 'Perspective', 'review': 'Review'},
-    'zh': {'preprint': '预印本 / 工作论文', 'report': '报告', 'perspective': '观点', 'review': '综述'},
+    'en': {'preprint': 'Preprint', 'report': 'Report', 'perspective': 'Perspective', 'review': 'Review', 'book-chapter': 'Book chapter'},
+    'zh': {'preprint': '预印本 / 工作论文', 'report': '报告', 'perspective': '观点', 'review': '综述', 'book-chapter': '书籍章节'},
 }
 
 
@@ -153,10 +153,10 @@ def render(catalogue, resources, lang):
         ('SciSciGPT: advancing human–AI collaboration in the science of science', 'AI-assisted metascience in practice', '了解 AI 辅助科学学研究的实践'),
     ]
     index = {p['title']: p for p in papers}
-    for title, en, cn in guide:
+    for title, en, cn in sorted(guide, key=lambda item: (index[item[0]]['year'], item[0].lower())):
         p = index[title]
         lines.append(f'- **{cn if zh else en}** — {link(title, "#"+p["id"])} ({p["year"]}).')
-    lines += ['', ('下列各节按年份从新到旧排列，同年按题名排序。预印本、报告、观点与综述均有标注；未标注类型的是期刊或会议研究论文。入口推荐重复指向同一条目，不重复计数。' if zh else 'Within each subsection, entries are sorted by year, then title. Preprints, reports, perspectives and reviews are labelled; other entries are journal or conference research papers. Reading-guide links point to the same records and are not counted twice.'), '']
+    lines += ['', ('下列各节按年份从早到晚排列，同年按题名排序。预印本、报告、观点与综述均有标注；未标注类型的是期刊或会议研究论文。入口推荐重复指向同一条目，不重复计数。' if zh else 'Within each subsection, entries are sorted from oldest to newest, then by title. Preprints, reports, perspectives and reviews are labelled; other entries are journal or conference research papers. Reading-guide links point to the same records and are not counted twice.'), '']
     for key, section in SECTIONS.items():
         lines += [f'<a id="{key}"></a>', f'## {section[lang]}', '', section['intro_'+lang], '']
         if key == 'evaluation':
@@ -166,7 +166,7 @@ def render(catalogue, resources, lang):
         for sub, en, cn in populated:
             lines += [f'<a id="{key}-{sub}"></a>', f'### {cn if zh else en}', '',
                       '| ' + ('文献 | 发表信息 | 内容简介 |' if zh else 'Publication | Venue / status | What it covers |'), '| --- | --- | --- |']
-            subset = sorted((p for p in papers if p['category'] == key and p['subcategory'] == sub), key=lambda p: (-p['year'], p['title'].lower()))
+            subset = sorted((p for p in papers if p['category'] == key and p['subcategory'] == sub), key=lambda p: (p['year'], p['title'].lower()))
             for p in subset:
                 title = f'<a id="{p["id"]}"></a>' + link(p['title'], p['url'])
                 artifacts = []

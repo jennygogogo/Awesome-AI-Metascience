@@ -9,9 +9,9 @@
 
 [English](README.md) · **简体中文**
 
-[![Publications](https://img.shields.io/badge/Publications-149-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-181-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-22-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--02-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--04-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,17 +30,17 @@
 <a id="updates"></a>
 ## 更新
 
-- **2026-12-02** — 收录 **149 篇文献**及 **22 个资源入口**。
+- **2026-12-04** — 收录 **181 篇文献**及 **22 个资源入口**。
 
 <a id="contents"></a>
 ## 目录
 
 | 方向 | 文献数 |
 | --- | ---: |
-| [AI 如何改变科学](#impact) | 40 |
-| [AI 理解、测量与评价科学贡献](#evaluation) | 47 |
+| [AI 如何改变科学](#impact) | 56 |
+| [AI 理解、测量与评价科学贡献](#evaluation) | 60 |
 | [科研智能体与科学发现能力](#capabilities) | 35 |
-| [科学学研究的 AI 方法与数据](#methods) | 17 |
+| [科学学研究的 AI 方法与数据](#methods) | 20 |
 | [科学学与科研测量基础](#foundations) | 10 |
 
 [从哪里开始读](#start-here) · [数据、基准与工具](#resources) · [收录范围](#scope) · [参与维护](#contributing)
@@ -50,12 +50,12 @@
 
 - **了解科学学的基本问题** — [Science of science](#p-science-of-science-fcf1e7) (2018).
 - **理解数据、测量和研究设计** — [Data, measurement and empirical methods in the science of science](#p-data-measurement-and-empirical-methods-in-the-sc-b75e90) (2023).
+- **从具体案例理解 AI 科研评价** — [Can ChatGPT evaluate research quality?](#p-can-chatgpt-evaluate-research-quality-ed0115) (2024).
 - **测量 AI 在科学中的使用及其关联** — [Quantifying the use and potential benefits of artificial intelligence in scientific research](#p-quantifying-the-use-and-potential-benefits-of-ar-851dc7) (2024).
 - **区分个人收益与科学整体的变化** — [Artificial intelligence tools expand scientists’ impact but contract science’s focus](#p-artificial-intelligence-tools-expand-scientists-e4fd4f) (2026).
-- **从具体案例理解 AI 科研评价** — [Can ChatGPT evaluate research quality?](#p-can-chatgpt-evaluate-research-quality-ed0115) (2024).
 - **了解 AI 辅助科学学研究的实践** — [SciSciGPT: advancing human–AI collaboration in the science of science](#p-sciscigpt-advancing-human-ai-collaboration-in-th-f63949) (2026).
 
-下列各节按年份从新到旧排列，同年按题名排序。预印本、报告、观点与综述均有标注；未标注类型的是期刊或会议研究论文。入口推荐重复指向同一条目，不重复计数。
+下列各节按年份从早到晚排列，同年按题名排序。预印本、报告、观点与综述均有标注；未标注类型的是期刊或会议研究论文。入口推荐重复指向同一条目，不重复计数。
 
 <a id="impact"></a>
 ## AI 如何改变科学
@@ -69,76 +69,92 @@
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
+| <a id="p-artificial-intelligence-in-science-an-emerging-g-c46d0f"></a>[Artificial intelligence in science: An emerging general method of invention](https://doi.org/10.1016/j.respol.2022.104604) | Research Policy · 2022 | 追踪神经网络方法在不同学科中的扩散，讨论 AI 如何成为跨领域的发明方法。 |
+| <a id="p-artificial-intelligence-adoption-in-the-physical-73daac"></a>[Artificial intelligence adoption in the physical sciences, natural sciences, life sciences, social sciences and the arts and humanities: A bibliometric analysis of research publications from 1960-2021](https://doi.org/10.1016/j.techsoc.2023.102260) | Technology in Society · 2023 | 利用 1960—2021 年的论文记录，描绘 AI 在自然科学、社会科学和人文学科中的长期扩散。 |
+| <a id="p-quantifying-the-use-and-potential-benefits-of-ar-851dc7"></a>[Quantifying the use and potential benefits of artificial intelligence in scientific research](https://www.nature.com/articles/s41562-024-02020-5) | Nature Human Behaviour · 2024 | 测量不同学科的 AI 使用及其相关收益，并揭示 AI 技能培养与科研应用的脱节，以及不同群体的获益差异。 |
+| <a id="p-delving-into-llm-assisted-writing-in-biomedical-dd585a"></a>[Delving into LLM-assisted writing in biomedical publications through excess vocabulary](https://doi.org/10.1126/sciadv.adt3813) | Science Advances · 2025 | 通过生物医学摘要中的超额词汇，估计 LLM 辅助写作普及程度的下界。 |
+| <a id="p-drivers-and-barriers-of-ai-adoption-and-use-in-s-693252"></a>[Drivers and barriers of AI adoption and use in scientific research](https://doi.org/10.1016/j.techfore.2025.124303) | Technological Forecasting and Social Change · 2025 | 考察合作网络、机构经验和研究者特征如何与 AI 的首次采用及持续使用相关。 |
+| <a id="p-generative-artificial-intelligence-genai-in-the-4b59d7"></a>[Generative Artificial Intelligence (GenAI) in the research process – A survey of researchers’ practices and perceptions](https://doi.org/10.1016/j.techsoc.2025.102813)<br>[数据](https://doi.org/10.17605/OSF.IO/6HTFS) | Technology in Society · 2025 | 调查丹麦研究者在科研流程中的 32 类生成式 AI 用法，以及他们对这些做法是否符合科研规范的判断。 |
+| <a id="p-harnessing-gpt-for-enhanced-academic-writing-evi-97292c"></a>[Harnessing GPT for Enhanced Academic Writing: Evidence from a Field Experiment with Early-Career Researchers in the Social Sciences](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5313034) | SSRN · 2025<br>预印本 / 工作论文 | 以 22 名青年社科学者开展随机写作实验，发现 GPT 辅助改善了清晰度与连贯性，其他评价维度未检出显著提升。 |
+| <a id="p-quantifying-large-language-model-usage-in-scient-df18ed"></a>[Quantifying large language model usage in scientific papers](https://www.nature.com/articles/s41562-025-02273-8)<br>[代码](https://github.com/Weixin-Liang/Mapping-the-Increasing-Use-of-LLMs-in-Scientific-Papers) | Nature Human Behaviour · 2025 | 从总体词频变化估计预印本与已发表论文中的 LLM 辅助写作比例。 |
 | <a id="p-ai-in-science-early-insights-b3bad0"></a>[AI in Science: Early Insights](https://arxiv.org/abs/2609.28504) | arXiv · 2026<br>预印本 / 工作论文 | 结合 Gemini 使用记录、科学 AI 模型目录和研究者调查，分析任务分工、自报时间节省及新的科研瓶颈。 |
+| <a id="p-artificial-intelligence-in-academic-research-ado-43af14"></a>[Artificial intelligence in academic research: Adoption, productivity, and skill perceptions](https://doi.org/10.1016/j.techsoc.2026.103536) | Technology in Society · 2026 | 调查 5,938 名意大利学者在不同科研阶段使用 AI 的情况，以及它与科研产出和技能变化感知之间的关系。 |
 | <a id="p-how-heavily-are-phd-students-offloading-their-sc-6a11aa"></a>[How Heavily Are PhD Students Offloading Their Scientific Writing to AI? Evidence from US STEM PhD Dissertations](https://www.nber.org/papers/w35859) | NBER Working Paper 35859 · 2026<br>预印本 / 工作论文 | 将美国 STEM 博士论文中的 AI 写作信号与毕业生特征和职业去向关联起来；结果属于观察性证据。 |
 | <a id="p-science-at-the-frontier-how-scientists-use-chatg-9cd786"></a>[Science at the Frontier: How Scientists Use ChatGPT](https://openai.com/index/science-at-the-frontier/) | OpenAI research report · 2026<br>报告 | 分析科学家在各类科研任务中使用 ChatGPT 的方式，以及他们自报的时间节省和对科学发现的预期。 |
 | <a id="p-the-diffusion-of-artificial-intelligence-methods-55a11a"></a>[The diffusion of artificial intelligence methods in scientific research: growth pattern, disciplinary variation, and task alignment](https://doi.org/10.1016/j.joi.2026.101858) | Journal of Informetrics · 2026 | 将 AI 方法在各学科的扩散与具体科研任务联系起来，比较不同方法的使用位置。 |
-| <a id="p-delving-into-llm-assisted-writing-in-biomedical-dd585a"></a>[Delving into LLM-assisted writing in biomedical publications through excess vocabulary](https://doi.org/10.1126/sciadv.adt3813) | Science Advances · 2025 | 通过生物医学摘要中的超额词汇，估计 LLM 辅助写作普及程度的下界。 |
-| <a id="p-drivers-and-barriers-of-ai-adoption-and-use-in-s-693252"></a>[Drivers and barriers of AI adoption and use in scientific research](https://doi.org/10.1016/j.techfore.2025.124303) | Technological Forecasting and Social Change · 2025 | 考察合作网络、机构经验和研究者特征如何与 AI 的首次采用及持续使用相关。 |
-| <a id="p-quantifying-large-language-model-usage-in-scient-df18ed"></a>[Quantifying large language model usage in scientific papers](https://www.nature.com/articles/s41562-025-02273-8)<br>[代码](https://github.com/Weixin-Liang/Mapping-the-Increasing-Use-of-LLMs-in-Scientific-Papers) | Nature Human Behaviour · 2025 | 从总体词频变化估计预印本与已发表论文中的 LLM 辅助写作比例。 |
-| <a id="p-quantifying-the-use-and-potential-benefits-of-ar-851dc7"></a>[Quantifying the use and potential benefits of artificial intelligence in scientific research](https://www.nature.com/articles/s41562-024-02020-5) | Nature Human Behaviour · 2024 | 测量不同学科的 AI 使用及其相关收益，并揭示技能供给与受益群体之间的不均衡。 |
-| <a id="p-artificial-intelligence-adoption-in-the-physical-73daac"></a>[Artificial intelligence adoption in the physical sciences, natural sciences, life sciences, social sciences and the arts and humanities: A bibliometric analysis of research publications from 1960-2021](https://doi.org/10.1016/j.techsoc.2023.102260) | Technology in Society · 2023 | 利用 1960—2021 年的论文记录，描绘 AI 在自然科学、社会科学和人文学科中的长期扩散。 |
-| <a id="p-artificial-intelligence-in-science-an-emerging-g-c46d0f"></a>[Artificial intelligence in science: An emerging general method of invention](https://doi.org/10.1016/j.respol.2022.104604) | Research Policy · 2022 | 追踪神经网络方法在不同学科中的扩散，讨论 AI 如何成为跨领域的发明方法。 |
+| <a id="p-what-ai-editing-changes-in-scientific-abstracts-002690"></a>[What AI editing changes in scientific abstracts, and what remains when the AI is asked to sound human](https://doi.org/10.1186/s41073-026-00269-0)<br>[数据](https://doi.org/10.5281/zenodo.21651882) | Research Integrity and Peer Review · 2026 | 对 1,501 篇牙科摘要进行 Claude 控制改写，发现模仿人类写作的指令仅部分消除措辞与可读性变化；不能据此判定单篇论文是否使用 AI。 |
 
 <a id="impact-productivity"></a>
 ### 科研生产力与组织方式
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
+| <a id="p-the-impact-of-artificial-intelligence-on-innovat-a1bc19"></a>[The Impact of Artificial Intelligence on Innovation: An Exploratory Analysis](https://www.nber.org/books-and-chapters/economics-artificial-intelligence-agenda/impact-artificial-intelligence-innovation-exploratory-analysis) | The Economics of Artificial Intelligence: An Agenda · 2019<br>书籍章节 | 提出将 AI 视为通用发明方法的分析框架，讨论其对研发组织、数据获取与创新竞争的影响。 |
+| <a id="p-algorithmic-management-in-scientific-research-db2e7a"></a>[Algorithmic management in scientific research](https://doi.org/10.1016/j.respol.2024.104985) | Research Policy · 2024 | 研究众包科研项目如何用 AI 分配任务、协调协作、激励参与和支持学习，并比较采用这类管理方式的项目特征。 |
+| <a id="p-artificial-intelligence-and-scientific-discovery-26bf03"></a>[Artificial intelligence and scientific discovery: a model of prioritized search](https://doi.org/10.1016/j.respol.2024.104989) | Research Policy · 2024 | 建立理论模型，分析更准确的预测如何改善假设搜索，以及实验验证能力为何可能成为瓶颈。 |
+| <a id="p-scientific-production-in-the-era-of-large-langua-026c91"></a>[Scientific production in the era of large language models](https://doi.org/10.1126/science.adw3000) | Science · 2025 | 研究 LLM 写作信号、论文产出和文献使用；其中生产力效应的识别受到后续 PNAS 研究的质疑。 |
 | <a id="p-ai-in-science-2df452"></a>[AI in Science](https://www.nber.org/papers/w34953) | NBER Working Paper 34953 · 2026<br>预印本 / 工作论文 | 从科研任务出发分析 AI 对知识生产的影响，强调研究环节差异与科研技能的互补作用。 |
 | <a id="p-ai-in-science-when-and-where-it-makes-a-differen-e446af"></a>[AI in science: When and where it makes a difference](https://doi.org/10.1016/j.respol.2026.105478)<br>[代码](https://github.com/merlino-sb/AI_in_science_ResPol) | Research Policy · 2026 | 比较不同学科中 AI 使用与新颖性、引用影响的关联，并考察采用程度和知识结构差异。 |
+| <a id="p-ai-assisted-teams-outperform-ai-led-teams-but-no-faddf0"></a>[AI-assisted teams outperform AI-led teams but not human-only teams in assessing research reproducibility in quantitative social science](https://doi.org/10.1073/pnas.2524747123)<br>[代码](https://github.com/I4Replication/AI-Games) · [数据](https://osf.io/sz2g8/) | PNAS · 2026 | 随机分配研究者以纯人工、AI 辅助或 AI 主导方式复核已发表研究；在该实验设置下，AI 辅助组整体表现未优于纯人工组，AI 主导组表现较弱。 |
 | <a id="p-artificial-intelligence-in-science-returns-reall-409f4d"></a>[Artificial Intelligence in Science: Returns, Reallocation, and Reorganization](https://arxiv.org/abs/2603.27956) | arXiv · 2026<br>预印本 / 工作论文 | 利用科研申请与产出数据，考察 AI 采用与预算配置、团队规模及科研组织方式的关系。 |
+| <a id="p-generative-ai-adoption-and-scientific-output-qua-3a123a"></a>[Generative AI adoption and scientific output: Quasi-experimental evidence on heterogeneous changes across 26 disciplines](https://doi.org/10.1016/j.joi.2026.101890)<br>[数据](https://doi.org/10.5281/zenodo.23478840) | Journal of Informetrics · 2026 | 比较 ChatGPT 发布后 26 个学科的论文产出变化，发现总体增幅不显著，不同学科的变化有所差异，估计结果也受 AI 采用测量方式影响。 |
 | <a id="p-how-artificial-intelligence-shapes-science-evide-5bfb19"></a>[How Artificial Intelligence Shapes Science: Evidence from AlphaFold](https://www.nber.org/papers/w35143) | NBER Working Paper 35143 · 2026<br>预印本 / 工作论文 | 考察 AlphaFold 出现后，实验结构测定及原先缺乏结构信息的蛋白质研究发生了哪些变化。 |
+| <a id="p-llms-and-the-organization-of-scientific-work-5af957"></a>[LLMs and the Organization of Scientific Work](https://arxiv.org/abs/2611.02996) | arXiv · 2026<br>预印本 / 工作论文 | 利用 CRediT 作者贡献声明，考察 ChatGPT 发布后科研团队中的任务专门化与分工变化，发现新组建团队的变化更明显。 |
 | <a id="p-scientific-discovery-in-the-age-of-ai-and-superc-9b4135"></a>[Scientific discovery in the age of AI and supercomputing](https://www.nature.com/articles/s41598-026-63438-7) | Scientific Reports · 2026 | 研究 AI、高性能计算与科学新颖性之间的关联，同时考察计算资源获取的不平等。 |
 | <a id="p-scientific-production-in-the-era-of-large-langua-12fd1e"></a>[Scientific production in the era of large language models: Outcome-triggered treatment timing and spurious event-study dynamics](https://www.pnas.org/doi/10.1073/pnas.2618638123) | PNAS · 2026 | 说明以首篇被检测为 AI 辅助的论文确定采用时间，可能在不存在因果效应时也产生表面的生产力增长。 |
-| <a id="p-scientific-production-in-the-era-of-large-langua-026c91"></a>[Scientific production in the era of large language models](https://doi.org/10.1126/science.adw3000) | Science · 2025 | 研究 LLM 写作信号、论文产出和文献使用；其中生产力效应的识别受到后续 PNAS 研究的质疑。 |
-| <a id="p-artificial-intelligence-and-scientific-discovery-26bf03"></a>[Artificial intelligence and scientific discovery: a model of prioritized search](https://doi.org/10.1016/j.respol.2024.104989) | Research Policy · 2024 | 建立理论模型，分析更准确的预测如何改善假设搜索，以及实验验证能力为何可能成为瓶颈。 |
 
 <a id="impact-knowledge"></a>
 ### 知识探索与科学多样性
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
+| <a id="p-automation-research-technology-and-researchers-t-90648c"></a>[Automation, Research Technology, and Researchers’ Trajectories: Evidence from Computer Science and Electrical Engineering](https://doi.org/10.1287/orsc.2019.1308) | Organization Science · 2020 | 以 Kinect 动作感知技术的出现为契机，研究科研任务自动化如何改变知识产出，并推动研究者进入新的选题方向。 |
+| <a id="p-ai-language-tools-risk-scientific-diversity-and-89ba4a"></a>[AI language tools risk scientific diversity and innovation](https://www.nature.com/articles/s41562-023-01652-3) | Nature Human Behaviour · 2023<br>观点 | 讨论降低语言障碍与保留科学思想、表达方式多样性之间的张力。 |
+| <a id="p-artificial-intelligence-in-science-challenges-op-1b7481"></a>[Artificial Intelligence in Science: Challenges, Opportunities and the Future of Research](https://doi.org/10.1787/a8d820bd-en) | OECD · 2023<br>报告 | 汇集 AI 在科学中应用的研究与政策讨论，涉及科研生产力、资源获取、基础设施、科研职业与治理。 |
+| <a id="p-artificial-intelligence-and-illusions-of-underst-a11179"></a>[Artificial intelligence and illusions of understanding in scientific research](https://www.nature.com/articles/s41586-024-07146-0) | Nature · 2024<br>观点 | 讨论 AI 如何带来理解上的过度自信，并使科学问题、方法与观点趋于单一。 |
+| <a id="p-science-in-the-age-of-ai-how-artificial-intellig-0a1dcd"></a>[Science in the age of AI: How artificial intelligence is changing the nature and method of scientific research](https://royalsociety.org/news-resources/projects/science-in-the-age-of-ai/) | The Royal Society · 2024<br>报告 | 综述 AI 对科研方法、科研诚信、技能培养、研究机构和科学治理的影响。 |
+| <a id="p-a-quest-for-ai-knowledge-51b2ee"></a>[A Quest for AI Knowledge](https://www.nber.org/papers/w33566) | NBER Working Paper 33566 · 2025<br>预印本 / 工作论文 | 通过理论模型分析 AI 能力与评价激励如何改变研究者在巩固既有知识和探索新问题之间的选择。 |
 | <a id="p-ai-assisted-writing-and-the-reorganization-of-sc-156182"></a>[AI-assisted writing and the reorganization of scientific knowledge](https://arxiv.org/abs/2604.14126) | arXiv · 2026<br>预印本 / 工作论文 | 分析 AI 写作强度与引文颠覆性、知识重组的关联，发现二者并不必然同步变化。 |
 | <a id="p-artificial-intelligence-tools-expand-scientists-e4fd4f"></a>[Artificial intelligence tools expand scientists’ impact but contract science’s focus](https://www.nature.com/articles/s41586-025-09922-y) | Nature · 2026 | 将 AI 采用与研究者个人影响力联系起来，同时观察到科学整体的议题覆盖范围收窄。 |
 | <a id="p-citing-less-critically-llms-reshape-the-rhetoric-7080c2"></a>[Citing Less Critically: LLMs Reshape the Rhetoric and Reach of Scientific Citation](https://aclanthology.org/2026.emnlp-main.725/) | EMNLP · 2026 | 比较人类与模型生成的引文语境，考察批判性、被引论文知名度及作者关系距离的差异。 |
 | <a id="p-how-ai-impacts-the-quest-for-knowledge-evidence-8f67fe"></a>[How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2](https://www.nber.org/papers/w36045) | NBER Working Paper 36045 · 2026<br>预印本 / 工作论文 | 考察 AlphaFold2 预测置信度与两类实验的关系：拓展蛋白质结构知识边界，或深化已有知识。 |
 | <a id="p-the-rise-of-large-language-models-and-the-direct-4c9df0"></a>[The rise of large language models and the direction and impact of US federal research funding](https://doi.org/10.1073/pnas.2601439123) | PNAS · 2026 | 将 NSF、NIH 申请中的 AI 写作信号与既有资助项目相似度、获资助概率及后续产出联系起来。 |
 | <a id="p-use-ai-to-heterogenize-science-330b54"></a>[Use AI to heterogenize science](https://www.nature.com/articles/s41562-026-02618-x) | Nature Human Behaviour · 2026<br>观点 | 主张让 AI 帮助拓宽科学探索的差异性，而非进一步强化惯常表达与评价激励。 |
-| <a id="p-a-quest-for-ai-knowledge-51b2ee"></a>[A Quest for AI Knowledge](https://www.nber.org/papers/w33566) | NBER Working Paper 33566 · 2025<br>预印本 / 工作论文 | 通过理论模型分析 AI 能力与评价激励如何改变研究者在巩固既有知识和探索新问题之间的选择。 |
-| <a id="p-artificial-intelligence-and-illusions-of-underst-a11179"></a>[Artificial intelligence and illusions of understanding in scientific research](https://www.nature.com/articles/s41586-024-07146-0) | Nature · 2024<br>观点 | 讨论 AI 如何带来理解上的过度自信，并使科学问题、方法与观点趋于单一。 |
-| <a id="p-science-in-the-age-of-ai-how-artificial-intellig-0a1dcd"></a>[Science in the age of AI: How artificial intelligence is changing the nature and method of scientific research](https://royalsociety.org/news-resources/projects/science-in-the-age-of-ai/) | The Royal Society · 2024<br>报告 | 综述 AI 对科研方法、科研诚信、技能培养、研究机构和科学治理的影响。 |
-| <a id="p-ai-language-tools-risk-scientific-diversity-and-89ba4a"></a>[AI language tools risk scientific diversity and innovation](https://www.nature.com/articles/s41562-023-01652-3) | Nature Human Behaviour · 2023<br>观点 | 讨论降低语言障碍与保留科学思想、表达方式多样性之间的张力。 |
 
 <a id="impact-inequality"></a>
 ### 资源获取、地理与语言差异
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
+| <a id="p-the-global-geography-of-artificial-intelligence-503b33"></a>[The global geography of artificial intelligence in life science research](https://www.nature.com/articles/s41467-024-51714-x) | Nature Communications · 2024 | 描绘生命科学 AI 研究在论文产出、发表渠道与引用影响上的地理差异。 |
+| <a id="p-ai-in-peer-review-can-artificial-intelligence-be-82ef69"></a>[AI in peer review: can artificial intelligence be an ally in reducing gender and geographical gaps in peer review? A randomized trial](https://doi.org/10.1186/s41073-025-00182-y) | Research Integrity and Peer Review · 2025 | 比较不同提示下 GPT-4o 为生物医学稿件推荐的审稿人名单，考察性别与地域多样性要求如何改变推荐结果。 |
+| <a id="p-gender-disparities-in-the-impact-of-generative-a-642180"></a>[Gender disparities in the impact of generative artificial intelligence: Evidence from academia](https://doi.org/10.1093/pnasnexus/pgae591) | PNAS Nexus · 2025 | 结合预印本记录与研究者调查，考察 ChatGPT 出现后论文产出变化及自报 AI 使用中的性别差异。 |
 | <a id="p-ai-for-scientific-discovery-is-a-social-problem-4da415"></a>[AI for scientific discovery is a social problem](https://doi.org/10.1016/j.patter.2026.101497) | Patterns · 2026<br>观点 | 讨论科研激励、合作、数据实践与基础设施如何决定谁能够从 AI 科研中受益。 |
 | <a id="p-ai-in-academic-publishing-for-non-native-english-ec1759"></a>[AI In Academic Publishing for Non-Native English Speakers: The Good, the Bot, and the Ugly](https://doi.org/10.1002/leap.2070) | Learned Publishing · 2026 | 通过混合方法研究，了解非英语母语研究者感受到的 AI 写作收益、局限与担忧。 |
 | <a id="p-does-scientific-writing-converge-to-u-s-english-69a341"></a>[Does scientific writing converge to U.S. english? evidence from generative AI-assisted publications](https://doi.org/10.1007/s11192-026-05774-z) | Scientometrics · 2026 | 考察 ChatGPT 发布后，非英语国家论文的语言表达是否更接近美国科学英语样本。 |
-| <a id="p-the-global-geography-of-artificial-intelligence-503b33"></a>[The global geography of artificial intelligence in life science research](https://www.nature.com/articles/s41467-024-51714-x) | Nature Communications · 2024 | 描绘生命科学 AI 研究在论文产出、发表渠道与引用影响上的地理差异。 |
+| <a id="p-is-generative-ai-reshaping-academic-practices-wo-9db86b"></a>[Is generative AI reshaping academic practices worldwide? A survey of adoption, benefits, and concerns](https://doi.org/10.1016/j.ipm.2025.104350) | Information Processing &amp; Management · 2026 | 比较 20 个国家有论文发表经历的学者使用生成式 AI 的情况，呈现性别、学科、国家与学术角色之间的差异。 |
 
 <a id="impact-publishing"></a>
 ### 学术出版与同行评审制度
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
-| <a id="p-ai-will-reorganize-science-will-research-remain-17c8bf"></a>[AI will reorganize science. Will research remain a human enterprise?](https://doi.org/10.1073/pnas.2610088123) | PNAS · 2026<br>观点 | 讨论 AI 辅助写作、评价和制度激励之间的循环关系，以及这些变化对人类科学判断的意义。 |
-| <a id="p-more-versus-better-artificial-intelligence-incen-1105db"></a>[More Versus Better: Artificial Intelligence, Incentives, and the Emerging Crisis in Peer Review](https://doi.org/10.1287/orsc.2026.ed.v37.n3) | Organization Science · 2026<br>观点 | 结合一家期刊的投稿与评审记录，讨论 AI 写作信号、发表激励与编辑负担如何相互作用。 |
 | <a id="p-monitoring-ai-modified-content-at-scale-a-case-s-2a5c87"></a>[Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews](https://proceedings.mlr.press/v235/liang24b.html) | ICML · 2024 | 提出总体层面的 AI 改写文本估计方法，并将其用于会议同行评审报告。 |
+| <a id="p-ai-will-reorganize-science-will-research-remain-17c8bf"></a>[AI will reorganize science. Will research remain a human enterprise?](https://doi.org/10.1073/pnas.2610088123) | PNAS · 2026<br>观点 | 讨论 AI 辅助写作、评价和制度激励之间的循环关系，以及这些变化对人类科学判断的意义。 |
+| <a id="p-human-ai-collaboration-in-science-at-scale-a-glo-39276c"></a>[Human-AI Collaboration in Science at Scale: A Global Large-scale Randomized Field Experiment](https://arxiv.org/abs/2605.24180) | arXiv · 2026<br>预印本 / 工作论文 | 通过全球随机实地实验发现，向作者提供 AI 生成的稿件反馈会增加修订及后续 AI 使用，职业生涯早期及非英语主导地区作者的反应更明显。 |
+| <a id="p-llm-assisted-writing-and-citation-advantage-evid-c7359e"></a>[LLM-assisted writing and citation advantage: evidence from scientific publications before and after ChatGPT release](https://doi.org/10.1007/s11192-026-05805-9) | Scientometrics · 2026 | 分析论文中检测到的 LLM 写作特征与后续被引次数的关系，考察 AI 辅助表达如何影响学术可见度与计量评价。 |
+| <a id="p-more-versus-better-artificial-intelligence-incen-1105db"></a>[More Versus Better: Artificial Intelligence, Incentives, and the Emerging Crisis in Peer Review](https://doi.org/10.1287/orsc.2026.ed.v37.n3) | Organization Science · 2026<br>观点 | 结合一家期刊的投稿与评审记录，讨论 AI 写作信号、发表激励与编辑负担如何相互作用。 |
 
 <a id="impact-integrity"></a>
 ### 科研诚信与学术记录
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
-| <a id="p-ghostcite-a-large-scale-analysis-of-citation-val-43e6bd"></a>[GhostCite: A Large-Scale Analysis of Citation Validity in the Age of Large Language Models](https://arxiv.org/abs/2602.06718) | arXiv · 2026<br>预印本 / 工作论文 | 结合模型生成引文测试、已发表论文审查和研究者调查，分析无效参考文献问题。 |
-| <a id="p-llm-hallucinations-in-the-wild-large-scale-evide-07d143"></a>[LLM hallucinations in the wild: Large-scale evidence from non-existent citations](https://arxiv.org/abs/2605.07723) | arXiv · 2026<br>预印本 / 工作论文 | 大规模审查学术参考文献，分析不存在的引文及其与 AI 写作信号、学术荣誉分配的关系。 |
-| <a id="p-gpt-fabricated-scientific-papers-on-google-schol-dcedb1"></a>[GPT-fabricated scientific papers on Google Scholar: Key features, spread, and implications for preempting evidence manipulation](https://doi.org/10.37016/mr-2020-156)<br>[数据](https://doi.org/10.7910/DVN/WUVD8X) | Harvard Kennedy School Misinformation Review · 2024 | 分析 Google Scholar 收录的疑似 GPT 生成论文及其在学术信息系统中的传播。 |
 | <a id="p-fabrication-and-errors-in-the-bibliographic-cita-07b0c8"></a>[Fabrication and errors in the bibliographic citations generated by ChatGPT](https://www.nature.com/articles/s41598-023-41032-5) | Scientific Reports · 2023 | 审查 ChatGPT 生成的跨主题论文中的虚构参考文献和书目信息错误。 |
 | <a id="p-gpt-detectors-are-biased-against-non-native-engl-6c895c"></a>[GPT detectors are biased against non-native English writers](https://doi.org/10.1016/j.patter.2023.100779)<br>[数据](https://doi.org/10.5281/zenodo.7893958) | Patterns · 2023 | 发现若干 AI 文本检测器会误判非英语母语者的写作，为 AI 采用研究提出重要测量警示。 |
+| <a id="p-gpt-fabricated-scientific-papers-on-google-schol-dcedb1"></a>[GPT-fabricated scientific papers on Google Scholar: Key features, spread, and implications for preempting evidence manipulation](https://doi.org/10.37016/mr-2020-156)<br>[数据](https://doi.org/10.7910/DVN/WUVD8X) | Harvard Kennedy School Misinformation Review · 2024 | 分析 Google Scholar 收录的疑似 GPT 生成论文及其在学术信息系统中的传播。 |
+| <a id="p-ghostcite-a-large-scale-analysis-of-citation-val-43e6bd"></a>[GhostCite: A Large-Scale Analysis of Citation Validity in the Age of Large Language Models](https://arxiv.org/abs/2602.06718) | arXiv · 2026<br>预印本 / 工作论文 | 结合模型生成引文测试、已发表论文审查和研究者调查，分析无效参考文献问题。 |
+| <a id="p-llm-hallucinations-in-the-wild-large-scale-evide-07d143"></a>[LLM hallucinations in the wild: Large-scale evidence from non-existent citations](https://arxiv.org/abs/2605.07723) | arXiv · 2026<br>预印本 / 工作论文 | 大规模审查学术参考文献，分析不存在的引文及其与 AI 写作信号、学术荣誉分配的关系。 |
 
 [返回目录](#contents)
 
@@ -156,77 +172,90 @@ AI 能否判断研究质量、新颖性、影响力与证据强度？这里既�
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
-| <a id="p-in-which-fields-do-chatgpt-scores-align-more-clo-d8d152"></a>[In Which Fields Do ChatGPT Scores Align More Closely with Research Quality than Do Citation Rates?](https://www.degruyterbrill.com/document/doi/10.1515/jdis-2026-0058/html) | Journal of Data and Information Science · 2026 | 以院系层面的 REF 平均质量分数为参照，在 34 个领域比较 ChatGPT 评分与引文率。 |
-| <a id="p-large-language-models-for-post-publication-peer-589827"></a>[Large language models for post-publication peer review: Evidence from expert recommendations and citation indicators](https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.70139) | Journal of the Association for Information Science and Technology · 2026 | 基于 H1 Connect 专家推荐，比较粗粒度筛选与细粒度评分，发现后者明显更难。 |
+| <a id="p-estimating-the-deep-replicability-of-scientific-757093"></a>[Estimating the deep replicability of scientific findings using human and artificial intelligence](https://doi.org/10.1073/pnas.1909046117) | PNAS · 2020 | 以已有复现结果训练模型并检验跨研究泛化；预测可复现性并不等同于实际完成复现。 |
+| <a id="p-a-discipline-wide-investigation-of-the-replicabi-aee186"></a>[A discipline-wide investigation of the replicability of Psychology papers over the past two decades](https://doi.org/10.1073/pnas.2208863120) | PNAS · 2023 | 将文本模型用于估计心理学论文的复现概率，其对心理学各分支的推断引发了关于训练数据与泛化能力的讨论。 |
+| <a id="p-the-limitations-of-machine-learning-models-for-p-e0ca6f"></a>[The limitations of machine learning models for predicting scientific replicability](https://doi.org/10.1073/pnas.2307596120) | PNAS · 2023<br>观点 | 讨论以小规模、选择性样本训练的模型能否推断整个学科的可复现性，指出代表性、统计报告和预测效度问题。 |
+| <a id="p-can-chatgpt-evaluate-research-quality-ed0115"></a>[Can ChatGPT evaluate research quality?](https://www.j-jdis.com/EN/10.2478/jdis-2024-0013) | Journal of Data and Information Science · 2024 | 将 ChatGPT 多次评分与一位作者对自己 51 篇论文的评价比较，细粒度质量区分仍有局限。 |
 | <a id="p-assessing-the-societal-influence-of-academic-res-5643bc"></a>[Assessing the societal influence of academic research with ChatGPT: Impact case study evaluations](https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/asi.25021) | Journal of the Association for Information Science and Technology · 2025 | 以院系 REF 社会影响评分为参照，检验输入章节和评价指令对 ChatGPT 案例评分的影响。 |
 | <a id="p-estimating-the-quality-of-published-medical-rese-e9eca6"></a>[Estimating the quality of published medical research with ChatGPT](https://doi.org/10.1016/j.ipm.2025.104123) | Information Processing &amp; Management · 2025 | 以 9,872 篇临床医学论文和院系 REF 评分重新检验质量预测，考察模型评分与引文指标的差异。 |
 | <a id="p-evaluating-research-quality-with-large-language-5b8779"></a>[Evaluating research quality with Large Language Models: An analysis of ChatGPT’s effectiveness with different settings and inputs](https://www.j-jdis.com/EN/10.2478/jdis-2025-0011) | Journal of Data and Information Science · 2025 | 以 51 篇论文为案例，比较输入内容、模型选择和评价指令对质量评分的影响。 |
 | <a id="p-in-which-fields-can-chatgpt-detect-journal-artic-22270f"></a>[In which fields can ChatGPT detect journal article quality? An evaluation of REF2021 results](https://eprints.whiterose.ac.uk/id/eprint/230783/) | Trends in Information Management · 2025 | 比较 34 个学科的标题摘要评分与院系 REF 均分，显示明显的学科差异。 |
 | <a id="p-journal-quality-factors-from-chatgpt-more-meanin-979b12"></a>[Journal Quality Factors from ChatGPT: More meaningful than Impact Factors?](https://www.j-jdis.com/EN/10.2478/jdis-2025-0016) | Journal of Data and Information Science · 2025 | 将模型对论文评分的期刊均值，与 25 个学科的国家期刊分级和引文指标比较。 |
 | <a id="p-research-quality-evaluation-by-ai-in-the-era-of-fed549"></a>[Research quality evaluation by AI in the era of large language models: advantages, disadvantages, and systemic effects – An opinion paper](https://link.springer.com/article/10.1007/s11192-025-05361-8) | Scientometrics · 2025<br>观点 | 讨论 AI 质量指标能为科学计量补充什么，以及它们可能如何改变科研激励。 |
-| <a id="p-can-chatgpt-evaluate-research-quality-ed0115"></a>[Can ChatGPT evaluate research quality?](https://www.j-jdis.com/EN/10.2478/jdis-2024-0013) | Journal of Data and Information Science · 2024 | 将 ChatGPT 多次评分与一位作者对自己 51 篇论文的评价比较，细粒度质量区分仍有局限。 |
-| <a id="p-estimating-the-deep-replicability-of-scientific-757093"></a>[Estimating the deep replicability of scientific findings using human and artificial intelligence](https://doi.org/10.1073/pnas.1909046117) | PNAS · 2020 | 以已有复现结果训练模型并检验跨研究泛化；预测可复现性并不等同于实际完成复现。 |
+| <a id="p-human-ai-collaboration-for-estimating-scientific-63969a"></a>[Human-AI Collaboration for Estimating Scientific Replicability](https://doi.org/10.3233/FAIA260502) | HHAI · 2026 | 让研究者与受训算法智能体在预测市场中共同判断复现结果，比较人机协作、纯人工与纯算法市场的表现。 |
+| <a id="p-in-which-fields-do-chatgpt-scores-align-more-clo-d8d152"></a>[In Which Fields Do ChatGPT Scores Align More Closely with Research Quality than Do Citation Rates?](https://www.degruyterbrill.com/document/doi/10.1515/jdis-2026-0058/html) | Journal of Data and Information Science · 2026 | 以院系层面的 REF 平均质量分数为参照，在 34 个领域比较 ChatGPT 评分与引文率。 |
+| <a id="p-innovations-in-machine-assessment-of-replicabili-ca82d3"></a>[Innovations in machine assessment of replicability](https://osf.io/preprints/metaarxiv/bdmte_v1) | MetaArXiv · 2026<br>预印本 / 工作论文 | 比较 SCORE 项目中的三种自动复现评价方法，发现它们与人工预测有一定一致性，却难以区分实际复现结果。 |
+| <a id="p-large-language-models-for-post-publication-peer-589827"></a>[Large language models for post-publication peer review: Evidence from expert recommendations and citation indicators](https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.70139) | Journal of the Association for Information Science and Technology · 2026 | 基于 H1 Connect 专家推荐，比较粗粒度筛选与细粒度评分，发现后者明显更难。 |
 
 <a id="evaluation-novelty"></a>
 ### 新颖性、原创性与科学贡献
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
+| <a id="p-measuring-novelty-in-science-with-word-embedding-e0a2a6"></a>[Measuring novelty in science with word embedding](https://doi.org/10.1371/journal.pone.0254034)<br>[代码](https://github.com/DeyunYinWIPO/Novelty/) | PLOS ONE · 2021 | 根据参考文献之间的语义距离测量组合新颖性，并与研究者自评和后续引文进行比较。 |
+| <a id="p-combination-of-research-questions-and-methods-a-916ea6"></a>[Combination of research questions and methods: A new measurement of scientific novelty](https://doi.org/10.1016/j.joi.2022.101282) | Journal of Informetrics · 2022 | 从研究问题与方法的组合入手，结合术语的年龄、频率和语义相似性测量论文新颖性。 |
+| <a id="p-identify-novel-elements-of-knowledge-with-word-e-f7f2ce"></a>[Identify novel elements of knowledge with word embedding](https://doi.org/10.1371/journal.pone.0284567) | PLOS ONE · 2023 | 区分新知识元素与知识的新组合，并用 800 位研究者的新颖性自评检验基于词嵌入的测度。 |
+| <a id="p-measuring-the-novelty-of-scientific-publications-d08a57"></a>[Measuring the novelty of scientific publications: A fastText and local outlier factor approach](https://doi.org/10.1016/j.joi.2023.101450) | Journal of Informetrics · 2023 | 结合标题嵌入与局部异常检测计算新颖性，并在一本生物医学期刊中与 Faculty Opinions 的专家标签比较。 |
+| <a id="p-evaluating-and-enhancing-large-language-models-f-3a8fb1"></a>[Evaluating and Enhancing Large Language Models for Novelty Assessment in Scholarly Publications](https://aclanthology.org/2025.aisd-main.5/) | AISD workshop · 2025 | 提出 SchNovel 与检索辅助评价方法；其论文配对标签以较晚发表作为更新颖的代理。 |
+| <a id="p-harnessing-large-language-models-for-scientific-043582"></a>[Harnessing Large Language Models for Scientific Novelty Detection](https://arxiv.org/abs/2505.24615)<br>[代码与数据](https://github.com/SenticNet/novelty-detection) | arXiv · 2025<br>预印本 / 工作论文 | 构建营销学和 NLP 新颖性数据集，探索按研究想法而非表面措辞检索相关工作。 |
+| <a id="p-semnovel-a-new-approach-to-detecting-semantic-no-bc3406"></a>[SemNovel - A new approach to detecting semantic novelty of biomedical publications using embeddings of large language models](https://doi.org/10.1016/j.jbi.2025.104952) | Journal of Biomedical Informatics · 2025 | 以嵌入空间中论文与既有生物医学文献的距离衡量语义新颖性，并考察其与后续引文及标志性发现的关系。 |
 | <a id="p-domain-agnostic-features-for-robust-novelty-asse-aca9a5"></a>[Domain agnostic features for robust novelty assessment of scientific publication](https://link.springer.com/article/10.1007/s11192-026-05687-x) | Scientometrics · 2026 | 利用词元损失模式和时间新旧标签研究三个 STEM 学科的论文新颖性，并检验改写后的稳定性。 |
 | <a id="p-is-this-idea-novel-an-automated-benchmark-for-ju-44777a"></a>[Is This Idea Novel? An Automated Benchmark for Judgment of Research Ideas](https://aclanthology.org/2026.lrec-1.370/)<br>[代码与数据](https://github.com/TimSchopf/RINoBench) | LREC · 2026 | 提出 RINoBench，将模型的新颖性评分及解释与 1,381 个研究想法的专家判断比较。 |
 | <a id="p-novbench-evaluating-large-language-models-on-aca-a2a1a1"></a>[NovBench: Evaluating Large Language Models on Academic Paper Novelty Assessment](https://aclanthology.org/2026.findings-acl.1607/)<br>[代码](https://github.com/njust-winchy/llm4novelty) | Findings of ACL · 2026 | 以 1,684 组论文—评审对为基础，从四个维度评价模型生成的新颖性意见。 |
+| <a id="p-old-ideas-novel-problems-the-instability-of-llm-0ba53e"></a>[Old Ideas, Novel Problems: The Instability of LLM-Based Novelty Evaluation](https://arxiv.org/abs/2610.02022)<br>[代码](https://github.com/allenai/novelty-eval) · [数据](https://huggingface.co/datasets/allenai/novelty-judge-bench) | arXiv · 2026<br>预印本 / 工作论文 | 检验提示、检索与评价形式如何改变新颖性判断，分别使用从评审提取的标签和带弱标签的生成想法进行比较。 |
 | <a id="p-on-the-limits-of-llm-as-judge-for-scientific-nov-0360bc"></a>[On the Limits of LLM-as-Judge for Scientific Novelty Assessment](https://arxiv.org/abs/2606.12071) | arXiv · 2026<br>预印本 / 工作论文 | 通过 RQ-Bench 比较模型与专家对研究问题的判断，揭示两者在新颖性偏好上的分歧。 |
 | <a id="p-sciimpact-a-multi-dimensional-multi-field-benchm-0d81b1"></a>[SciImpact: A Multi-Dimensional, Multi-Field Benchmark for Scientific Impact Prediction](https://aclanthology.org/2026.findings-acl.1445/) | Findings of ACL · 2026 | 结合引文、奖项、专利、媒体和研究产物信号，评测 19 个学科中的成对影响力预测。 |
-| <a id="p-evaluating-and-enhancing-large-language-models-f-3a8fb1"></a>[Evaluating and Enhancing Large Language Models for Novelty Assessment in Scholarly Publications](https://aclanthology.org/2025.aisd-main.5/) | AISD workshop · 2025 | 提出 SchNovel 与检索辅助评价方法；其论文配对标签以较晚发表作为更新颖的代理。 |
-| <a id="p-harnessing-large-language-models-for-scientific-043582"></a>[Harnessing Large Language Models for Scientific Novelty Detection](https://arxiv.org/abs/2505.24615) | arXiv · 2025<br>预印本 / 工作论文 | 构建营销学和 NLP 新颖性数据集，探索按研究想法而非表面措辞检索相关工作。 |
 
 <a id="evaluation-peer-review"></a>
 ### 同行评审与科研反馈
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
-| <a id="p-a-large-scale-randomized-study-of-large-language-d79e8e"></a>[A large-scale randomized study of large language model feedback in peer review](https://www.nature.com/articles/s42256-026-01188-x)<br>[代码](https://github.com/zou-group/review_feedback_agent) · [数据](https://openreview.net/group?id=ICLR.cc/2025/Conference) | Nature Machine Intelligence · 2026 | 在 ICLR 2025 中随机测试向人工审稿人提供反馈的智能体，考察评审质量与评审双方互动。 |
-| <a id="p-can-ai-be-a-good-peer-reviewer-a-survey-of-peer-af9406"></a>[Can AI Be a Good Peer Reviewer? A Survey of Peer Review Process, Evaluation, and the Future](https://aclanthology.org/2026.acl-long.1504/) | ACL · 2026<br>综述 | 梳理评审生成、作者回复、元评审与论文修改中的方法、数据和评价设计。 |
-| <a id="p-reviewgrounder-improving-review-substantiveness-056b48"></a>[ReviewGrounder: Improving Review Substantiveness with Rubric-Guided, Tool-Integrated Agents](https://aclanthology.org/2026.acl-long.1477/)<br>[代码](https://github.com/EigenTom/ReviewGrounder) | ACL · 2026 | 提出基于评审细则的 ReviewBench，并用工具型智能体为初稿批评补充针对该论文的证据。 |
+| <a id="p-can-we-automate-scientific-reviewing-94687a"></a>[Can We Automate Scientific Reviewing?](https://jair.org/index.php/jair/article/view/12862)<br>[代码与数据](https://github.com/neulab/ReviewAdvisor) | Journal of Artificial Intelligence Research · 2022 | 较早系统研究自动审稿的工作，区分意见覆盖面与批评的事实依据、建设性。 |
+| <a id="p-reviewergpt-an-exploratory-study-on-using-large-0c0131"></a>[ReviewerGPT? An Exploratory Study on Using Large Language Models for Paper Reviewing](https://arxiv.org/abs/2306.00622)<br>[代码](https://github.com/niharshah/ReviewerGPT2023) | arXiv · 2023<br>预印本 / 工作论文 | 分别测试找错、核对清单与论文比较，说明某项审稿任务上的表现不能代表整体评价能力。 |
+| <a id="p-agentreview-exploring-peer-review-dynamics-with-2e100a"></a>[AgentReview: Exploring Peer Review Dynamics with LLM Agents](https://aclanthology.org/2024.emnlp-main.70/) | EMNLP · 2024 | 模拟作者、审稿人与领域主席的互动，考察对评审行为的不同设定如何改变决定。 |
+| <a id="p-can-large-language-models-provide-useful-feedbac-87f977"></a>[Can Large Language Models Provide Useful Feedback on Research Papers? A Large-Scale Empirical Analysis](https://doi.org/10.1056/AIoa2400196) | NEJM AI · 2024 | 将 GPT-4 反馈与人工评审比较，并调查研究者对自己论文所获反馈的实际感受。 |
+| <a id="p-llms-assist-nlp-researchers-critique-paper-meta-f91153"></a>[LLMs Assist NLP Researchers: Critique Paper (Meta-)Reviewing](https://aclanthology.org/2024.emnlp-main.292/)<br>[代码与数据](https://github.com/jiangshdd/ReviewCritique) | EMNLP · 2024 | 构建带专家缺陷标注的 ReviewCritique，检验模型生成评审和识别评审问题的能力。 |
+| <a id="p-marg-multi-agent-review-generation-for-scientifi-16c25b"></a>[MARG: Multi-Agent Review Generation for Scientific Papers](https://arxiv.org/abs/2401.04259)<br>[代码](https://github.com/allenai/marg-reviewer) | arXiv · 2024<br>预印本 / 工作论文 | 将论文内容分配给不同专长的智能体，通过用户研究评估反馈的具体程度和实用性。 |
+| <a id="p-reviewer2-optimizing-review-generation-through-p-8c810b"></a>[Reviewer2: Optimizing Review Generation Through Prompt Generation](https://arxiv.org/abs/2402.10886)<br>[代码](https://github.com/ZhaolinGao/Reviewer2) · [数据](https://huggingface.co/datasets/GitBag/Reviewer2_PGE_cleaned) | arXiv · 2024<br>预印本 / 工作论文 | 先生成评审关注点，再撰写反馈，以覆盖更丰富的审稿意见。 |
 | <a id="p-mind-the-blind-spots-a-focus-level-evaluation-fr-7d54d9"></a>[Mind the Blind Spots: A Focus-Level Evaluation Framework for LLM Reviews](https://aclanthology.org/2025.emnlp-main.1805/)<br>[数据](https://figshare.com/s/d5adf26c802527dd0f62) | EMNLP · 2025 | 比较模型和专家在评审中关注什么，分析模型在指出不足时忽视新颖性的问题。 |
 | <a id="p-openreviewer-a-specialized-large-language-model-f8439b"></a>[OpenReviewer: A Specialized Large Language Model for Generating Critical Scientific Paper Reviews](https://aclanthology.org/2025.naacl-demo.44/) | NAACL System Demonstrations · 2025 | 利用专家评审微调开放模型，比较其批评性反馈和评分分布与通用模型的差别。 |
 | <a id="p-revieweval-an-evaluation-framework-for-ai-genera-deaf5b"></a>[ReviewEval: An Evaluation Framework for AI-Generated Reviews](https://aclanthology.org/2025.findings-emnlp.1120/) | Findings of EMNLP · 2025 | 从事实准确性、分析深度、建设性与规范遵循评价 AI 评审，并提出迭代生成评审的智能体。 |
 | <a id="p-reviewrl-towards-automated-scientific-review-wit-76233d"></a>[ReviewRL: Towards Automated Scientific Review with RL](https://aclanthology.org/2025.emnlp-main.857/) | EMNLP · 2025 | 结合文献检索、监督训练和强化学习，改进评审生成与评分一致性。 |
-| <a id="p-agentreview-exploring-peer-review-dynamics-with-2e100a"></a>[AgentReview: Exploring Peer Review Dynamics with LLM Agents](https://aclanthology.org/2024.emnlp-main.70/) | EMNLP · 2024 | 模拟作者、审稿人与领域主席的互动，考察对评审行为的不同设定如何改变决定。 |
-| <a id="p-can-large-language-models-provide-useful-feedbac-87f977"></a>[Can Large Language Models Provide Useful Feedback on Research Papers? A Large-Scale Empirical Analysis](https://doi.org/10.1056/AIoa2400196) | NEJM AI · 2024 | 将 GPT-4 反馈与人工评审比较，并调查研究者对自己论文所获反馈的实际感受。 |
-| <a id="p-llms-assist-nlp-researchers-critique-paper-meta-f91153"></a>[LLMs Assist NLP Researchers: Critique Paper (Meta-)Reviewing](https://aclanthology.org/2024.emnlp-main.292/)<br>[代码与数据](https://github.com/jiangshdd/ReviewCritique) | EMNLP · 2024 | 构建带专家缺陷标注的 ReviewCritique，检验模型生成评审和识别评审问题的能力。 |
-| <a id="p-marg-multi-agent-review-generation-for-scientifi-16c25b"></a>[MARG: Multi-Agent Review Generation for Scientific Papers](https://arxiv.org/abs/2401.04259)<br>[代码](https://github.com/allenai/marg-reviewer) | arXiv · 2024<br>预印本 / 工作论文 | 将论文内容分配给不同专长的智能体，通过用户研究评估反馈的具体程度与帮助。 |
-| <a id="p-reviewer2-optimizing-review-generation-through-p-8c810b"></a>[Reviewer2: Optimizing Review Generation Through Prompt Generation](https://arxiv.org/abs/2402.10886)<br>[代码](https://github.com/ZhaolinGao/Reviewer2) · [数据](https://huggingface.co/datasets/GitBag/Reviewer2_PGE_cleaned) | arXiv · 2024<br>预印本 / 工作论文 | 先生成评审关注点，再撰写反馈，以覆盖更丰富的审稿意见。 |
-| <a id="p-reviewergpt-an-exploratory-study-on-using-large-0c0131"></a>[ReviewerGPT? An Exploratory Study on Using Large Language Models for Paper Reviewing](https://arxiv.org/abs/2306.00622)<br>[代码](https://github.com/niharshah/ReviewerGPT2023) | arXiv · 2023<br>预印本 / 工作论文 | 分别测试找错、核对清单与论文比较，说明某项审稿任务上的表现不能代表整体评价能力。 |
-| <a id="p-can-we-automate-scientific-reviewing-94687a"></a>[Can We Automate Scientific Reviewing?](https://jair.org/index.php/jair/article/view/12862)<br>[代码与数据](https://github.com/neulab/ReviewAdvisor) | Journal of Artificial Intelligence Research · 2022 | 较早系统研究自动审稿的工作，区分意见覆盖面与批评的事实依据、建设性。 |
+| <a id="p-a-large-scale-randomized-study-of-large-language-d79e8e"></a>[A large-scale randomized study of large language model feedback in peer review](https://www.nature.com/articles/s42256-026-01188-x)<br>[代码](https://github.com/zou-group/review_feedback_agent) · [数据](https://openreview.net/group?id=ICLR.cc/2025/Conference) | Nature Machine Intelligence · 2026 | 在 ICLR 2025 中随机测试向人工审稿人提供反馈的智能体，考察评审质量与评审双方互动。 |
+| <a id="p-can-ai-be-a-good-peer-reviewer-a-survey-of-peer-af9406"></a>[Can AI Be a Good Peer Reviewer? A Survey of Peer Review Process, Evaluation, and the Future](https://aclanthology.org/2026.acl-long.1504/) | ACL · 2026<br>综述 | 梳理评审生成、作者回复、元评审与论文修改中的方法、数据和评价设计。 |
+| <a id="p-reviewgrounder-improving-review-substantiveness-056b48"></a>[ReviewGrounder: Improving Review Substantiveness with Rubric-Guided, Tool-Integrated Agents](https://aclanthology.org/2026.acl-long.1477/)<br>[代码](https://github.com/EigenTom/ReviewGrounder) | ACL · 2026 | 提出基于评审细则的 ReviewBench，并用工具型智能体为初稿批评补充针对该论文的证据。 |
 
 <a id="evaluation-reliability"></a>
 ### 偏见、可靠性与敏感性
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
+| <a id="p-affiliation-bias-in-peer-review-of-abstracts-by-8a19f7"></a>[Affiliation Bias in Peer Review of Abstracts by a Large Language Model](https://jamanetwork.com/journals/jama/fullarticle/2813511) | JAMA · 2024 | 在 30 篇医学摘要上替换机构信息；[后续重分析](https://pmc.ncbi.nlm.nih.gov/articles/PMC12004078/)质疑其较小录用率差异的统计显著性。 |
+| <a id="p-is-llm-a-reliable-reviewer-a-comprehensive-evalu-a49a0f"></a>[Is LLM a Reliable Reviewer? A Comprehensive Evaluation of LLM on Automatic Paper Reviewing Tasks](https://aclanthology.org/2024.lrec-main.816/) | LREC-COLING · 2024 | 评测评分预测与评审生成，并加入 197 道评审—修改问题，检验模型是否理解具体批评。 |
+| <a id="p-research-evaluation-with-chatgpt-is-it-age-count-34c1ac"></a>[Research evaluation with ChatGPT: is it age, country, length, or field biased?](https://link.springer.com/article/10.1007/s11192-025-05393-0) | Scientometrics · 2025 | 在 117,650 篇论文中考察发表年份、学科、国家和摘要长度与 ChatGPT 质量评分的关系。 |
 | <a id="p-author-metadata-affects-large-language-model-sco-7f62d6"></a>[Author metadata affects Large Language Model scores in scientific peer review](https://link.springer.com/article/10.1007/s44163-026-02268-y)<br>[代码与数据](https://github.com/rospocher/contextual-bias-in-llm-manuscript-evaluation) | Discover Artificial Intelligence · 2026 | 固定 80 篇论文内容，改变作者身份、机构和引文履历，测量评分及候选名单的变化。 |
 | <a id="p-bias-and-reliability-of-ai-based-peer-review-a-c-53ed22"></a>[Bias and Reliability of AI-Based Peer Review: A Comparative Study of ChatGPT and Claude Evaluating Scientific Abstracts](https://link.springer.com/article/10.1007/s11606-026-10806-8) | Journal of General Internal Medicine · 2026 | 替换虚构作者身份并重复评价 50 篇医学摘要，检验身份效应和评分可重复性。 |
+| <a id="p-generative-ai-bias-against-scientific-novelty-a-0f1ee4"></a>[Generative AI bias against scientific novelty: a cautionary tale from a small-sample evaluation of research proposals](https://doi.org/10.1007/s11192-026-05792-x) | Scientometrics · 2026 | 比较 GPT-4o 对 139 份申请书的排序与专家评分、资助决定，发现分歧更多出现在专家认为较新颖的申请上。 |
 | <a id="p-justice-in-judgment-unveiling-hidden-bias-in-llm-545414"></a>[Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews](https://aclanthology.org/2026.findings-acl.14/) | Findings of ACL · 2026 | 保持论文内容不变、替换作者信息，检验机构、性别、资历与发表记录对评审的影响。 |
 | <a id="p-large-language-models-and-human-judgement-in-sci-414868"></a>[Large language models and human judgement in scientific peer review: evidence from over 1000 published economics papers](https://onlinelibrary.wiley.com/doi/abs/10.1111/ecca.70076) | Economica · 2026 | 通过经济学论文的预注册实验，研究模型间评分差异及作者声望、机构信息引发的偏见。 |
 | <a id="p-large-language-models-as-peer-reviewers-prompt-s-7baa99"></a>[Large Language Models as Peer Reviewers: Prompt Sensitivity and Model-Dependent Reproducibility](https://doi.org/10.1016/j.acra.2026.04.046) | Academic Radiology · 2026 | 在不同模型和提示下重复评审 15 篇放射学论文，区分决定的稳定性与批评是否有原文依据。 |
 | <a id="p-llm-as-a-reviewer-benchmarking-their-ability-div-c77eff"></a>[LLM-as-a-Reviewer: Benchmarking Their Ability, Divergence, and Prompt Injection Resistance as Paper Reviewers](https://arxiv.org/abs/2605.25415) | arXiv · 2026<br>预印本 / 工作论文 | 在 898 篇论文上评测评分校准、与人工评审的差异，以及对隐藏提示注入的抵抗能力。 |
 | <a id="p-praib-peer-review-ai-benchmark-of-behaviour-of-l-d606f9"></a>[PRAIB: Peer Review AI Benchmark of Behaviour of LLM-Assisted Reviewing](https://arxiv.org/abs/2605.29815) | arXiv · 2026<br>预印本 / 工作论文 | 从具体程度、语言风格、评分和对具体缺陷的覆盖，比较模型与人工评审行为。 |
 | <a id="p-style-over-substance-linguistic-bias-in-llm-base-4bce67"></a>[Style over Substance? Linguistic Bias in LLM-based Peer Review](https://arxiv.org/abs/2610.35254) | arXiv · 2026<br>预印本 / 工作论文 | 在尽量保留科学内容的前提下改变语言风格，测试模型评审是否偏爱自信的表达。 |
-| <a id="p-research-evaluation-with-chatgpt-is-it-age-count-34c1ac"></a>[Research evaluation with ChatGPT: is it age, country, length, or field biased?](https://link.springer.com/article/10.1007/s11192-025-05393-0) | Scientometrics · 2025 | 在 117,650 篇论文中考察发表年份、学科、国家和摘要长度与 ChatGPT 质量评分的关系。 |
-| <a id="p-affiliation-bias-in-peer-review-of-abstracts-by-8a19f7"></a>[Affiliation Bias in Peer Review of Abstracts by a Large Language Model](https://jamanetwork.com/journals/jama/fullarticle/2813511) | JAMA · 2024 | 在 30 篇医学摘要上替换机构信息；[后续重分析](https://pmc.ncbi.nlm.nih.gov/articles/PMC12004078/)质疑其较小录用率差异的统计显著性。 |
-| <a id="p-is-llm-a-reliable-reviewer-a-comprehensive-evalu-a49a0f"></a>[Is LLM a Reliable Reviewer? A Comprehensive Evaluation of LLM on Automatic Paper Reviewing Tasks](https://aclanthology.org/2024.lrec-main.816/) | LREC-COLING · 2024 | 评测评分预测与评审生成，并加入 197 道评审—修改问题，检验模型是否理解具体批评。 |
 
 <a id="evaluation-benchmarks"></a>
 ### 评价数据集与评测基准
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
+| <a id="p-a-dataset-of-peer-reviews-peerread-collection-in-8a6090"></a>[A Dataset of Peer Reviews (PeerRead): Collection, Insights and NLP Applications](https://aclanthology.org/N18-1149/)<br>[代码与数据](https://github.com/allenai/PeerRead) | NAACL-HLT · 2018 | 提供论文初稿、录用决定和专家评审，为计算方法研究同行评审提供基础数据。 |
+| <a id="p-nlpeer-a-unified-resource-for-the-computational-58f8bd"></a>[NLPeer: A Unified Resource for the Computational Study of Peer Review](https://aclanthology.org/2023.acl-long.277/)<br>[代码](https://github.com/UKPLab/nlpeer) | ACL · 2023 | 整合不同发表渠道的论文与评审，并提供结构化文本、元数据和版本信息。 |
+| <a id="p-can-ai-validate-science-benchmarking-llms-on-cla-442d60"></a>[Can AI Validate Science? Benchmarking LLMs on Claim →Evidence Reasoning in AI Papers](https://aclanthology.org/2025.ijcnlp-long.127/) | IJCNLP–AACL · 2025 | 提出 CLAIM-BENCH，检验模型能否识别论文中的科学论断，并将其与分散在全文中的支持证据对应起来。 |
+| <a id="p-claimcheck-how-grounded-are-llm-critiques-of-sci-4d4bac"></a>[CLAIMCHECK: How Grounded are LLM Critiques of Scientific Papers?](https://aclanthology.org/2025.findings-emnlp.1185/) | Findings of EMNLP · 2025 | 将专家标注的评审缺陷与所质疑的论文主张关联，检验模型批评是否有论文证据支撑。 |
+| <a id="p-paperaudit-bench-benchmarking-error-detection-in-3a628c"></a>[PaperAudit-Bench: Benchmarking Error Detection in Research Papers for Critical Automated Peer Review](https://aclanthology.org/2026.emnlp-main.474/)<br>[代码与数据](https://github.com/TU2021/PaperAudit) | EMNLP · 2026 | 在 220 篇 AI/ML 论文中加入受控错误，检验模型找错的能力，以及基于原文证据的分析能否改进自动评审。 |
 | <a id="p-reviewbench-an-extensible-framework-for-benchmar-001fd3"></a>[ReviewBench: An Extensible Framework for Benchmarking Human and AI Manuscript Review](https://www.biorxiv.org/content/10.64898/2026.04.17.719279v1)<br>[代码与数据](https://github.com/researchbites/reviewbench) | bioRxiv · 2026<br>预印本 / 工作论文 | 提供跨发表渠道的比较框架，分析评审结构、与论文主张的对应、影响及批评类型。 |
 | <a id="p-the-scientific-research-taste-benchmark-scitaste-6fefe1"></a>[The Scientific Research Taste Benchmark (SciTaste-Bench): A Multi-Disciplinary Benchmark for Assessing Large Language Models' Judgment of Research Taste in Scientific Papers](https://arxiv.org/abs/2610.28653)<br>[代码与数据](https://huggingface.co/datasets/skylenage/SciTaste-benchmark) | arXiv · 2026<br>预印本 / 工作论文 | 以六个学科的论文检验研究价值判断，参照科学计量综合分数，尚无独立专家标签。 |
-| <a id="p-claimcheck-how-grounded-are-llm-critiques-of-sci-4d4bac"></a>[CLAIMCHECK: How Grounded are LLM Critiques of Scientific Papers?](https://aclanthology.org/2025.findings-emnlp.1185/) | Findings of EMNLP · 2025 | 将专家标注的评审缺陷与所质疑的论文主张关联，检验模型批评是否有论文证据支撑。 |
-| <a id="p-nlpeer-a-unified-resource-for-the-computational-58f8bd"></a>[NLPeer: A Unified Resource for the Computational Study of Peer Review](https://aclanthology.org/2023.acl-long.277/)<br>[代码](https://github.com/UKPLab/nlpeer) | ACL · 2023 | 整合不同发表渠道的论文与评审，并提供结构化文本、元数据和版本信息。 |
-| <a id="p-a-dataset-of-peer-reviews-peerread-collection-in-8a6090"></a>[A Dataset of Peer Reviews (PeerRead): Collection, Insights and NLP Applications](https://aclanthology.org/N18-1149/)<br>[代码与数据](https://github.com/allenai/PeerRead) | NAACL-HLT · 2018 | 提供论文初稿、录用决定和专家评审，为计算方法研究同行评审提供基础数据。 |
 
 [返回目录](#contents)
 
@@ -242,65 +271,65 @@ AI 能否判断研究质量、新颖性、影响力与证据强度？这里既�
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
-| <a id="p-a-multi-agent-system-for-automating-scientific-d-c77788"></a>[A multi-agent system for automating scientific discovery](https://www.nature.com/articles/s41586-026-10652-y)<br>[代码](https://github.com/Future-House/robin) | Nature · 2026 | 通过 Robin 系统把文献分析、假设生成和数据分析与后续实验连接起来。 |
-| <a id="p-accelerating-scientific-discovery-with-co-scient-3906c8"></a>[Accelerating scientific discovery with Co-Scientist](https://www.nature.com/articles/s41586-026-10644-y) | Nature · 2026 | 让多个智能体共同提出、讨论和完善研究假设，并在若干生物医学问题上开展实验验证。 |
-| <a id="p-towards-end-to-end-automation-of-ai-research-7d29bc"></a>[Towards end-to-end automation of AI research](https://www.nature.com/articles/s41586-026-10265-5)<br>[代码](https://github.com/SakanaAI/AI-Scientist-v2) | Nature · 2026 | 介绍 AI Scientist 从构思、计算实验到论文撰写的流程，并比较固定模板与智能体树搜索两种实现。 |
+| <a id="p-functional-genomic-hypothesis-generation-and-exp-f67d8f"></a>[Functional genomic hypothesis generation and experimentation by a robot scientist](https://www.nature.com/articles/nature02236) | Nature · 2004 | 展示早期机器人科学家如何提出假设、选择并执行实验，再依据结果修订酵母基因功能模型。 |
+| <a id="p-the-automation-of-science-8158d6"></a>[The Automation of Science](https://doi.org/10.1126/science.1165620) | Science · 2009 | 介绍机器人科学家 Adam 如何提出并检验酵母基因功能假设，以及如何用形式化语言记录推理与实验。 |
 | <a id="p-agent-laboratory-using-llm-agents-as-research-as-d0a495"></a>[Agent Laboratory: Using LLM Agents as Research Assistants](https://aclanthology.org/2025.findings-emnlp.320/)<br>[代码](https://github.com/SamuelSchmidgall/AgentLaboratory) | Findings of EMNLP · 2025 | 围绕研究者给定的想法组织文献阅读、实验和报告撰写，并允许研究者在过程中提供反馈。 |
 | <a id="p-ai-researcher-autonomous-scientific-innovation-be01df"></a>[AI-Researcher: Autonomous Scientific Innovation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/0d904d300a105809a2114d727851e759-Abstract-Conference.html)<br>[代码](https://github.com/HKUDS/AI-Researcher) | NeurIPS · 2025 | 构建涵盖文献阅读、方法设计、代码实现和评估的科研智能体流程，并提出 Scientist-Bench 检验其产出。 |
 | <a id="p-autonomous-llm-driven-research-from-data-to-huma-a2da2c"></a>[Autonomous LLM-Driven Research — from Data to Human-Verifiable Research Papers](https://doi.org/10.1056/AIoa2400555)<br>[代码](https://github.com/Technion-Kishony-lab/data-to-paper) | NEJM AI · 2025 | 提出 data-to-paper，将附有说明的数据集转化为研究报告，并让文中的数值结论能够追溯到分析代码。 |
 | <a id="p-kosmos-an-ai-scientist-for-autonomous-discovery-a1d384"></a>[Kosmos: An AI Scientist for Autonomous Discovery](https://arxiv.org/abs/2511.02824) | arXiv · 2025<br>预印本 / 工作论文 | 借助共享的世界模型协调多轮文献检索、假设发展和数据分析，并通过多项科学案例展示工作流程。 |
-| <a id="p-the-automation-of-science-8158d6"></a>[The Automation of Science](https://doi.org/10.1126/science.1165620) | Science · 2009 | 介绍机器人科学家 Adam 如何提出并检验酵母基因功能假设，以及如何用形式化语言记录推理与实验。 |
-| <a id="p-functional-genomic-hypothesis-generation-and-exp-f67d8f"></a>[Functional genomic hypothesis generation and experimentation by a robot scientist](https://www.nature.com/articles/nature02236) | Nature · 2004 | 展示早期机器人科学家如何提出假设、选择并执行实验，再依据结果修订酵母基因功能模型。 |
+| <a id="p-a-multi-agent-system-for-automating-scientific-d-c77788"></a>[A multi-agent system for automating scientific discovery](https://www.nature.com/articles/s41586-026-10652-y)<br>[代码](https://github.com/Future-House/robin) | Nature · 2026 | 通过 Robin 系统把文献分析、假设生成和数据分析与后续实验连接起来。 |
+| <a id="p-accelerating-scientific-discovery-with-co-scient-3906c8"></a>[Accelerating scientific discovery with Co-Scientist](https://www.nature.com/articles/s41586-026-10644-y) | Nature · 2026 | 让多个智能体共同提出、讨论和完善研究假设，并在若干生物医学问题上开展实验验证。 |
+| <a id="p-towards-end-to-end-automation-of-ai-research-7d29bc"></a>[Towards end-to-end automation of AI research](https://www.nature.com/articles/s41586-026-10265-5)<br>[代码](https://github.com/SakanaAI/AI-Scientist-v2) | Nature · 2026 | 介绍 AI Scientist 从构思、计算实验到论文撰写的流程，并比较固定模板与智能体树搜索两种实现。 |
 
 <a id="capabilities-ideas"></a>
 ### 研究想法、假设与实验推理
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
-| <a id="p-automated-hypothesis-validation-with-agentic-seq-75b149"></a>[Automated Hypothesis Validation with Agentic Sequential Falsifications](https://proceedings.mlr.press/v267/huang25n.html)<br>[代码](https://github.com/snap-stanford/POPPER) | ICML · 2025 | 提出 POPPER，将自然语言假设转化为连续开展的证伪检验，并控制得出假阳性结论的概率。 |
-| <a id="p-can-llms-generate-novel-research-ideas-a-large-s-6d2e99"></a>[Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers](https://proceedings.iclr.cc/paper_files/paper/2025/hash/ea94957d81b1c1caf87ef5319fa6b467-Abstract-Conference.html) | ICLR · 2025 | 通过专家盲评比较模型与研究者提出的想法，发现模型想法在新颖性评分上有优势，也存在可行性和多样性方面的限制。 |
-| <a id="p-researchagent-iterative-research-idea-generation-85878f"></a>[ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models](https://aclanthology.org/2025.naacl-long.342/) | NAACL · 2025 | 结合科学论文、相关概念和评议智能体，逐步形成研究问题、方法和实验计划。 |
-| <a id="p-the-ideation-execution-gap-execution-outcomes-of-36204e"></a>[The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas](https://arxiv.org/abs/2506.20803) | arXiv · 2025<br>预印本 / 工作论文 | 跟踪研究者实际实施人类和模型提出的想法，发现模型想法在构思阶段的新颖性优势在执行后减弱。 |
 | <a id="p-hypothesis-generation-with-large-language-models-efb0ba"></a>[Hypothesis Generation with Large Language Models](https://aclanthology.org/2024.nlp4science-1.10/)<br>[代码](https://github.com/ChicagoHAI/hypothesis-generation) | NLP4Science · 2024 | 从带标签的样本中生成并修订自然语言假设，再以预测任务检验这些假设的实用性。 |
 | <a id="p-large-language-models-for-automated-open-domain-669d09"></a>[Large Language Models for Automated Open-domain Scientific Hypotheses Discovery](https://aclanthology.org/2024.findings-acl.804/)<br>[代码](https://github.com/ZonglinY/MOOSE) | Findings of ACL · 2024 | 提出 MOOSE，利用广泛的网络文本和迭代反馈形成社会科学假设，并通过专家评议检验假设质量。 |
 | <a id="p-scimon-scientific-inspiration-machines-optimized-062e9a"></a>[SciMON: Scientific Inspiration Machines Optimized for Novelty](https://aclanthology.org/2024.acl-long.18/)<br>[代码](https://github.com/eaglew/clbd) | ACL · 2024 | 从既有研究中检索启发，并反复将拟议方向与已有文献比较，以改进研究想法的新颖性。 |
+| <a id="p-automated-hypothesis-validation-with-agentic-seq-75b149"></a>[Automated Hypothesis Validation with Agentic Sequential Falsifications](https://proceedings.mlr.press/v267/huang25n.html)<br>[代码](https://github.com/snap-stanford/POPPER) | ICML · 2025 | 提出 POPPER，将自然语言假设转化为连续开展的证伪检验，并控制得出假阳性结论的概率。 |
+| <a id="p-can-llms-generate-novel-research-ideas-a-large-s-6d2e99"></a>[Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers](https://proceedings.iclr.cc/paper_files/paper/2025/hash/ea94957d81b1c1caf87ef5319fa6b467-Abstract-Conference.html) | ICLR · 2025 | 通过专家盲评比较模型与研究者提出的想法，发现模型想法在新颖性评分上有优势，也存在可行性和多样性方面的限制。 |
+| <a id="p-researchagent-iterative-research-idea-generation-85878f"></a>[ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models](https://aclanthology.org/2025.naacl-long.342/) | NAACL · 2025 | 结合科学论文、相关概念和评议智能体，逐步形成研究问题、方法和实验计划。 |
+| <a id="p-the-ideation-execution-gap-execution-outcomes-of-36204e"></a>[The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas](https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html) | ICLR · 2026 | 将人类与 LLM 提出的研究想法随机分配给 43 名专家实施，再经盲评发现模型想法在构思阶段的优势在执行后减弱。 |
 
 <a id="capabilities-reasoning"></a>
 ### 科学推理
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
-| <a id="p-frontierscience-evaluating-ai-s-ability-to-perfo-873b31"></a>[FrontierScience: Evaluating AI's Ability to Perform Expert-Level Scientific Tasks](https://arxiv.org/abs/2601.21165) | arXiv · 2026<br>预印本 / 工作论文 | 结合专家编写的奥赛问题和研究子任务，评估不同难度层次的科学推理能力。 |
+| <a id="p-scientific-discovery-in-the-age-of-artificial-in-d71d9b"></a>[Scientific discovery in the age of artificial intelligence](https://www.nature.com/articles/s41586-023-06221-2) | Nature · 2023<br>综述 | 综述 AI 如何参与科学研究，从处理科学数据、建立模型，到结合领域知识开展发现。 |
 | <a id="p-discoveryworld-a-virtual-environment-for-develop-22367c"></a>[DiscoveryWorld: A Virtual Environment for Developing and Evaluating Automated Scientific Discovery Agents](https://proceedings.neurips.cc/paper_files/paper/2024/hash/13836f251823945316ae067350a5c366-Abstract-Datasets_and_Benchmarks_Track.html)<br>[代码](https://github.com/allenai/discoveryworld) | NeurIPS Datasets and Benchmarks · 2024 | 提供交互式科学情境，要求智能体提出假设、设计实验、检查观察结果并修订解释。 |
 | <a id="p-gpqa-a-graduate-level-google-proof-q-a-benchmark-ad0a24"></a>[GPQA: A Graduate-Level Google-Proof Q&amp;A Benchmark](https://arxiv.org/abs/2311.12022)<br>[代码](https://github.com/idavidrein/gpqa) | COLM · 2024 | 收集专家编写的生物学、化学和物理学问题，用于检验高阶科学知识与推理能力。 |
-| <a id="p-scientific-discovery-in-the-age-of-artificial-in-d71d9b"></a>[Scientific discovery in the age of artificial intelligence](https://www.nature.com/articles/s41586-023-06221-2) | Nature · 2023<br>综述 | 综述 AI 如何参与科学研究，从处理科学数据、建立模型，到结合领域知识开展发现。 |
+| <a id="p-frontierscience-evaluating-ai-s-ability-to-perfo-873b31"></a>[FrontierScience: Evaluating AI's Ability to Perform Expert-Level Scientific Tasks](https://arxiv.org/abs/2601.21165) | arXiv · 2026<br>预印本 / 工作论文 | 结合专家编写的奥赛问题和研究子任务，评估不同难度层次的科学推理能力。 |
 
 <a id="capabilities-literature"></a>
 ### 文献检索与综合
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
+| <a id="p-paperqa-retrieval-augmented-generative-agent-for-331a7e"></a>[PaperQA: Retrieval-Augmented Generative Agent for Scientific Research](https://arxiv.org/abs/2312.07559)<br>[代码](https://github.com/Future-House/paper-qa) | arXiv · 2023<br>预印本 / 工作论文 | 结合论文全文检索、证据筛选和带引用的回答，并提出 LitQA 测试依赖科学文献的问答能力。 |
+| <a id="p-language-agents-achieve-superhuman-synthesis-of-7e2eb3"></a>[Language agents achieve superhuman synthesis of scientific knowledge](https://arxiv.org/abs/2409.13740)<br>[代码](https://github.com/Future-House/paper-qa) | arXiv · 2024<br>预印本 / 工作论文 | 借助 LitQA2 等任务，比较 PaperQA2 与研究者在文献问答、信息综合和矛盾识别上的表现。 |
+| <a id="p-ai2-scholar-qa-organized-literature-synthesis-wi-219291"></a>[Ai2 Scholar QA: Organized Literature Synthesis with Attribution](https://aclanthology.org/2025.acl-demo.49/)<br>[代码](https://github.com/allenai/ai2-scholarqa-lib) | ACL System Demonstrations · 2025 | 通过论文检索、重排序和多步综合形成结构清楚的文献回答，并标明各项表述的来源。 |
 | <a id="p-reimagining-research-papers-as-interactive-and-r-980c65"></a>[Reimagining research papers as interactive and reliable AI agents](https://www.nature.com/articles/s41586-026-11044-y)<br>[代码](https://github.com/jmiao24/Paper2Agent) | Nature · 2026 | 提出 Paper2Agent，将论文的代码和数据封装为经过测试的工具，供智能体复现工作流程并回答新的问题。 |
 | <a id="p-synthesizing-scientific-literature-with-retrieva-caf26f"></a>[Synthesizing scientific literature with retrieval-augmented language models](https://www.nature.com/articles/s41586-025-10072-4)<br>[代码](https://github.com/AkariAsai/OpenScholar) · [数据](https://github.com/AkariAsai/ScholarQABench/tree/main/data) | Nature · 2026 | 提出利用检索证据回答科学问题的 OpenScholar，并建立 ScholarQABench 评估跨学科文献综合能力。 |
-| <a id="p-ai2-scholar-qa-organized-literature-synthesis-wi-219291"></a>[Ai2 Scholar QA: Organized Literature Synthesis with Attribution](https://aclanthology.org/2025.acl-demo.49/)<br>[代码](https://github.com/allenai/ai2-scholarqa-lib) | ACL System Demonstrations · 2025 | 通过论文检索、重排序和多步综合形成结构清楚的文献回答，并标明各项表述的来源。 |
-| <a id="p-language-agents-achieve-superhuman-synthesis-of-7e2eb3"></a>[Language agents achieve superhuman synthesis of scientific knowledge](https://arxiv.org/abs/2409.13740)<br>[代码](https://github.com/Future-House/paper-qa) | arXiv · 2024<br>预印本 / 工作论文 | 借助 LitQA2 等任务，比较 PaperQA2 与研究者在文献问答、信息综合和矛盾识别上的表现。 |
-| <a id="p-paperqa-retrieval-augmented-generative-agent-for-331a7e"></a>[PaperQA: Retrieval-Augmented Generative Agent for Scientific Research](https://arxiv.org/abs/2312.07559)<br>[代码](https://github.com/Future-House/paper-qa) | arXiv · 2023<br>预印本 / 工作论文 | 结合论文全文检索、证据筛选和带引用的回答，并提出 LitQA 测试依赖科学文献的问答能力。 |
 
 <a id="capabilities-benchmarks"></a>
 ### 科研能力评测基准
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
-| <a id="p-astabench-rigorous-benchmarking-of-ai-agents-wit-4454a6"></a>[AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite](https://arxiv.org/abs/2510.21652)<br>[代码](https://github.com/allenai/asta-bench) | ICLR · 2026 | 将科学智能体任务纳入统一评估框架，使工具、模型和计算预算不同的系统之间更容易进行有意义的比较。 |
-| <a id="p-who-guards-the-benchmarks-automated-auditing-of-8a73ee"></a>[Who Guards the Benchmarks? Automated Auditing of LLM Agent Benchmarks](https://arxiv.org/abs/2604.24955) | COLM · 2026 | 提出 BenchGuard，联合审计基准的任务说明、数据和评估代码，识别可能扭曲科学智能体测评结果的缺陷。 |
+| <a id="p-blade-benchmarking-language-model-agents-for-dat-b36142"></a>[BLADE: Benchmarking Language Model Agents for Data-Driven Science](https://aclanthology.org/2024.findings-emnlp.815/)<br>[代码](https://github.com/behavioral-data/BLADE) | Findings of EMNLP · 2024 | 参照专家的分析决策评估数据分析智能体，同时考虑同一科学数据集可能存在多种合理的分析方法。 |
+| <a id="p-lab-bench-measuring-capabilities-of-language-mod-ee5212"></a>[LAB-Bench: Measuring Capabilities of Language Models for Biology Research](https://arxiv.org/abs/2407.10362)<br>[数据](https://huggingface.co/datasets/futurehouse/lab-bench) | arXiv · 2024<br>预印本 / 工作论文 | 评估生物学研究中的具体技能，包括解读图表、从文献中寻找证据，以及处理序列和实验流程。 |
+| <a id="p-mlagentbench-evaluating-language-agents-on-machi-28ebb8"></a>[MLAgentBench: Evaluating Language Agents on Machine Learning Experimentation](https://proceedings.mlr.press/v235/huang24y.html) | ICML · 2024 | 提供允许智能体修改代码、运行实验和检查结果的环境，用于评估其完成机器学习研究任务的能力。 |
 | <a id="p-discoverybench-towards-data-driven-discovery-wit-a3bf80"></a>[DiscoveryBench: Towards Data-Driven Discovery with Large Language Models](https://proceedings.iclr.cc/paper_files/paper/2025/hash/0d70af566e69f1dfb687791ecf955e28-Abstract-Conference.html)<br>[代码](https://github.com/allenai/discoverybench) | ICLR · 2025 | 将数据集与发现目标配对，评估智能体能否通过多步分析提出并支持科学假设。 |
 | <a id="p-measuring-scientific-capabilities-of-language-mo-dbf002"></a>[Measuring Scientific Capabilities of Language Models with a Systems Biology Dry Lab](https://proceedings.neurips.cc/paper_files/paper/2025/hash/a23760ba51036d530a2656c3835f826c-Abstract-Datasets_and_Benchmarks_Track.html)<br>[数据](https://huggingface.co/datasets/h4duan/scigym-sbml) | NeurIPS Datasets and Benchmarks · 2025 | 通过模拟系统生物学实验室，检验智能体设计实验和推断生物系统行为的能力。 |
 | <a id="p-mle-bench-evaluating-machine-learning-agents-on-d675d4"></a>[MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering](https://proceedings.iclr.cc/paper_files/paper/2025/hash/7e3767db483c942b883eb4f8cfb74e31-Abstract-Conference.html)<br>[代码](https://github.com/openai/mle-bench) | ICLR · 2025 | 利用机器学习竞赛评估智能体的数据处理、模型训练和迭代实验能力，并与人类参赛结果比较。 |
 | <a id="p-paperbench-evaluating-ai-s-ability-to-replicate-34bd7a"></a>[PaperBench: Evaluating AI's Ability to Replicate AI Research](https://proceedings.mlr.press/v267/starace25a.html)<br>[代码](https://github.com/openai/preparedness) | ICML · 2025 | 利用结合原作者意见制定的细化评分标准，衡量智能体从头复现机器学习论文的实现与结果的能力。 |
 | <a id="p-scienceagentbench-toward-rigorous-assessment-of-ba3a11"></a>[ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery](https://proceedings.iclr.cc/paper_files/paper/2025/hash/f12b4df26344f3be803c06b555252efe-Abstract-Conference.html)<br>[代码](https://github.com/OSU-NLP-Group/ScienceAgentBench) | ICLR · 2025 | 从多个学科的已发表研究中提取任务，检验智能体能否编写可运行的科学数据分析程序。 |
-| <a id="p-blade-benchmarking-language-model-agents-for-dat-b36142"></a>[BLADE: Benchmarking Language Model Agents for Data-Driven Science](https://aclanthology.org/2024.findings-emnlp.815/)<br>[代码](https://github.com/behavioral-data/BLADE) | Findings of EMNLP · 2024 | 参照专家的分析决策评估数据分析智能体，同时考虑同一科学数据集可能存在多种合理的分析方法。 |
-| <a id="p-lab-bench-measuring-capabilities-of-language-mod-ee5212"></a>[LAB-Bench: Measuring Capabilities of Language Models for Biology Research](https://arxiv.org/abs/2407.10362)<br>[数据](https://huggingface.co/datasets/futurehouse/lab-bench) | arXiv · 2024<br>预印本 / 工作论文 | 评估生物学研究中的具体技能，包括解读图表、从文献中寻找证据，以及处理序列和实验流程。 |
-| <a id="p-mlagentbench-evaluating-language-agents-on-machi-28ebb8"></a>[MLAgentBench: Evaluating Language Agents on Machine Learning Experimentation](https://proceedings.mlr.press/v235/huang24y.html) | ICML · 2024 | 提供允许智能体修改代码、运行实验和检查结果的环境，用于评估其完成机器学习研究任务的能力。 |
+| <a id="p-astabench-rigorous-benchmarking-of-ai-agents-wit-4454a6"></a>[AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite](https://arxiv.org/abs/2510.21652)<br>[代码](https://github.com/allenai/asta-bench) | ICLR · 2026 | 将科学智能体任务纳入统一评估框架，使工具、模型和计算预算不同的系统之间更容易进行有意义的比较。 |
+| <a id="p-who-guards-the-benchmarks-automated-auditing-of-8a73ee"></a>[Who Guards the Benchmarks? Automated Auditing of LLM Agent Benchmarks](https://arxiv.org/abs/2604.24955) | COLM · 2026 | 提出 BenchGuard，联合审计基准的任务说明、数据和评估代码，识别可能扭曲科学智能体测评结果的缺陷。 |
 
 [返回目录](#contents)
 
@@ -324,39 +353,42 @@ AI 能否判断研究质量、新颖性、影响力与证据强度？这里既�
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
-| <a id="p-scirepeval-a-multi-format-benchmark-for-scientif-6b2c05"></a>[SciRepEval: A Multi-Format Benchmark for Scientific Document Representations](https://aclanthology.org/2023.emnlp-main.338/) | EMNLP · 2023 | 从分类、回归、排序和检索四类任务评估科学文献表征，并提出 SPECTER2。 |
-| <a id="p-neighborhood-contrastive-learning-for-scientific-71ba54"></a>[Neighborhood Contrastive Learning for Scientific Document Representations with Citation Embeddings](https://aclanthology.org/2022.emnlp-main.802/) | EMNLP · 2022 | 利用引文图中的邻域关系构造对比学习样本，改进科学文献的语义表征。 |
-| <a id="p-specter-document-level-representation-learning-u-138b4d"></a>[SPECTER: Document-level Representation Learning using Citation-informed Transformers](https://aclanthology.org/2020.acl-main.207/) | ACL · 2020 | 利用引文关系学习论文表征，并以 SciDocs 评估论文分类、推荐等任务。 |
 | <a id="p-scibert-a-pretrained-language-model-for-scientif-06dcc7"></a>[SciBERT: A Pretrained Language Model for Scientific Text](https://aclanthology.org/D19-1371/)<br>[代码](https://github.com/allenai/scibert) | EMNLP-IJCNLP · 2019 | 通过科学文本预训练改进序列标注、分类和句法分析，为后续科学文献建模提供基础。 |
+| <a id="p-specter-document-level-representation-learning-u-138b4d"></a>[SPECTER: Document-level Representation Learning using Citation-informed Transformers](https://aclanthology.org/2020.acl-main.207/) | ACL · 2020 | 利用引文关系学习论文表征，并以 SciDocs 评估论文分类、推荐等任务。 |
+| <a id="p-neighborhood-contrastive-learning-for-scientific-71ba54"></a>[Neighborhood Contrastive Learning for Scientific Document Representations with Citation Embeddings](https://aclanthology.org/2022.emnlp-main.802/) | EMNLP · 2022 | 利用引文图中的邻域关系构造对比学习样本，改进科学文献的语义表征。 |
+| <a id="p-scirepeval-a-multi-format-benchmark-for-scientif-6b2c05"></a>[SciRepEval: A Multi-Format Benchmark for Scientific Document Representations](https://aclanthology.org/2023.emnlp-main.338/) | EMNLP · 2023 | 从分类、回归、排序和检索四类任务评估科学文献表征，并提出 SPECTER2。 |
 
 <a id="methods-citations"></a>
 ### 引文语境与科学论断演化
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
+| <a id="p-structural-scaffolds-for-citation-intent-classif-981d74"></a>[Structural Scaffolds for Citation Intent Classification in Scientific Publications](https://aclanthology.org/N19-1361/)<br>[代码与数据](https://github.com/allenai/scicite) | NAACL-HLT · 2019 | 提出 SciCite 数据集，利用论文结构识别引用是提供背景、使用方法还是比较结果。 |
+| <a id="p-scite-a-smart-citation-index-that-displays-the-c-3ec400"></a>[scite: A smart citation index that displays the context of citations and classifies their intent using deep learning](https://doi.org/10.1162/qss_a_00146) | Quantitative Science Studies · 2021 | 介绍结合引文语境和深度学习的索引，区分引文是提供支持证据、相反证据，还是仅提及前人研究。 |
 | <a id="p-claimflow-tracing-the-evolution-of-scientific-cl-f53233"></a>[ClaimFlow: Tracing the Evolution of Scientific Claims in NLP](https://aclanthology.org/2026.emnlp-main.67/)<br>[代码](https://github.com/UKPLab/emnlp2026-claim-flow) | EMNLP · 2026 | 追踪后续 NLP 论文如何支持、拓展、限定或反驳前人的科学论断。 |
 | <a id="p-large-language-models-for-citation-function-clas-e18b76"></a>[Large Language Models for Citation Function Classification](https://aclanthology.org/2026.lrec-1.191/) | LREC · 2026 | 比较提示与微调在引文功能分类中的表现，并提出细分评价立场的 AC3 标注体系。 |
-| <a id="p-scite-a-smart-citation-index-that-displays-the-c-3ec400"></a>[scite: A smart citation index that displays the context of citations and classifies their intent using deep learning](https://doi.org/10.1162/qss_a_00146) | Quantitative Science Studies · 2021 | 介绍结合引文语境和深度学习的索引，将引文区分为支持、对照或提及前人研究。 |
-| <a id="p-structural-scaffolds-for-citation-intent-classif-981d74"></a>[Structural Scaffolds for Citation Intent Classification in Scientific Publications](https://aclanthology.org/N19-1361/)<br>[代码与数据](https://github.com/allenai/scicite) | NAACL-HLT · 2019 | 提出 SciCite 数据集，利用论文结构识别引用是提供背景、使用方法还是比较结果。 |
 
 <a id="methods-extraction"></a>
 ### 信息提取与证据综合
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
+| <a id="p-fact-or-fiction-verifying-scientific-claims-c2d8cb"></a>[Fact or Fiction: Verifying Scientific Claims](https://aclanthology.org/2020.emnlp-main.609/)<br>[代码与数据](https://github.com/allenai/scifact) | EMNLP · 2020 | 提出 SciFact，将专家撰写的科学论断与支持或反驳它们的摘要及证据片段对应起来。 |
+| <a id="p-scirex-a-challenge-dataset-for-document-level-in-758e97"></a>[SciREX: A Challenge Dataset for Document-Level Information Extraction](https://aclanthology.org/2020.acl-main.670/)<br>[代码与数据](https://github.com/allenai/SciREX) | ACL · 2020 | 评估从整篇科学论文中提取实体与关系的能力，关注跨句和跨章节的信息。 |
+| <a id="p-scifact-open-towards-open-domain-scientific-clai-87943a"></a>[SciFact-Open: Towards open-domain scientific claim verification](https://aclanthology.org/2022.findings-emnlp.347/)<br>[代码与数据](https://github.com/dwadden/scifact-open) | Findings of EMNLP · 2022 | 在 50 万篇摘要中检验科学论断核查，揭示小规模证据库难以呈现的检索与泛化问题。 |
+| <a id="p-structured-information-extraction-from-scientifi-2b777f"></a>[Structured information extraction from scientific text with large language models](https://www.nature.com/articles/s41467-024-45563-x) | Nature Communications · 2024 | 以材料化学文本为例，检验微调语言模型按指定结构提取实体及其关系的能力。 |
 | <a id="p-automating-data-extraction-in-meta-research-a-mu-790e3e"></a>[Automating data extraction in meta-research: A multi-model benchmark in network psychometrics papers](https://doi.org/10.3758/s13428-026-03052-7) | Behavior Research Methods · 2026 | 比较多个模型提取元研究变量的能力，区分可直接读取的信息与需要主观推断的编码。 |
 | <a id="p-diagnosing-the-limits-of-large-language-models-f-82a588"></a>[Diagnosing the limits of large language models for structured scientific evidence extraction](https://doi.org/10.1007/s00799-026-00449-9)<br>[代码与数据](https://github.com/zhiyintan/llm-scientific-evidence-extraction) | International Journal on Digital Libraries · 2026 | 在五个领域检验结构化证据提取，分析字段关联错误如何传递到后续汇总结果。 |
-| <a id="p-structured-information-extraction-from-scientifi-2b777f"></a>[Structured information extraction from scientific text with large language models](https://www.nature.com/articles/s41467-024-45563-x) | Nature Communications · 2024 | 以材料化学文本为例，检验微调语言模型按指定结构提取实体及其关系的能力。 |
-| <a id="p-scirex-a-challenge-dataset-for-document-level-in-758e97"></a>[SciREX: A Challenge Dataset for Document-Level Information Extraction](https://aclanthology.org/2020.acl-main.670/)<br>[代码与数据](https://github.com/allenai/SciREX) | ACL · 2020 | 评估从整篇科学论文中提取实体与关系的能力，关注跨句和跨章节的信息。 |
+| <a id="p-systematically-evaluating-llm-based-title-abstract-033972"></a>[Systematically evaluating LLM-based title-abstract screening configurations: toward a workflow for systematic reviews](https://doi.org/10.1186/s13643-026-03397-2)<br>[代码与数据](https://doi.org/10.17605/OSF.IO/NDWG7) | Systematic Reviews · 2026 | 以 5,000 条经人工双人筛选的教育研究记录比较模型参数、批处理与判定方式，提出经任务校准的人机筛选流程，指出低纳入率场景的不确定性。 |
 
 <a id="methods-data"></a>
 ### 学术图谱与文献语料
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
-| <a id="p-sciscinet-a-large-scale-open-data-lake-for-the-s-91c4e6"></a>[SciSciNet: A large-scale open data lake for the science of science research](https://www.nature.com/articles/s41597-023-02198-9)<br>[代码](https://github.com/kellogg-cssi/SciSciNet) · [数据](https://doi.org/10.6084/m9.figshare.c.6076908.v1) | Scientific Data · 2023 | 连接论文、资助、专利、临床试验等记录，并提供可复用的科学计量指标。 |
-| <a id="p-openalex-a-fully-open-index-of-scholarly-works-a-55278a"></a>[OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts](https://arxiv.org/abs/2205.01833)<br>[数据](https://openalex.org/) | arXiv · 2022<br>预印本 / 工作论文 | 介绍连接论文、研究者、机构与研究主题的开放学术知识图谱。 |
 | <a id="p-s2orc-the-semantic-scholar-open-research-corpus-e42fae"></a>[S2ORC: The Semantic Scholar Open Research Corpus](https://aclanthology.org/2020.acl-main.447/)<br>[代码与数据](https://github.com/allenai/s2orc) | ACL · 2020 | 介绍连接文献元数据、结构化全文与文内引用的跨学科语料库。 |
+| <a id="p-openalex-a-fully-open-index-of-scholarly-works-a-55278a"></a>[OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts](https://arxiv.org/abs/2205.01833)<br>[数据](https://openalex.org/) | arXiv · 2022<br>预印本 / 工作论文 | 介绍连接论文、研究者、机构与研究主题的开放学术知识图谱。 |
+| <a id="p-sciscinet-a-large-scale-open-data-lake-for-the-s-91c4e6"></a>[SciSciNet: A large-scale open data lake for the science of science research](https://www.nature.com/articles/s41597-023-02198-9)<br>[代码](https://github.com/kellogg-cssi/SciSciNet) · [数据](https://doi.org/10.6084/m9.figshare.c.6076908.v1) | Scientific Data · 2023 | 连接论文、资助、专利、临床试验等记录，并提供可复用的科学计量指标。 |
 
 [返回目录](#contents)
 
@@ -372,22 +404,22 @@ AI 能否判断研究质量、新颖性、影响力与证据强度？这里既�
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
-| <a id="p-data-measurement-and-empirical-methods-in-the-sc-b75e90"></a>[Data, measurement and empirical methods in the science of science](https://www.nature.com/articles/s41562-023-01562-4) | Nature Human Behaviour · 2023<br>综述 | 讨论科学学常用数据、测度与实证设计的用途和局限，适合作为研究设计的入门读物。 |
-| <a id="p-science-of-science-fcf1e7"></a>[Science of science](https://doi.org/10.1126/science.aao0185) | Science · 2018<br>综述 | 梳理科研生涯、合作、知识生产与科学发现的研究，为理解科学系统提供整体视角。 |
-| <a id="p-the-science-of-science-from-the-perspective-of-c-95c7b0"></a>[The science of science: From the perspective of complex systems](https://doi.org/10.1016/j.physrep.2017.10.001) | Physics Reports · 2017<br>综述 | 从复杂系统出发，综述科学活动、合作网络和知识演化的模型与经验规律。 |
 | <a id="p-meta-research-evaluation-and-improvement-of-rese-0e6006"></a>[Meta-research: Evaluation and Improvement of Research Methods and Practices](https://doi.org/10.1371/journal.pbio.1002264) | PLOS Biology · 2015<br>观点 | 从研究方法、报告、可重复性、评价和激励五个方面界定元研究的基本问题。 |
+| <a id="p-the-science-of-science-from-the-perspective-of-c-95c7b0"></a>[The science of science: From the perspective of complex systems](https://doi.org/10.1016/j.physrep.2017.10.001) | Physics Reports · 2017<br>综述 | 从复杂系统出发，综述科学活动、合作网络和知识演化的模型与经验规律。 |
+| <a id="p-science-of-science-fcf1e7"></a>[Science of science](https://doi.org/10.1126/science.aao0185) | Science · 2018<br>综述 | 梳理科研生涯、合作、知识生产与科学发现的研究，为理解科学系统提供整体视角。 |
+| <a id="p-data-measurement-and-empirical-methods-in-the-sc-b75e90"></a>[Data, measurement and empirical methods in the science of science](https://www.nature.com/articles/s41562-023-01562-4) | Nature Human Behaviour · 2023<br>综述 | 讨论科学学常用数据、测度与实证设计的用途和局限，适合作为研究设计的入门读物。 |
 
 <a id="foundations-measurement"></a>
 ### 新颖性、颠覆性与审慎评价
 
 | 文献 | 发表信息 | 内容简介 |
 | --- | --- | --- |
-| <a id="p-the-disruption-index-is-biased-by-citation-infla-25323a"></a>[The disruption index is biased by citation inflation](https://doi.org/10.1162/qss_a_00333) | Quantitative Science Studies · 2024 | 分析参考文献增长如何影响颠覆性指数，指出跨时期比较中的测量偏差。 |
-| <a id="p-papers-and-patents-are-becoming-less-disruptive-5a21e0"></a>[Papers and patents are becoming less disruptive over time](https://www.nature.com/articles/s41586-022-05543-x) | Nature · 2023 | 报告引文网络颠覆性随时间下降的趋势，宜结合引文膨胀和指标有效性的后续讨论阅读。 |
-| <a id="p-diversity-in-citations-to-a-single-study-a-citat-f7aa94"></a>[Diversity in citations to a single study: A citation context network analysis of how evidence from a prospective cohort study was cited](https://doi.org/10.1162/qss_a_00154) | Quantitative Science Studies · 2021 | 展示不同群体如何引用同一篇论文中的不同发现，说明理解科学影响需要进一步阅读引文语境。 |
-| <a id="p-large-teams-develop-and-small-teams-disrupt-scie-064d25"></a>[Large teams develop and small teams disrupt science and technology](https://www.nature.com/articles/s41586-019-0941-9) | Nature · 2019 | 分析团队规模与引文网络颠覆性的关系；这里的颠覆性具有特定的网络测度含义。 |
-| <a id="p-bibliometrics-the-leiden-manifesto-for-research-a1c33b"></a>[Bibliometrics: The Leiden Manifesto for research metrics](https://doi.org/10.1038/520429a) | Nature · 2015<br>观点 | 提出科研指标的使用原则，强调专家判断、学科差异和评价情境。 |
 | <a id="p-atypical-combinations-and-scientific-impact-8a06bd"></a>[Atypical combinations and scientific impact](https://doi.org/10.1126/science.1240474) | Science · 2013 | 考察参考文献中非常规期刊组合与后续引文影响的关系，是新颖性量化的重要起点。 |
+| <a id="p-bibliometrics-the-leiden-manifesto-for-research-a1c33b"></a>[Bibliometrics: The Leiden Manifesto for research metrics](https://doi.org/10.1038/520429a) | Nature · 2015<br>观点 | 提出科研指标的使用原则，强调专家判断、学科差异和评价情境。 |
+| <a id="p-large-teams-develop-and-small-teams-disrupt-scie-064d25"></a>[Large teams develop and small teams disrupt science and technology](https://www.nature.com/articles/s41586-019-0941-9) | Nature · 2019 | 分析团队规模与引文网络颠覆性的关系；这里的颠覆性具有特定的网络测度含义。 |
+| <a id="p-diversity-in-citations-to-a-single-study-a-citat-f7aa94"></a>[Diversity in citations to a single study: A citation context network analysis of how evidence from a prospective cohort study was cited](https://doi.org/10.1162/qss_a_00154) | Quantitative Science Studies · 2021 | 展示不同群体如何引用同一篇论文中的不同发现，说明理解科学影响需要进一步阅读引文语境。 |
+| <a id="p-papers-and-patents-are-becoming-less-disruptive-5a21e0"></a>[Papers and patents are becoming less disruptive over time](https://www.nature.com/articles/s41586-022-05543-x) | Nature · 2023 | 报告引文网络颠覆性随时间下降的趋势，宜结合引文膨胀和指标有效性的后续讨论阅读。 |
+| <a id="p-the-disruption-index-is-biased-by-citation-infla-25323a"></a>[The disruption index is biased by citation inflation](https://doi.org/10.1162/qss_a_00333) | Quantitative Science Studies · 2024 | 分析参考文献增长如何影响颠覆性指数，指出跨时期比较中的测量偏差。 |
 
 [返回目录](#contents)
 
