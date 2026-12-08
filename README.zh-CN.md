@@ -9,9 +9,9 @@
 
 [English](README.md) · **简体中文**
 
-[![Publications](https://img.shields.io/badge/Publications-181-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-184-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-22-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--04-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--08-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,7 +30,7 @@
 <a id="updates"></a>
 ## 更新
 
-- **2026-12-04** — 收录 **181 篇文献**及 **22 个资源入口**。
+- **2026-12-08** — 收录 **184 篇文献**及 **22 个资源入口**。
 
 <a id="contents"></a>
 ## 目录
@@ -38,9 +38,9 @@
 | 方向 | 文献数 |
 | --- | ---: |
 | [AI 如何改变科学](#impact) | 56 |
-| [AI 理解、测量与评价科学贡献](#evaluation) | 60 |
+| [AI 理解、测量与评价科学贡献](#evaluation) | 62 |
 | [科研智能体与科学发现能力](#capabilities) | 35 |
-| [科学学研究的 AI 方法与数据](#methods) | 20 |
+| [科学学研究的 AI 方法与数据](#methods) | 21 |
 | [科学学与科研测量基础](#foundations) | 10 |
 
 [从哪里开始读](#start-here) · [数据、基准与工具](#resources) · [收录范围](#scope) · [参与维护](#contributing)
@@ -205,6 +205,7 @@ AI 能否判断研究质量、新颖性、影响力与证据强度？这里既�
 | <a id="p-old-ideas-novel-problems-the-instability-of-llm-0ba53e"></a>[Old Ideas, Novel Problems: The Instability of LLM-Based Novelty Evaluation](https://arxiv.org/abs/2610.02022)<br>[代码](https://github.com/allenai/novelty-eval) · [数据](https://huggingface.co/datasets/allenai/novelty-judge-bench) | arXiv · 2026<br>预印本 / 工作论文 | 检验提示、检索与评价形式如何改变新颖性判断，分别使用从评审提取的标签和带弱标签的生成想法进行比较。 |
 | <a id="p-on-the-limits-of-llm-as-judge-for-scientific-nov-0360bc"></a>[On the Limits of LLM-as-Judge for Scientific Novelty Assessment](https://arxiv.org/abs/2606.12071) | arXiv · 2026<br>预印本 / 工作论文 | 通过 RQ-Bench 比较模型与专家对研究问题的判断，揭示两者在新颖性偏好上的分歧。 |
 | <a id="p-sciimpact-a-multi-dimensional-multi-field-benchm-0d81b1"></a>[SciImpact: A Multi-Dimensional, Multi-Field Benchmark for Scientific Impact Prediction](https://aclanthology.org/2026.findings-acl.1445/) | Findings of ACL · 2026 | 结合引文、奖项、专利、媒体和研究产物信号，评测 19 个学科中的成对影响力预测。 |
+| <a id="p-think-probe-respond-emnlp-2026-574"></a>[Think-Probe-Respond: Improving Large Language Models as Judges of Research Idea Novelty](https://aclanthology.org/2026.findings-emnlp.574/) | Findings of EMNLP · 2026 | 在 RINoBench 上利用模型隐状态探针缓解新颖性评分偏向中间等级的问题，提升与人工标注的一致性。 |
 
 <a id="evaluation-peer-review"></a>
 ### 同行评审与科研反馈
@@ -223,6 +224,7 @@ AI 能否判断研究质量、新颖性、影响力与证据强度？这里既�
 | <a id="p-revieweval-an-evaluation-framework-for-ai-genera-deaf5b"></a>[ReviewEval: An Evaluation Framework for AI-Generated Reviews](https://aclanthology.org/2025.findings-emnlp.1120/) | Findings of EMNLP · 2025 | 从事实准确性、分析深度、建设性与规范遵循评价 AI 评审，并提出迭代生成评审的智能体。 |
 | <a id="p-reviewrl-towards-automated-scientific-review-wit-76233d"></a>[ReviewRL: Towards Automated Scientific Review with RL](https://aclanthology.org/2025.emnlp-main.857/) | EMNLP · 2025 | 结合文献检索、监督训练和强化学习，改进评审生成与评分一致性。 |
 | <a id="p-a-large-scale-randomized-study-of-large-language-d79e8e"></a>[A large-scale randomized study of large language model feedback in peer review](https://www.nature.com/articles/s42256-026-01188-x)<br>[代码](https://github.com/zou-group/review_feedback_agent) · [数据](https://openreview.net/group?id=ICLR.cc/2025/Conference) | Nature Machine Intelligence · 2026 | 在 ICLR 2025 中随机测试向人工审稿人提供反馈的智能体，考察评审质量与评审双方互动。 |
+| <a id="p-auditing-ai-peer-reviewers-2611-17052"></a>[Auditing AI peer reviewers: a benchmark on real scientific papers](https://arxiv.org/abs/2611.17052)<br>[代码与数据](https://github.com/inigozubeldia/skepthical-benchmark) | arXiv · 2026<br>预印本 / 工作论文 | 在30篇天体物理与机器学习论文中植入357处错误，并利用未修改版本比较12种AI评审配置的错误检出与误报表现。 |
 | <a id="p-can-ai-be-a-good-peer-reviewer-a-survey-of-peer-af9406"></a>[Can AI Be a Good Peer Reviewer? A Survey of Peer Review Process, Evaluation, and the Future](https://aclanthology.org/2026.acl-long.1504/) | ACL · 2026<br>综述 | 梳理评审生成、作者回复、元评审与论文修改中的方法、数据和评价设计。 |
 | <a id="p-reviewgrounder-improving-review-substantiveness-056b48"></a>[ReviewGrounder: Improving Review Substantiveness with Rubric-Guided, Tool-Integrated Agents](https://aclanthology.org/2026.acl-long.1477/)<br>[代码](https://github.com/EigenTom/ReviewGrounder) | ACL · 2026 | 提出基于评审细则的 ReviewBench，并用工具型智能体为初稿批评补充针对该论文的证据。 |
 
@@ -378,6 +380,7 @@ AI 能否判断研究质量、新颖性、影响力与证据强度？这里既�
 | <a id="p-scifact-open-towards-open-domain-scientific-clai-87943a"></a>[SciFact-Open: Towards open-domain scientific claim verification](https://aclanthology.org/2022.findings-emnlp.347/)<br>[代码与数据](https://github.com/dwadden/scifact-open) | Findings of EMNLP · 2022 | 在 50 万篇摘要中检验科学论断核查，揭示小规模证据库难以呈现的检索与泛化问题。 |
 | <a id="p-structured-information-extraction-from-scientifi-2b777f"></a>[Structured information extraction from scientific text with large language models](https://www.nature.com/articles/s41467-024-45563-x) | Nature Communications · 2024 | 以材料化学文本为例，检验微调语言模型按指定结构提取实体及其关系的能力。 |
 | <a id="p-automating-data-extraction-in-meta-research-a-mu-790e3e"></a>[Automating data extraction in meta-research: A multi-model benchmark in network psychometrics papers](https://doi.org/10.3758/s13428-026-03052-7) | Behavior Research Methods · 2026 | 比较多个模型提取元研究变量的能力，区分可直接读取的信息与需要主观推断的编码。 |
+| <a id="p-can-llms-reliably-identify-causal-conclusions-emnlp-2026-597"></a>[Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation](https://aclanthology.org/2026.findings-emnlp.597/)<br>[代码与数据](https://github.com/kosue153/Identify_Causal_Conclusion) | Findings of EMNLP · 2026 | 以20个学科的1,000篇人工标注摘要评测8个LLM，发现模型倾向于过度识别因果结论，且表现存在学科差异。 |
 | <a id="p-diagnosing-the-limits-of-large-language-models-f-82a588"></a>[Diagnosing the limits of large language models for structured scientific evidence extraction](https://doi.org/10.1007/s00799-026-00449-9)<br>[代码与数据](https://github.com/zhiyintan/llm-scientific-evidence-extraction) | International Journal on Digital Libraries · 2026 | 在五个领域检验结构化证据提取，分析字段关联错误如何传递到后续汇总结果。 |
 | <a id="p-systematically-evaluating-llm-based-title-abstract-033972"></a>[Systematically evaluating LLM-based title-abstract screening configurations: toward a workflow for systematic reviews](https://doi.org/10.1186/s13643-026-03397-2)<br>[代码与数据](https://doi.org/10.17605/OSF.IO/NDWG7) | Systematic Reviews · 2026 | 以 5,000 条经人工双人筛选的教育研究记录比较模型参数、批处理与判定方式，提出经任务校准的人机筛选流程，指出低纳入率场景的不确定性。 |
 

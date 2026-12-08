@@ -9,9 +9,9 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-[![Publications](https://img.shields.io/badge/Publications-181-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-184-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-22-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--04-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--08-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,7 +30,7 @@ This repository brings together research and resources on AI’s effects on scie
 <a id="updates"></a>
 ## Updates
 
-- **2026-12-04** — **181 publications** and **22 resource entries**.
+- **2026-12-08** — **184 publications** and **22 resource entries**.
 
 <a id="contents"></a>
 ## Contents
@@ -38,9 +38,9 @@ This repository brings together research and resources on AI’s effects on scie
 | Research area | Publications |
 | --- | ---: |
 | [How AI changes science](#impact) | 56 |
-| [AI for scientific evaluation](#evaluation) | 60 |
+| [AI for scientific evaluation](#evaluation) | 62 |
 | [Scientific agents and research capabilities](#capabilities) | 35 |
-| [AI methods and data for metascience](#methods) | 20 |
+| [AI methods and data for metascience](#methods) | 21 |
 | [Foundations of metascience and research measurement](#foundations) | 10 |
 
 [Where to start](#start-here) · [Datasets, benchmarks and tools](#resources) · [Scope](#scope) · [Contributing](#contributing)
@@ -205,6 +205,7 @@ Novelty, disruption, citation impact and expert judgement are different targets.
 | <a id="p-old-ideas-novel-problems-the-instability-of-llm-0ba53e"></a>[Old Ideas, Novel Problems: The Instability of LLM-Based Novelty Evaluation](https://arxiv.org/abs/2610.02022)<br>[Code](https://github.com/allenai/novelty-eval) · [Data](https://huggingface.co/datasets/allenai/novelty-judge-bench) | arXiv · 2026<br>Preprint | Shows how prompts, retrieval and evaluation format alter novelty judgments, using reviewer-derived labels and a separate, weakly labeled set of generated ideas. |
 | <a id="p-on-the-limits-of-llm-as-judge-for-scientific-nov-0360bc"></a>[On the Limits of LLM-as-Judge for Scientific Novelty Assessment](https://arxiv.org/abs/2606.12071) | arXiv · 2026<br>Preprint | Uses RQ-Bench to compare model and expert judgments of research questions, exposing divergent novelty preferences. |
 | <a id="p-sciimpact-a-multi-dimensional-multi-field-benchm-0d81b1"></a>[SciImpact: A Multi-Dimensional, Multi-Field Benchmark for Scientific Impact Prediction](https://aclanthology.org/2026.findings-acl.1445/) | Findings of ACL · 2026 | Tests pairwise impact prediction across 19 fields using citation, award, patent, media, and research-artifact signals. |
+| <a id="p-think-probe-respond-emnlp-2026-574"></a>[Think-Probe-Respond: Improving Large Language Models as Judges of Research Idea Novelty](https://aclanthology.org/2026.findings-emnlp.574/) | Findings of EMNLP · 2026 | On RINoBench, probes model hidden states to reduce the tendency toward middle novelty scores and improve agreement with human annotations. |
 
 <a id="evaluation-peer-review"></a>
 ### Peer review and scientific feedback
@@ -223,6 +224,7 @@ Novelty, disruption, citation impact and expert judgement are different targets.
 | <a id="p-revieweval-an-evaluation-framework-for-ai-genera-deaf5b"></a>[ReviewEval: An Evaluation Framework for AI-Generated Reviews](https://aclanthology.org/2025.findings-emnlp.1120/) | Findings of EMNLP · 2025 | Evaluates factuality, depth, usefulness, and guideline adherence, alongside an iterative review-generation agent. |
 | <a id="p-reviewrl-towards-automated-scientific-review-wit-76233d"></a>[ReviewRL: Towards Automated Scientific Review with RL](https://aclanthology.org/2025.emnlp-main.857/) | EMNLP · 2025 | Combines literature retrieval, supervised training, and reinforcement learning to improve review generation and rating consistency. |
 | <a id="p-a-large-scale-randomized-study-of-large-language-d79e8e"></a>[A large-scale randomized study of large language model feedback in peer review](https://www.nature.com/articles/s42256-026-01188-x)<br>[Code](https://github.com/zou-group/review_feedback_agent) · [Data](https://openreview.net/group?id=ICLR.cc/2025/Conference) | Nature Machine Intelligence · 2026 | Tests an agent that gives feedback to human reviewers during ICLR 2025, examining review quality and reviewer–author engagement. |
+| <a id="p-auditing-ai-peer-reviewers-2611-17052"></a>[Auditing AI peer reviewers: a benchmark on real scientific papers](https://arxiv.org/abs/2611.17052)<br>[Code &amp; data](https://github.com/inigozubeldia/skepthical-benchmark) | arXiv · 2026<br>Preprint / working paper | Tests 12 AI reviewing configurations on 357 deliberately injected errors and clean copies of 30 astrophysics and ML papers, separating error detection from false alarms. |
 | <a id="p-can-ai-be-a-good-peer-reviewer-a-survey-of-peer-af9406"></a>[Can AI Be a Good Peer Reviewer? A Survey of Peer Review Process, Evaluation, and the Future](https://aclanthology.org/2026.acl-long.1504/) | ACL · 2026<br>Review | Reviews methods and evaluation designs across review generation, rebuttals, meta-reviews, and manuscript revision. |
 | <a id="p-reviewgrounder-improving-review-substantiveness-056b48"></a>[ReviewGrounder: Improving Review Substantiveness with Rubric-Guided, Tool-Integrated Agents](https://aclanthology.org/2026.acl-long.1477/)<br>[Code](https://github.com/EigenTom/ReviewGrounder) | ACL · 2026 | Introduces a rubric-based ReviewBench and a tool-using agent that grounds draft criticisms in paper-specific evidence. |
 
@@ -378,6 +380,7 @@ Methods for turning papers and citation records into research data, together wit
 | <a id="p-scifact-open-towards-open-domain-scientific-clai-87943a"></a>[SciFact-Open: Towards open-domain scientific claim verification](https://aclanthology.org/2022.findings-emnlp.347/)<br>[Code &amp; data](https://github.com/dwadden/scifact-open) | Findings of EMNLP · 2022 | Tests scientific claim verification against 500,000 abstracts, exposing retrieval and generalization problems hidden by smaller evidence collections. |
 | <a id="p-structured-information-extraction-from-scientifi-2b777f"></a>[Structured information extraction from scientific text with large language models](https://www.nature.com/articles/s41467-024-45563-x) | Nature Communications · 2024 | Tests schema-guided extraction of entities and relationships from materials-chemistry text using fine-tuned language models. |
 | <a id="p-automating-data-extraction-in-meta-research-a-mu-790e3e"></a>[Automating data extraction in meta-research: A multi-model benchmark in network psychometrics papers](https://doi.org/10.3758/s13428-026-03052-7) | Behavior Research Methods · 2026 | Benchmarks extraction of metascientific variables, distinguishing explicit information from coding that requires subjective inference. |
+| <a id="p-can-llms-reliably-identify-causal-conclusions-emnlp-2026-597"></a>[Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation](https://aclanthology.org/2026.findings-emnlp.597/)<br>[Code &amp; data](https://github.com/kosue153/Identify_Causal_Conclusion) | Findings of EMNLP · 2026 | Evaluates eight LLMs on 1,000 manually annotated abstracts from 20 disciplines, finding a tendency to overidentify causal conclusions and substantial variation across fields. |
 | <a id="p-diagnosing-the-limits-of-large-language-models-f-82a588"></a>[Diagnosing the limits of large language models for structured scientific evidence extraction](https://doi.org/10.1007/s00799-026-00449-9)<br>[Code &amp; data](https://github.com/zhiyintan/llm-scientific-evidence-extraction) | International Journal on Digital Libraries · 2026 | Tests extraction across five domains and shows how errors in linking fields can propagate into downstream aggregate results. |
 | <a id="p-systematically-evaluating-llm-based-title-abstract-033972"></a>[Systematically evaluating LLM-based title-abstract screening configurations: toward a workflow for systematic reviews](https://doi.org/10.1186/s13643-026-03397-2)<br>[Code &amp; data](https://doi.org/10.17605/OSF.IO/NDWG7) | Systematic Reviews · 2026 | Tests model settings, batching and decision formats on 5,000 human-screened education records and proposes a calibrated human–LLM screening workflow, with uncertainty at low inclusion rates. |
 

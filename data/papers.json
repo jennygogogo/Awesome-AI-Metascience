@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-08",
   "scope": "AI and metascience: changes in science, assessment of scientific contributions, research capabilities, methods and selected foundations.",
   "counting": "Each publication is counted once. Known preprint/published versions are merged. Resource entries and reading-guide links do not create additional publications.",
   "verification": "Primary-source bibliographic and abstract/content checks, with per-record notes; not a claim of complete full-text reading, replication or exhaustive systematic coverage.",
@@ -4713,6 +4713,91 @@
         "methods",
         "extraction",
         "literature-screening"
+      ]
+    },
+    {
+      "title": "Think-Probe-Respond: Improving Large Language Models as Judges of Research Idea Novelty",
+      "year": 2026,
+      "venue": "Findings of EMNLP",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2026.findings-emnlp.574/",
+      "doi": "10.18653/2026.findings-emnlp.574",
+      "arxiv_id": "2608.25660",
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "summary_en": "On RINoBench, probes model hidden states to reduce the tendency toward middle novelty scores and improve agreement with human annotations.",
+      "summary_zh": "在 RINoBench 上利用模型隐状态探针缓解新颖性评分偏向中间等级的问题，提升与人工标注的一致性。",
+      "source_urls": [
+        "https://aclanthology.org/2026.findings-emnlp.574/",
+        "https://aclanthology.org/2026.findings-emnlp.574.pdf",
+        "https://arxiv.org/abs/2608.25660"
+      ],
+      "verification_note": "Official proceedings and full text, including experimental setup, baseline comparisons and limitations, checked 2026-12-08. All experiments use RINoBench (1,381 ML research ideas); macro-F1 improvement is relative to the best competing approach, not percentage points. Requires hidden-state access and does not establish cross-field validity.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-think-probe-respond-emnlp-2026-574",
+      "verified_on": "2026-12-08",
+      "tags": [
+        "evaluation",
+        "novelty",
+        "calibration"
+      ]
+    },
+    {
+      "title": "Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation",
+      "year": 2026,
+      "venue": "Findings of EMNLP",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2026.findings-emnlp.597/",
+      "doi": "10.18653/2026.findings-emnlp.597",
+      "arxiv_id": null,
+      "category": "methods",
+      "subcategory": "extraction",
+      "summary_en": "Evaluates eight LLMs on 1,000 manually annotated abstracts from 20 disciplines, finding a tendency to overidentify causal conclusions and substantial variation across fields.",
+      "summary_zh": "以20个学科的1,000篇人工标注摘要评测8个LLM，发现模型倾向于过度识别因果结论，且表现存在学科差异。",
+      "source_urls": [
+        "https://aclanthology.org/2026.findings-emnlp.597/",
+        "https://aclanthology.org/2026.findings-emnlp.597.pdf",
+        "https://github.com/kosue153/Identify_Causal_Conclusion"
+      ],
+      "verification_note": "Official proceedings and full text (dataset, prompts, supervised baselines and limitations) checked 2026-12-08. Two author annotators, pre-adjudication kappa 0.638; 740 causal and 260 non-causal labels. English natural/biomedical abstracts only, not a test of actual causal validity. Code/data repository exists; files not executed.",
+      "code_url": "https://github.com/kosue153/Identify_Causal_Conclusion",
+      "data_url": "https://github.com/kosue153/Identify_Causal_Conclusion",
+      "id": "p-can-llms-reliably-identify-causal-conclusions-emnlp-2026-597",
+      "verified_on": "2026-12-08",
+      "tags": [
+        "methods",
+        "extraction",
+        "evidence"
+      ]
+    },
+    {
+      "title": "Auditing AI peer reviewers: a benchmark on real scientific papers",
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2611.17052",
+      "doi": null,
+      "arxiv_id": "2611.17052",
+      "category": "evaluation",
+      "subcategory": "peer-review",
+      "summary_en": "Tests 12 AI reviewing configurations on 357 deliberately injected errors and clean copies of 30 astrophysics and ML papers, separating error detection from false alarms.",
+      "summary_zh": "在30篇天体物理与机器学习论文中植入357处错误，并利用未修改版本比较12种AI评审配置的错误检出与误报表现。",
+      "source_urls": [
+        "https://arxiv.org/abs/2611.17052",
+        "https://arxiv.org/html/2611.17052v1",
+        "https://github.com/inigozubeldia/skepthical-benchmark"
+      ],
+      "verification_note": "Author full text checked 2026-12-08, including benchmark construction, adjudication, sensitivity tests and limitations. Synthetic local defects and a small two-field sample; LLM panel adjudication has a human validation check on only one astrophysics paper (132 comparisons, kappa 0.914). Not a holistic peer-review or novelty evaluation. Public benchmark repository exists; files not executed. No formal publication confirmed.",
+      "code_url": "https://github.com/inigozubeldia/skepthical-benchmark",
+      "data_url": "https://github.com/inigozubeldia/skepthical-benchmark",
+      "id": "p-auditing-ai-peer-reviewers-2611-17052",
+      "verified_on": "2026-12-08",
+      "tags": [
+        "evaluation",
+        "peer-review",
+        "evidence",
+        "benchmark"
       ]
     }
   ]
