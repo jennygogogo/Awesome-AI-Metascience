@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "scope": "AI and metascience: changes in science, assessment of scientific contributions, research capabilities, methods and selected foundations.",
   "counting": "Each publication is counted once. Known preprint/published versions are merged. Resource entries and reading-guide links do not create additional publications.",
   "verification": "Primary-source bibliographic and abstract/content checks, with per-record notes; not a claim of complete full-text reading, replication or exhaustive systematic coverage.",
@@ -4798,6 +4798,89 @@
         "peer-review",
         "evidence",
         "benchmark"
+      ]
+    },
+    {
+      "title": "LLM-assisted writing deserves empirical evaluation",
+      "venue": "npj Digital Medicine",
+      "doi": "10.1038/s41746-026-03556-8",
+      "url": "https://www.nature.com/articles/s41746-026-03556-8",
+      "arxiv_id": "2608.22124",
+      "publication_type": "perspective",
+      "category": "impact",
+      "subcategory": "knowledge",
+      "id": "p-llm-assisted-writing-deserves-empirical-evaluation",
+      "summary_en": "Uses a SciBERT classifier to relate LLM-writing signals in 69,209 health-informatics papers to topic concentration, reference diversity and authorship; the comparisons are observational.",
+      "summary_zh": "利用 SciBERT 分类器分析 69,209 篇健康信息学论文中 AI 写作信号与主题集中度、参考文献多样性及作者分布的关联；结果不代表因果效应。",
+      "source_urls": [
+        "https://www.nature.com/articles/s41746-026-03556-8",
+        "https://arxiv.org/abs/2608.22124",
+        "https://github.com/bionlplab/llm-assisted-writing-methods"
+      ],
+      "verification_note": "Version of record 2026-12-08; publisher labels Comment, represented as perspective. Official methods documentation checked: classifier trained on 2,500 original/GPT-4.1 rewrite pairs, threshold-tuning precision 0.981 and recall 0.441, historical negative controls; undetected use is possible, and actual use lacks independent ground truth. Methods repository contains documentation, not necessarily runnable analysis code.",
+      "code_url": null,
+      "data_url": null,
+      "year": 2026,
+      "verified_on": "2026-12-11",
+      "tags": [
+        "impact",
+        "knowledge"
+      ]
+    },
+    {
+      "title": "AI-assisted scoping review of code sharing in clinical prediction model research",
+      "venue": "Nature Medicine",
+      "doi": "10.1038/s41591-026-04691-1",
+      "url": "https://www.nature.com/articles/s41591-026-04691-1",
+      "arxiv_id": null,
+      "publication_type": "journal",
+      "category": "methods",
+      "subcategory": "extraction",
+      "id": "p-ai-assisted-scoping-review-code-sharing-clinical-prediction",
+      "summary_en": "Uses a human-validated LLM pipeline to screen 3,967 clinical prediction-model papers and assess code availability and repository documentation, rather than actual execution reproducibility.",
+      "summary_zh": "利用经人工标注验证的 LLM 流程筛选 3,967 篇临床预测模型论文，评估代码共享与仓库文档特征，而非实际运行复现结果。",
+      "source_urls": [
+        "https://www.nature.com/articles/s41591-026-04691-1",
+        "https://pubmed.ncbi.nlm.nih.gov/42855584/",
+        "https://github.com/thomas-sounack/TRIPOD-Code",
+        "https://doi.org/10.5281/zenodo.22102059"
+      ],
+      "verification_note": "Published online 2026-10-09; full publisher methods and limitations inspected through indexed primary text. Two independent reviewers annotated 500 randomly selected articles; weighted F1 0.97 for screening and link retrieval accuracy 92.3%. Restricted to open-access TRIPOD/TRIPOD+AI citing papers. Repository features are proxies, not execution tests.",
+      "code_url": "https://github.com/thomas-sounack/TRIPOD-Code",
+      "data_url": "https://doi.org/10.5281/zenodo.22102059",
+      "year": 2026,
+      "verified_on": "2026-12-11",
+      "tags": [
+        "methods",
+        "extraction"
+      ]
+    },
+    {
+      "title": "HalluPeer: A Taxonomy-driven Benchmark for Detecting Hallucinations in Scientific Peer Reviews",
+      "venue": "Findings of EMNLP",
+      "doi": "10.18653/2026.findings-emnlp.1765",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1765/",
+      "arxiv_id": "2609.03580",
+      "publication_type": "conference",
+      "category": "evaluation",
+      "subcategory": "reliability",
+      "id": "p-hallupeer-taxonomy-driven-benchmark-scientific-peer-reviews",
+      "summary_en": "Benchmarks paper-grounded review hallucination detection using controlled synthetic errors and independently annotated authentic reviews, exposing a recall–false-positive tradeoff.",
+      "summary_zh": "结合受控合成错误与独立人工标注的真实审稿意见，评测基于论文原文的评审幻觉检测，揭示召回率与误报率之间的权衡。",
+      "source_urls": [
+        "https://aclanthology.org/2026.findings-emnlp.1765/",
+        "https://aclanthology.org/2026.findings-emnlp.1765.pdf",
+        "https://arxiv.org/abs/2609.03580",
+        "https://github.com/Lin-TzuLing/HalluPeer"
+      ],
+      "verification_note": "Official proceedings October 2026, full paper sections 5.9, 8 and appendix G checked. Synthetic benchmark covers 12K papers/38K reviews; two experts independently of detector output annotated 1,161 authentic NeurIPS reviews, with only 20 positive cases. Fine-tuned Qwen3-32B recovered 20/20 with 22.1% false positive rate. Not overall review quality or general prevalence.",
+      "code_url": "https://github.com/Lin-TzuLing/HalluPeer",
+      "data_url": null,
+      "year": 2026,
+      "verified_on": "2026-12-11",
+      "tags": [
+        "evaluation",
+        "reliability"
       ]
     }
   ]

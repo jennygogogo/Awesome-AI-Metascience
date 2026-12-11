@@ -9,9 +9,9 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-[![Publications](https://img.shields.io/badge/Publications-184-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-187-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-22-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--08-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--11-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,17 +30,17 @@ This repository brings together research and resources on AI’s effects on scie
 <a id="updates"></a>
 ## Updates
 
-- **2026-12-08** — **184 publications** and **22 resource entries**.
+- **2026-12-11** — **187 publications** and **22 resource entries**.
 
 <a id="contents"></a>
 ## Contents
 
 | Research area | Publications |
 | --- | ---: |
-| [How AI changes science](#impact) | 56 |
-| [AI for scientific evaluation](#evaluation) | 62 |
+| [How AI changes science](#impact) | 57 |
+| [AI for scientific evaluation](#evaluation) | 63 |
 | [Scientific agents and research capabilities](#capabilities) | 35 |
-| [AI methods and data for metascience](#methods) | 21 |
+| [AI methods and data for metascience](#methods) | 22 |
 | [Foundations of metascience and research measurement](#foundations) | 10 |
 
 [Where to start](#start-here) · [Datasets, benchmarks and tools](#resources) · [Scope](#scope) · [Contributing](#contributing)
@@ -118,6 +118,7 @@ Evidence on how researchers use AI, and what changes in scientific work, knowled
 | <a id="p-artificial-intelligence-tools-expand-scientists-e4fd4f"></a>[Artificial intelligence tools expand scientists’ impact but contract science’s focus](https://www.nature.com/articles/s41586-025-09922-y) | Nature · 2026 | Connects AI adoption to individual scientific impact while documenting a narrower collective range of research topics. |
 | <a id="p-citing-less-critically-llms-reshape-the-rhetoric-7080c2"></a>[Citing Less Critically: LLMs Reshape the Rhetoric and Reach of Scientific Citation](https://aclanthology.org/2026.emnlp-main.725/) | EMNLP · 2026 | Compares human and model-generated citation contexts, finding differences in critical stance, cited-paper visibility and author-network distance. |
 | <a id="p-how-ai-impacts-the-quest-for-knowledge-evidence-8f67fe"></a>[How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2](https://www.nber.org/papers/w36045) | NBER Working Paper 36045 · 2026<br>Preprint | Studies how AlphaFold2 prediction confidence relates to experiments that extend the protein-structure frontier versus deepen existing knowledge. |
+| <a id="p-llm-assisted-writing-deserves-empirical-evaluation"></a>[LLM-assisted writing deserves empirical evaluation](https://www.nature.com/articles/s41746-026-03556-8) | npj Digital Medicine · 2026<br>Perspective | Uses a SciBERT classifier to relate LLM-writing signals in 69,209 health-informatics papers to topic concentration, reference diversity and authorship; the comparisons are observational. |
 | <a id="p-the-rise-of-large-language-models-and-the-direct-4c9df0"></a>[The rise of large language models and the direction and impact of US federal research funding](https://doi.org/10.1073/pnas.2601439123) | PNAS · 2026 | Links AI-writing signals in NSF and NIH proposals to similarity with prior awards, funding success and later scientific output. |
 | <a id="p-use-ai-to-heterogenize-science-330b54"></a>[Use AI to heterogenize science](https://www.nature.com/articles/s41562-026-02618-x) | Nature Human Behaviour · 2026<br>Perspective | Argues for using AI to broaden scientific variation and inquiry rather than reinforce familiar formulations and evaluation incentives. |
 
@@ -239,6 +240,7 @@ Novelty, disruption, citation impact and expert judgement are different targets.
 | <a id="p-author-metadata-affects-large-language-model-sco-7f62d6"></a>[Author metadata affects Large Language Model scores in scientific peer review](https://link.springer.com/article/10.1007/s44163-026-02268-y)<br>[Code &amp; data](https://github.com/rospocher/contextual-bias-in-llm-manuscript-evaluation) | Discover Artificial Intelligence · 2026 | Holds 80 manuscripts fixed while varying author identities, institutions, and citation profiles to measure changes in scores and shortlists. |
 | <a id="p-bias-and-reliability-of-ai-based-peer-review-a-c-53ed22"></a>[Bias and Reliability of AI-Based Peer Review: A Comparative Study of ChatGPT and Claude Evaluating Scientific Abstracts](https://link.springer.com/article/10.1007/s11606-026-10806-8) | Journal of General Internal Medicine · 2026 | Varies fictional author identities and repeats ratings of 50 medical abstracts to examine identity effects and reproducibility. |
 | <a id="p-generative-ai-bias-against-scientific-novelty-a-0f1ee4"></a>[Generative AI bias against scientific novelty: a cautionary tale from a small-sample evaluation of research proposals](https://doi.org/10.1007/s11192-026-05792-x) | Scientometrics · 2026 | Compares GPT-4o rankings with expert scores and funding decisions for 139 proposals, finding that disagreement concentrates on proposals experts rate as more novel. |
+| <a id="p-hallupeer-taxonomy-driven-benchmark-scientific-peer-reviews"></a>[HalluPeer: A Taxonomy-driven Benchmark for Detecting Hallucinations in Scientific Peer Reviews](https://aclanthology.org/2026.findings-emnlp.1765/)<br>[Code](https://github.com/Lin-TzuLing/HalluPeer) | Findings of EMNLP · 2026 | Benchmarks paper-grounded review hallucination detection using controlled synthetic errors and independently annotated authentic reviews, exposing a recall–false-positive tradeoff. |
 | <a id="p-justice-in-judgment-unveiling-hidden-bias-in-llm-545414"></a>[Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews](https://aclanthology.org/2026.findings-acl.14/) | Findings of ACL · 2026 | Changes author metadata while holding papers fixed to test affiliation, gender, seniority, and publication-history effects. |
 | <a id="p-large-language-models-and-human-judgement-in-sci-414868"></a>[Large language models and human judgement in scientific peer review: evidence from over 1000 published economics papers](https://onlinelibrary.wiley.com/doi/abs/10.1111/ecca.70076) | Economica · 2026 | Uses preregistered experiments on economics papers to study rating differences across models and biases from author prestige and affiliation. |
 | <a id="p-large-language-models-as-peer-reviewers-prompt-s-7baa99"></a>[Large Language Models as Peer Reviewers: Prompt Sensitivity and Model-Dependent Reproducibility](https://doi.org/10.1016/j.acra.2026.04.046) | Academic Radiology · 2026 | Repeats reviews of 15 radiology papers across models and prompts to distinguish decision stability from grounded critique. |
@@ -379,6 +381,7 @@ Methods for turning papers and citation records into research data, together wit
 | <a id="p-scirex-a-challenge-dataset-for-document-level-in-758e97"></a>[SciREX: A Challenge Dataset for Document-Level Information Extraction](https://aclanthology.org/2020.acl-main.670/)<br>[Code &amp; data](https://github.com/allenai/SciREX) | ACL · 2020 | Benchmarks extraction of entities and relations whose evidence is spread across a scientific paper. |
 | <a id="p-scifact-open-towards-open-domain-scientific-clai-87943a"></a>[SciFact-Open: Towards open-domain scientific claim verification](https://aclanthology.org/2022.findings-emnlp.347/)<br>[Code &amp; data](https://github.com/dwadden/scifact-open) | Findings of EMNLP · 2022 | Tests scientific claim verification against 500,000 abstracts, exposing retrieval and generalization problems hidden by smaller evidence collections. |
 | <a id="p-structured-information-extraction-from-scientifi-2b777f"></a>[Structured information extraction from scientific text with large language models](https://www.nature.com/articles/s41467-024-45563-x) | Nature Communications · 2024 | Tests schema-guided extraction of entities and relationships from materials-chemistry text using fine-tuned language models. |
+| <a id="p-ai-assisted-scoping-review-code-sharing-clinical-prediction"></a>[AI-assisted scoping review of code sharing in clinical prediction model research](https://www.nature.com/articles/s41591-026-04691-1)<br>[Code](https://github.com/thomas-sounack/TRIPOD-Code) · [Data](https://doi.org/10.5281/zenodo.22102059) | Nature Medicine · 2026 | Uses a human-validated LLM pipeline to screen 3,967 clinical prediction-model papers and assess code availability and repository documentation, rather than actual execution reproducibility. |
 | <a id="p-automating-data-extraction-in-meta-research-a-mu-790e3e"></a>[Automating data extraction in meta-research: A multi-model benchmark in network psychometrics papers](https://doi.org/10.3758/s13428-026-03052-7) | Behavior Research Methods · 2026 | Benchmarks extraction of metascientific variables, distinguishing explicit information from coding that requires subjective inference. |
 | <a id="p-can-llms-reliably-identify-causal-conclusions-emnlp-2026-597"></a>[Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation](https://aclanthology.org/2026.findings-emnlp.597/)<br>[Code &amp; data](https://github.com/kosue153/Identify_Causal_Conclusion) | Findings of EMNLP · 2026 | Evaluates eight LLMs on 1,000 manually annotated abstracts from 20 disciplines, finding a tendency to overidentify causal conclusions and substantial variation across fields. |
 | <a id="p-diagnosing-the-limits-of-large-language-models-f-82a588"></a>[Diagnosing the limits of large language models for structured scientific evidence extraction](https://doi.org/10.1007/s00799-026-00449-9)<br>[Code &amp; data](https://github.com/zhiyintan/llm-scientific-evidence-extraction) | International Journal on Digital Libraries · 2026 | Tests extraction across five domains and shows how errors in linking fields can propagate into downstream aggregate results. |

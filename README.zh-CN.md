@@ -9,9 +9,9 @@
 
 [English](README.md) · **简体中文**
 
-[![Publications](https://img.shields.io/badge/Publications-184-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-187-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-22-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--08-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--11-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,17 +30,17 @@
 <a id="updates"></a>
 ## 更新
 
-- **2026-12-08** — 收录 **184 篇文献**及 **22 个资源入口**。
+- **2026-12-11** — 收录 **187 篇文献**及 **22 个资源入口**。
 
 <a id="contents"></a>
 ## 目录
 
 | 方向 | 文献数 |
 | --- | ---: |
-| [AI 如何改变科学](#impact) | 56 |
-| [AI 理解、测量与评价科学贡献](#evaluation) | 62 |
+| [AI 如何改变科学](#impact) | 57 |
+| [AI 理解、测量与评价科学贡献](#evaluation) | 63 |
 | [科研智能体与科学发现能力](#capabilities) | 35 |
-| [科学学研究的 AI 方法与数据](#methods) | 21 |
+| [科学学研究的 AI 方法与数据](#methods) | 22 |
 | [科学学与科研测量基础](#foundations) | 10 |
 
 [从哪里开始读](#start-here) · [数据、基准与工具](#resources) · [收录范围](#scope) · [参与维护](#contributing)
@@ -118,6 +118,7 @@
 | <a id="p-artificial-intelligence-tools-expand-scientists-e4fd4f"></a>[Artificial intelligence tools expand scientists’ impact but contract science’s focus](https://www.nature.com/articles/s41586-025-09922-y) | Nature · 2026 | 将 AI 采用与研究者个人影响力联系起来，同时观察到科学整体的议题覆盖范围收窄。 |
 | <a id="p-citing-less-critically-llms-reshape-the-rhetoric-7080c2"></a>[Citing Less Critically: LLMs Reshape the Rhetoric and Reach of Scientific Citation](https://aclanthology.org/2026.emnlp-main.725/) | EMNLP · 2026 | 比较人类与模型生成的引文语境，考察批判性、被引论文知名度及作者关系距离的差异。 |
 | <a id="p-how-ai-impacts-the-quest-for-knowledge-evidence-8f67fe"></a>[How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2](https://www.nber.org/papers/w36045) | NBER Working Paper 36045 · 2026<br>预印本 / 工作论文 | 考察 AlphaFold2 预测置信度与两类实验的关系：拓展蛋白质结构知识边界，或深化已有知识。 |
+| <a id="p-llm-assisted-writing-deserves-empirical-evaluation"></a>[LLM-assisted writing deserves empirical evaluation](https://www.nature.com/articles/s41746-026-03556-8) | npj Digital Medicine · 2026<br>观点 | 利用 SciBERT 分类器分析 69,209 篇健康信息学论文中 AI 写作信号与主题集中度、参考文献多样性及作者分布的关联；结果不代表因果效应。 |
 | <a id="p-the-rise-of-large-language-models-and-the-direct-4c9df0"></a>[The rise of large language models and the direction and impact of US federal research funding](https://doi.org/10.1073/pnas.2601439123) | PNAS · 2026 | 将 NSF、NIH 申请中的 AI 写作信号与既有资助项目相似度、获资助概率及后续产出联系起来。 |
 | <a id="p-use-ai-to-heterogenize-science-330b54"></a>[Use AI to heterogenize science](https://www.nature.com/articles/s41562-026-02618-x) | Nature Human Behaviour · 2026<br>观点 | 主张让 AI 帮助拓宽科学探索的差异性，而非进一步强化惯常表达与评价激励。 |
 
@@ -239,6 +240,7 @@ AI 能否判断研究质量、新颖性、影响力与证据强度？这里既�
 | <a id="p-author-metadata-affects-large-language-model-sco-7f62d6"></a>[Author metadata affects Large Language Model scores in scientific peer review](https://link.springer.com/article/10.1007/s44163-026-02268-y)<br>[代码与数据](https://github.com/rospocher/contextual-bias-in-llm-manuscript-evaluation) | Discover Artificial Intelligence · 2026 | 固定 80 篇论文内容，改变作者身份、机构和引文履历，测量评分及候选名单的变化。 |
 | <a id="p-bias-and-reliability-of-ai-based-peer-review-a-c-53ed22"></a>[Bias and Reliability of AI-Based Peer Review: A Comparative Study of ChatGPT and Claude Evaluating Scientific Abstracts](https://link.springer.com/article/10.1007/s11606-026-10806-8) | Journal of General Internal Medicine · 2026 | 替换虚构作者身份并重复评价 50 篇医学摘要，检验身份效应和评分可重复性。 |
 | <a id="p-generative-ai-bias-against-scientific-novelty-a-0f1ee4"></a>[Generative AI bias against scientific novelty: a cautionary tale from a small-sample evaluation of research proposals](https://doi.org/10.1007/s11192-026-05792-x) | Scientometrics · 2026 | 比较 GPT-4o 对 139 份申请书的排序与专家评分、资助决定，发现分歧更多出现在专家认为较新颖的申请上。 |
+| <a id="p-hallupeer-taxonomy-driven-benchmark-scientific-peer-reviews"></a>[HalluPeer: A Taxonomy-driven Benchmark for Detecting Hallucinations in Scientific Peer Reviews](https://aclanthology.org/2026.findings-emnlp.1765/)<br>[代码](https://github.com/Lin-TzuLing/HalluPeer) | Findings of EMNLP · 2026 | 结合受控合成错误与独立人工标注的真实审稿意见，评测基于论文原文的评审幻觉检测，揭示召回率与误报率之间的权衡。 |
 | <a id="p-justice-in-judgment-unveiling-hidden-bias-in-llm-545414"></a>[Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews](https://aclanthology.org/2026.findings-acl.14/) | Findings of ACL · 2026 | 保持论文内容不变、替换作者信息，检验机构、性别、资历与发表记录对评审的影响。 |
 | <a id="p-large-language-models-and-human-judgement-in-sci-414868"></a>[Large language models and human judgement in scientific peer review: evidence from over 1000 published economics papers](https://onlinelibrary.wiley.com/doi/abs/10.1111/ecca.70076) | Economica · 2026 | 通过经济学论文的预注册实验，研究模型间评分差异及作者声望、机构信息引发的偏见。 |
 | <a id="p-large-language-models-as-peer-reviewers-prompt-s-7baa99"></a>[Large Language Models as Peer Reviewers: Prompt Sensitivity and Model-Dependent Reproducibility](https://doi.org/10.1016/j.acra.2026.04.046) | Academic Radiology · 2026 | 在不同模型和提示下重复评审 15 篇放射学论文，区分决定的稳定性与批评是否有原文依据。 |
@@ -379,6 +381,7 @@ AI 能否判断研究质量、新颖性、影响力与证据强度？这里既�
 | <a id="p-scirex-a-challenge-dataset-for-document-level-in-758e97"></a>[SciREX: A Challenge Dataset for Document-Level Information Extraction](https://aclanthology.org/2020.acl-main.670/)<br>[代码与数据](https://github.com/allenai/SciREX) | ACL · 2020 | 评估从整篇科学论文中提取实体与关系的能力，关注跨句和跨章节的信息。 |
 | <a id="p-scifact-open-towards-open-domain-scientific-clai-87943a"></a>[SciFact-Open: Towards open-domain scientific claim verification](https://aclanthology.org/2022.findings-emnlp.347/)<br>[代码与数据](https://github.com/dwadden/scifact-open) | Findings of EMNLP · 2022 | 在 50 万篇摘要中检验科学论断核查，揭示小规模证据库难以呈现的检索与泛化问题。 |
 | <a id="p-structured-information-extraction-from-scientifi-2b777f"></a>[Structured information extraction from scientific text with large language models](https://www.nature.com/articles/s41467-024-45563-x) | Nature Communications · 2024 | 以材料化学文本为例，检验微调语言模型按指定结构提取实体及其关系的能力。 |
+| <a id="p-ai-assisted-scoping-review-code-sharing-clinical-prediction"></a>[AI-assisted scoping review of code sharing in clinical prediction model research](https://www.nature.com/articles/s41591-026-04691-1)<br>[代码](https://github.com/thomas-sounack/TRIPOD-Code) · [数据](https://doi.org/10.5281/zenodo.22102059) | Nature Medicine · 2026 | 利用经人工标注验证的 LLM 流程筛选 3,967 篇临床预测模型论文，评估代码共享与仓库文档特征，而非实际运行复现结果。 |
 | <a id="p-automating-data-extraction-in-meta-research-a-mu-790e3e"></a>[Automating data extraction in meta-research: A multi-model benchmark in network psychometrics papers](https://doi.org/10.3758/s13428-026-03052-7) | Behavior Research Methods · 2026 | 比较多个模型提取元研究变量的能力，区分可直接读取的信息与需要主观推断的编码。 |
 | <a id="p-can-llms-reliably-identify-causal-conclusions-emnlp-2026-597"></a>[Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation](https://aclanthology.org/2026.findings-emnlp.597/)<br>[代码与数据](https://github.com/kosue153/Identify_Causal_Conclusion) | Findings of EMNLP · 2026 | 以20个学科的1,000篇人工标注摘要评测8个LLM，发现模型倾向于过度识别因果结论，且表现存在学科差异。 |
 | <a id="p-diagnosing-the-limits-of-large-language-models-f-82a588"></a>[Diagnosing the limits of large language models for structured scientific evidence extraction](https://doi.org/10.1007/s00799-026-00449-9)<br>[代码与数据](https://github.com/zhiyintan/llm-scientific-evidence-extraction) | International Journal on Digital Libraries · 2026 | 在五个领域检验结构化证据提取，分析字段关联错误如何传递到后续汇总结果。 |
