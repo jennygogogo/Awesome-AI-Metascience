@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "scope": "AI and metascience: changes in science, assessment of scientific contributions, research capabilities, methods and selected foundations.",
   "counting": "Each publication is counted once. Known preprint/published versions are merged. Resource entries and reading-guide links do not create additional publications.",
   "verification": "Primary-source bibliographic and abstract/content checks, with per-record notes; not a claim of complete full-text reading, replication or exhaustive systematic coverage.",
@@ -4880,6 +4880,89 @@
       "verified_on": "2026-12-11",
       "tags": [
         "evaluation",
+        "reliability"
+      ]
+    },
+    {
+      "title": "Evaluation of possibly fabricated references in 500,000 science, engineering, and computing papers",
+      "year": 2026,
+      "venue": "PNAS",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1073/pnas.2623869123",
+      "doi": "10.1073/pnas.2623869123",
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "integrity",
+      "id": "p-evaluation-possibly-fabricated-references-pnas-2623869123",
+      "summary_en": "Audits references in a stratified sample of 500,000 papers with masked expert validation of flagged references, documenting temporal and disciplinary differences in unverifiable citations.",
+      "summary_zh": "对50万篇分层抽样论文的参考文献开展核查，并对疑似问题引文进行盲法专家验证，分析无法核实的引文在时间和学科上的差异。",
+      "source_urls": [
+        "https://doi.org/10.1073/pnas.2623869123",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13732075/",
+        "https://pubmed.ncbi.nlm.nih.gov/42932666/"
+      ],
+      "verification_note": "Published 26 October 2026. Indexed original methods and results checked: 21.6 million DOI-resolvable references; 400 flagged candidates independently reviewed, precision 85.8%, kappa 0.76. Recall not estimated; references without resolvable DOIs excluded. Operational unverifiability is not proof of AI origin or intent.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-15",
+      "tags": [
+        "impact",
+        "integrity",
+        "citations"
+      ]
+    },
+    {
+      "title": "Articulating assumptions in AI-generated scientific analyses through task decomposition",
+      "year": 2026,
+      "venue": "Machine Learning: Science and Technology",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1088/2632-2153/aec5b9",
+      "doi": "10.1088/2632-2153/aec5b9",
+      "arxiv_id": "2607.05762",
+      "category": "capabilities",
+      "subcategory": "agents",
+      "id": "p-articulating-assumptions-scientific-analyses-aec5b9",
+      "summary_en": "Separates code generation, execution, tracing and critique to expose assumptions and specification mismatches in LLM-generated collider-physics analyses.",
+      "summary_zh": "将代码生成、执行、追踪与审查拆分为独立环节，在对撞机物理分析中揭示LLM生成代码的隐含假设及其与研究需求的偏差。",
+      "source_urls": [
+        "https://iopscience.iop.org/article/10.1088/2632-2153/aec5b9",
+        "https://arxiv.org/abs/2607.05762",
+        "https://github.com/AHamamd150/LLM_For_scientific_Codes"
+      ],
+      "verification_note": "Publisher article published 4 December 2026; methods, conclusion and appendix excerpts checked. Representative compact HEP tasks, frozen-workflow tracer assessment includes LLM screening and selective human adjudication, not exhaustive gold labels. Cross-domain and complex pipeline performance untested. Publisher links code and data; not executed.",
+      "code_url": "https://github.com/AHamamd150/LLM_For_scientific_Codes",
+      "data_url": "https://github.com/AHamamd150/LLM_For_scientific_Codes/tree/main/version2",
+      "verified_on": "2026-12-15",
+      "tags": [
+        "capabilities",
+        "agents",
+        "reproducibility"
+      ]
+    },
+    {
+      "title": "NovGauge: A Fine-Grained Benchmark for Diagnosing LLMs' Capability in Paper Novelty Assessment",
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2609.11234",
+      "doi": null,
+      "arxiv_id": "2609.11234",
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "id": "p-novgauge-2609-11234",
+      "summary_en": "Tests 18 LLMs on task, problem and method overlap using 619 paper pairs and 50 multi-paper sets, distinguishing correct verdicts from faithful evidence and reasoning.",
+      "summary_zh": "基于619组论文配对和50组多篇论文集合，评测18种LLM对任务、问题和方法重叠的判断，并区分标签正确与证据及理由可靠。",
+      "source_urls": [
+        "https://arxiv.org/abs/2609.11234",
+        "https://arxiv.org/html/2609.11234"
+      ],
+      "verification_note": "Original abstract and indexed manuscript sections 3, 6 and appendices D/E/K checked. Three PhD-level annotators verify reviewer-derived and survey-derived labels; negatives are cross-group proxies. Reason-evidence entailment uses LLM judges with a limited human validation. CS-only and no end-to-end retrieval validation; formal publication not confirmed.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-15",
+      "tags": [
+        "evaluation",
+        "novelty",
         "reliability"
       ]
     }
