@@ -9,9 +9,9 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-[![Publications](https://img.shields.io/badge/Publications-190-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-193-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-22-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--15-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--18-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,16 +30,16 @@ This repository brings together research and resources on AI’s effects on scie
 <a id="updates"></a>
 ## Updates
 
-- **2026-12-15** — **190 publications** and **22 resource entries**.
+- **2026-12-18** — **193 publications** and **22 resource entries**.
 
 <a id="contents"></a>
 ## Contents
 
 | Research area | Publications |
 | --- | ---: |
-| [How AI changes science](#impact) | 58 |
-| [AI for scientific evaluation](#evaluation) | 64 |
-| [Scientific agents and research capabilities](#capabilities) | 36 |
+| [How AI changes science](#impact) | 59 |
+| [AI for scientific evaluation](#evaluation) | 65 |
+| [Scientific agents and research capabilities](#capabilities) | 37 |
 | [AI methods and data for metascience](#methods) | 22 |
 | [Foundations of metascience and research measurement](#foundations) | 10 |
 
@@ -142,6 +142,7 @@ Evidence on how researchers use AI, and what changes in scientific work, knowled
 | --- | --- | --- |
 | <a id="p-monitoring-ai-modified-content-at-scale-a-case-s-2a5c87"></a>[Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews](https://proceedings.mlr.press/v235/liang24b.html) | ICML · 2024 | Introduces a corpus-level estimator of AI-modified text and applies it to conference peer-review reports. |
 | <a id="p-ai-will-reorganize-science-will-research-remain-17c8bf"></a>[AI will reorganize science. Will research remain a human enterprise?](https://doi.org/10.1073/pnas.2610088123) | PNAS · 2026<br>Perspective | Discusses feedback loops between AI-assisted writing, evaluation and institutional incentives, and their implications for human scientific judgment. |
+| <a id="p-artificial-intelligence-for-peer-review-010858"></a>[Artificial intelligence for peer review](https://www.nature.com/articles/s43588-026-01085-8)<br>[Data](https://nlm-dir.github.io/AI-Peer-Review-tracker/) | Nature Computational Science · 2026<br>Perspective | Synthesizes peer-review studies and publisher policies and proposes three levels of AI use, from automated checks to supervised analysis and human-led judgment. |
 | <a id="p-human-ai-collaboration-in-science-at-scale-a-glo-39276c"></a>[Human-AI Collaboration in Science at Scale: A Global Large-scale Randomized Field Experiment](https://arxiv.org/abs/2605.24180) | arXiv · 2026<br>Preprint | A global randomized experiment finds that offering AI-generated manuscript feedback increases revisions and later AI use, with larger responses among early-career authors and those outside English-dominant research regions. |
 | <a id="p-llm-assisted-writing-and-citation-advantage-evid-c7359e"></a>[LLM-assisted writing and citation advantage: evidence from scientific publications before and after ChatGPT release](https://doi.org/10.1007/s11192-026-05805-9) | Scientometrics · 2026 | Relates detected LLM-writing patterns to later citation counts and examines how AI-assisted presentation may affect bibliometric rewards. |
 | <a id="p-more-versus-better-artificial-intelligence-incen-1105db"></a>[More Versus Better: Artificial Intelligence, Incentives, and the Emerging Crisis in Peer Review](https://doi.org/10.1287/orsc.2026.ed.v37.n3) | Organization Science · 2026<br>Perspective | Uses one journal’s submissions and reviews to examine how AI-writing signals interact with publication incentives and editorial workload. |
@@ -199,9 +200,9 @@ Novelty, disruption, citation impact and expert judgement are different targets.
 | <a id="p-identify-novel-elements-of-knowledge-with-word-e-f7f2ce"></a>[Identify novel elements of knowledge with word embedding](https://doi.org/10.1371/journal.pone.0284567) | PLOS ONE · 2023 | Distinguishes new knowledge elements from new combinations, validating an embedding-based measure against novelty self-reports from 800 scientists. |
 | <a id="p-measuring-the-novelty-of-scientific-publications-d08a57"></a>[Measuring the novelty of scientific publications: A fastText and local outlier factor approach](https://doi.org/10.1016/j.joi.2023.101450) | Journal of Informetrics · 2023 | Combines title embeddings with local outlier detection and compares the resulting novelty scores with Faculty Opinions tags in a biomedical journal. |
 | <a id="p-evaluating-and-enhancing-large-language-models-f-3a8fb1"></a>[Evaluating and Enhancing Large Language Models for Novelty Assessment in Scholarly Publications](https://aclanthology.org/2025.aisd-main.5/) | AISD workshop · 2025 | Introduces SchNovel and retrieval-assisted assessment; its paper-pair labels assume the more recent paper is more novel. |
-| <a id="p-harnessing-large-language-models-for-scientific-043582"></a>[Harnessing Large Language Models for Scientific Novelty Detection](https://arxiv.org/abs/2505.24615)<br>[Code &amp; data](https://github.com/SenticNet/novelty-detection) | arXiv · 2025<br>Preprint | Builds marketing and NLP novelty datasets and studies retrieval that matches research ideas rather than surface wording. |
 | <a id="p-semnovel-a-new-approach-to-detecting-semantic-no-bc3406"></a>[SemNovel - A new approach to detecting semantic novelty of biomedical publications using embeddings of large language models](https://doi.org/10.1016/j.jbi.2025.104952) | Journal of Biomedical Informatics · 2025 | Measures distance from prior biomedical literature in an embedding space and examines its association with later citations and landmark discoveries. |
 | <a id="p-domain-agnostic-features-for-robust-novelty-asse-aca9a5"></a>[Domain agnostic features for robust novelty assessment of scientific publication](https://link.springer.com/article/10.1007/s11192-026-05687-x) | Scientometrics · 2026 | Uses token-loss patterns and temporal new-versus-old labels across three STEM fields, while testing robustness to paraphrasing. |
+| <a id="p-harnessing-large-language-models-for-scientific-043582"></a>[Harnessing Large Language Models for Scientific Novelty Detection](https://doi.org/10.1007/978-3-032-38410-2_39)<br>[Code &amp; data](https://github.com/SenticNet/novelty-detection) | ICANN · 2026 | Builds marketing and NLP novelty datasets and studies retrieval that matches research ideas rather than surface wording. |
 | <a id="p-is-this-idea-novel-an-automated-benchmark-for-ju-44777a"></a>[Is This Idea Novel? An Automated Benchmark for Judgment of Research Ideas](https://aclanthology.org/2026.lrec-1.370/)<br>[Code &amp; data](https://github.com/TimSchopf/RINoBench) | LREC · 2026 | Introduces RINoBench to compare novelty scores and explanations with expert judgments of 1,381 research ideas. |
 | <a id="p-novbench-evaluating-large-language-models-on-aca-a2a1a1"></a>[NovBench: Evaluating Large Language Models on Academic Paper Novelty Assessment](https://aclanthology.org/2026.findings-acl.1607/)<br>[Code](https://github.com/njust-winchy/llm4novelty) | Findings of ACL · 2026 | Evaluates novelty explanations against expert reviews using 1,684 paper–review pairs and four assessment dimensions. |
 | <a id="p-novgauge-2609-11234"></a>[NovGauge: A Fine-Grained Benchmark for Diagnosing LLMs' Capability in Paper Novelty Assessment](https://arxiv.org/abs/2609.11234) | arXiv · 2026<br>Preprint | Tests 18 LLMs on task, problem and method overlap using 619 paper pairs and 50 multi-paper sets, distinguishing correct verdicts from faithful evidence and reasoning. |
@@ -229,6 +230,7 @@ Novelty, disruption, citation impact and expert judgement are different targets.
 | <a id="p-a-large-scale-randomized-study-of-large-language-d79e8e"></a>[A large-scale randomized study of large language model feedback in peer review](https://www.nature.com/articles/s42256-026-01188-x)<br>[Code](https://github.com/zou-group/review_feedback_agent) · [Data](https://openreview.net/group?id=ICLR.cc/2025/Conference) | Nature Machine Intelligence · 2026 | Tests an agent that gives feedback to human reviewers during ICLR 2025, examining review quality and reviewer–author engagement. |
 | <a id="p-auditing-ai-peer-reviewers-2611-17052"></a>[Auditing AI peer reviewers: a benchmark on real scientific papers](https://arxiv.org/abs/2611.17052)<br>[Code &amp; data](https://github.com/inigozubeldia/skepthical-benchmark) | arXiv · 2026<br>Preprint / working paper | Tests 12 AI reviewing configurations on 357 deliberately injected errors and clean copies of 30 astrophysics and ML papers, separating error detection from false alarms. |
 | <a id="p-can-ai-be-a-good-peer-reviewer-a-survey-of-peer-af9406"></a>[Can AI Be a Good Peer Reviewer? A Survey of Peer Review Process, Evaluation, and the Future](https://aclanthology.org/2026.acl-long.1504/) | ACL · 2026<br>Review | Reviews methods and evaluation designs across review generation, rebuttals, meta-reviews, and manuscript revision. |
+| <a id="p-on-the-limits-and-opportunities-of-ai-reviewers-20668"></a>[On the limits and opportunities of AI reviewers: Reviewing the reviews of Nature-family papers with 45 expert scientists](https://arxiv.org/abs/2605.20668) | arXiv · 2026<br>Preprint | Uses 45 domain scientists to assess 2,960 criticisms of 82 Nature-family papers for correctness, importance and evidence, finding complementary strengths and recurring weaknesses in AI reviews. |
 | <a id="p-reviewgrounder-improving-review-substantiveness-056b48"></a>[ReviewGrounder: Improving Review Substantiveness with Rubric-Guided, Tool-Integrated Agents](https://aclanthology.org/2026.acl-long.1477/)<br>[Code](https://github.com/EigenTom/ReviewGrounder) | ACL · 2026 | Introduces a rubric-based ReviewBench and a tool-using agent that grounds draft criticisms in paper-specific evidence. |
 
 <a id="evaluation-reliability"></a>
@@ -286,6 +288,7 @@ Systems that carry out parts of research, and studies that test what they can ac
 | <a id="p-a-multi-agent-system-for-automating-scientific-d-c77788"></a>[A multi-agent system for automating scientific discovery](https://www.nature.com/articles/s41586-026-10652-y)<br>[Code](https://github.com/Future-House/robin) | Nature · 2026 | Connects literature analysis, hypothesis generation and data analysis with laboratory follow-up in the Robin research system. |
 | <a id="p-accelerating-scientific-discovery-with-co-scient-3906c8"></a>[Accelerating scientific discovery with Co-Scientist](https://www.nature.com/articles/s41586-026-10644-y) | Nature · 2026 | Uses interacting agents to propose, debate and refine research hypotheses, with experimental follow-up in selected biomedical problems. |
 | <a id="p-articulating-assumptions-scientific-analyses-aec5b9"></a>[Articulating assumptions in AI-generated scientific analyses through task decomposition](https://doi.org/10.1088/2632-2153/aec5b9)<br>[Code](https://github.com/AHamamd150/LLM_For_scientific_Codes) · [Data](https://github.com/AHamamd150/LLM_For_scientific_Codes/tree/main/version2) | Machine Learning: Science and Technology · 2026 | Separates code generation, execution, tracing and critique to expose assumptions and specification mismatches in LLM-generated collider-physics analyses. |
+| <a id="p-cumulative-agentic-skill-creation-013505"></a>[Cumulative agentic skill creation through autonomous development and evolution](https://www.nature.com/articles/s42256-026-01350-5)<br>[Code](https://github.com/CederGroupHub/CASCADE) · [Data](https://doi.org/10.6084/m9.figshare.30924998) | Nature Machine Intelligence · 2026 | Introduces CASCADE and SciSkillBench, testing whether agents can acquire, reuse and transfer executable scientific skills on 116 materials science and chemistry tasks. |
 | <a id="p-towards-end-to-end-automation-of-ai-research-7d29bc"></a>[Towards end-to-end automation of AI research](https://www.nature.com/articles/s41586-026-10265-5)<br>[Code](https://github.com/SakanaAI/AI-Scientist-v2) | Nature · 2026 | Presents the AI Scientist research workflow, from proposing ideas and running computational experiments to writing papers, including the move from fixed templates to agentic tree search. |
 
 <a id="capabilities-ideas"></a>

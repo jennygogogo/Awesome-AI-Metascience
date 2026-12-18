@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "scope": "AI and metascience: changes in science, assessment of scientific contributions, research capabilities, methods and selected foundations.",
   "counting": "Each publication is counted once. Known preprint/published versions are merged. Resource entries and reading-guide links do not create additional publications.",
   "verification": "Primary-source bibliographic and abstract/content checks, with per-record notes; not a claim of complete full-text reading, replication or exhaustive systematic coverage.",
@@ -1395,11 +1395,11 @@
     },
     {
       "title": "Harnessing Large Language Models for Scientific Novelty Detection",
-      "year": 2025,
-      "venue": "arXiv",
-      "publication_type": "preprint",
-      "url": "https://arxiv.org/abs/2505.24615",
-      "doi": null,
+      "year": 2026,
+      "venue": "ICANN",
+      "publication_type": "conference",
+      "url": "https://doi.org/10.1007/978-3-032-38410-2_39",
+      "doi": "10.1007/978-3-032-38410-2_39",
       "arxiv_id": "2505.24615",
       "category": "evaluation",
       "subcategory": "novelty",
@@ -1407,13 +1407,15 @@
       "summary_zh": "构建营销学和 NLP 新颖性数据集，探索按研究想法而非表面措辞检索相关工作。",
       "source_urls": [
         "https://arxiv.org/abs/2505.24615",
-        "https://github.com/SenticNet/novelty-detection"
+        "https://github.com/SenticNet/novelty-detection",
+        "https://link.springer.com/chapter/10.1007/978-3-032-38410-2_39",
+        "https://link.springer.com/book/10.1007/978-3-032-38410-2?page=3"
       ],
-      "verification_note": "arXiv abstract and submission metadata checked; no formal publication verified. Anonymous code URL omitted. On 2026-12-02, the public SenticNet implementation was verified against its title and README; it provides code and datasets, superseding the earlier omitted anonymous URL. No formal venue verified.",
+      "verification_note": "arXiv abstract and submission metadata checked; no formal publication verified. Anonymous code URL omitted. On 2026-12-02, the public SenticNet implementation was verified against its title and README; it provides code and datasets, superseding the earlier omitted anonymous URL. No formal venue verified. Update 2026-12-18: Springer proceedings chapter pp. 477–489, first online 17 September 2026; same authors, title, abstract, datasets and retrieval method as arXiv:2505.24615. Published full chapter listed, abstract publicly accessible; full text subscription restricted. Display year follows conference and online publication (volume copyright 2027).",
       "code_url": "https://github.com/SenticNet/novelty-detection",
       "data_url": "https://github.com/SenticNet/novelty-detection",
       "id": "p-harnessing-large-language-models-for-scientific-043582",
-      "verified_on": "2026-12-02",
+      "verified_on": "2026-12-18",
       "tags": [
         "evaluation",
         "novelty"
@@ -4963,6 +4965,92 @@
       "tags": [
         "evaluation",
         "novelty",
+        "reliability"
+      ]
+    },
+    {
+      "title": "Artificial intelligence for peer review",
+      "year": 2026,
+      "venue": "Nature Computational Science",
+      "publication_type": "perspective",
+      "url": "https://www.nature.com/articles/s43588-026-01085-8",
+      "doi": "10.1038/s43588-026-01085-8",
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "publishing",
+      "summary_en": "Synthesizes peer-review studies and publisher policies and proposes three levels of AI use, from automated checks to supervised analysis and human-led judgment.",
+      "summary_zh": "综合同行评审实证研究与出版政策，提出自动核查、人工监督下的分析辅助及人类主导判断三个层级。",
+      "source_urls": [
+        "https://www.nature.com/articles/s43588-026-01085-8",
+        "https://nlm-dir.github.io/AI-Peer-Review-tracker/"
+      ],
+      "verification_note": "Publisher Perspective dated 2026-12-15; indexed main text, evidence table, limitations and data-availability statement checked. Tracker includes 20 selected empirical studies as of 2026-10-02. Evidence synthesis and normative framework, not a prospective validation or a systematic pooled effect estimate.",
+      "code_url": null,
+      "data_url": "https://nlm-dir.github.io/AI-Peer-Review-tracker/",
+      "verified_on": "2026-12-18",
+      "id": "p-artificial-intelligence-for-peer-review-010858",
+      "tags": [
+        "impact",
+        "publishing",
+        "evaluation",
+        "peer-review"
+      ]
+    },
+    {
+      "title": "Cumulative agentic skill creation through autonomous development and evolution",
+      "year": 2026,
+      "venue": "Nature Machine Intelligence",
+      "publication_type": "journal",
+      "url": "https://www.nature.com/articles/s42256-026-01350-5",
+      "doi": "10.1038/s42256-026-01350-5",
+      "arxiv_id": "2512.23880",
+      "category": "capabilities",
+      "subcategory": "agents",
+      "summary_en": "Introduces CASCADE and SciSkillBench, testing whether agents can acquire, reuse and transfer executable scientific skills on 116 materials science and chemistry tasks.",
+      "summary_zh": "提出 CASCADE 与 SciSkillBench，在 116 项材料科学和化学任务中测试智能体获取、复用及跨模型迁移可执行科研技能的能力。",
+      "source_urls": [
+        "https://www.nature.com/articles/s42256-026-01350-5",
+        "https://arxiv.org/abs/2512.23880",
+        "https://doi.org/10.6084/m9.figshare.30924998",
+        "https://github.com/CederGroupHub/CASCADE"
+      ],
+      "verification_note": "Publisher article dated 2026-12-16; indexed Results, Methods, Discussion and availability statements checked. 116 tasks, 54 configurations, three repetitions, same-backbone comparisons, ablations and reference answers. Some internal workflow failures excluded from denominators; supplementary sensitivity analyses count them as failures, external baselines rerun failures. Correct final outputs do not ensure correct intermediate reasoning; four real-world cases are proofs of concept, not evidence of broad autonomous discovery.",
+      "code_url": "https://github.com/CederGroupHub/CASCADE",
+      "data_url": "https://doi.org/10.6084/m9.figshare.30924998",
+      "verified_on": "2026-12-18",
+      "id": "p-cumulative-agentic-skill-creation-013505",
+      "tags": [
+        "capabilities",
+        "agents",
+        "benchmarks"
+      ]
+    },
+    {
+      "title": "On the limits and opportunities of AI reviewers: Reviewing the reviews of Nature-family papers with 45 expert scientists",
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2605.20668",
+      "doi": null,
+      "arxiv_id": "2605.20668",
+      "category": "evaluation",
+      "subcategory": "peer-review",
+      "summary_en": "Uses 45 domain scientists to assess 2,960 criticisms of 82 Nature-family papers for correctness, importance and evidence, finding complementary strengths and recurring weaknesses in AI reviews.",
+      "summary_zh": "由 45 名领域专家对 82 篇 Nature 系列论文的 2,960 条评审意见进行正确性、重要性和证据充分性评价，揭示 AI 与人工评审的互补性及模型的重复性缺陷。",
+      "source_urls": [
+        "https://arxiv.org/abs/2605.20668",
+        "https://arxiv.org/html/2605.20668",
+        "https://doi.org/10.21203/rs.3.rs-10896922/v1",
+        "https://www.nature.com/articles/s43588-026-01085-8"
+      ],
+      "verification_note": "Primary arXiv HTML methods and results structure, abstract, EPFL Research Square record and published Perspective's discussion checked. Criticism-level expert annotation across three broad domains; selected already-published manuscripts with transparent peer review and available pre-review versions. AI review length capped; overlap includes model-based judging. Not validation of final accept/reject judgments; formal publication not confirmed.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-18",
+      "id": "p-on-the-limits-and-opportunities-of-ai-reviewers-20668",
+      "tags": [
+        "evaluation",
+        "peer-review",
         "reliability"
       ]
     }
