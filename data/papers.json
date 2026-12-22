@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-22",
   "scope": "AI and metascience: changes in science, assessment of scientific contributions, research capabilities, methods and selected foundations.",
   "counting": "Each publication is counted once. Known preprint/published versions are merged. Resource entries and reading-guide links do not create additional publications.",
   "verification": "Primary-source bibliographic and abstract/content checks, with per-record notes; not a claim of complete full-text reading, replication or exhaustive systematic coverage.",
@@ -222,15 +222,16 @@
       "arxiv_id": "2609.28504",
       "category": "impact",
       "subcategory": "adoption",
-      "summary_en": "Combines Gemini usage records, a catalogue of scientific AI models and a scientist survey to study tasks, self-reported time savings and emerging bottlenecks.",
-      "summary_zh": "结合 Gemini 使用记录、科学 AI 模型目录和研究者调查，分析任务分工、自报时间节省及新的科研瓶颈。",
+      "summary_en": "Combines Gemini interactions, Antigravity agent trajectories, specialized AI tool inventory and a scientist survey to examine task complementarity, reported productivity and verification bottlenecks.",
+      "summary_zh": "结合 Gemini 会话、Antigravity 智能体轨迹、专用 AI 工具目录和研究者调查，考察任务互补、自报生产力及验证瓶颈。",
       "source_urls": [
-        "https://arxiv.org/abs/2609.28504"
+        "https://arxiv.org/abs/2609.28504",
+        "https://arxiv.org/html/2609.28504v3"
       ],
-      "verification_note": "Primary arXiv abstract retrieved through search; direct open failed. Productivity measures are self-reported; observational usage is not a causal field experiment.",
+      "verification_note": "Primary arXiv abstract retrieved through search; direct open failed. Productivity measures are self-reported; observational usage is not a causal field experiment. Update 2026-12-22: arXiv v3 revised 15 December 2026 adds agentic trajectory data; methods and limitations checked. Platform selection and self-report bias limit generalization; no formal publication confirmed.",
       "code_url": null,
       "data_url": null,
-      "verified_on": "2026-12-02",
+      "verified_on": "2026-12-22",
       "id": "p-ai-in-science-early-insights-b3bad0",
       "tags": [
         "impact",
@@ -5052,6 +5053,141 @@
         "evaluation",
         "peer-review",
         "reliability"
+      ]
+    },
+    {
+      "title": "FIRE-Bench: Evaluating AI Agents on the Rediscovery of Scientific Insights",
+      "year": 2026,
+      "venue": "ICML",
+      "publication_type": "conference",
+      "url": "https://proceedings.mlr.press/v306/wang26d.html",
+      "doi": null,
+      "arxiv_id": "2602.02905",
+      "category": "capabilities",
+      "subcategory": "benchmarks",
+      "summary_en": "Tests whether research agents can recover established empirical findings from high-level ML research questions by designing and executing experiments and comparing claim-level conclusions.",
+      "summary_zh": "以高层次机器学习研究问题为输入，检验智能体能否自主设计并执行实验，通过论断级评价重新发现已有实证结果。",
+      "source_urls": [
+        "https://proceedings.mlr.press/v306/wang26d.html",
+        "https://arxiv.org/abs/2602.02905",
+        "https://arxiv.org/html/2602.02905v1",
+        "https://firebench.github.io/"
+      ],
+      "verification_note": "Official ICML 2026 proceedings and author preprint methods, results, limitations checked. Preprint uses 30 ML analysis tasks selected by two authors; claim-level scoring, repeated runs and cutoff-based contamination analysis. Final proceedings PDF unavailable; no assertion that all preprint details are unchanged. Rediscovery of known findings is not novel discovery; training exposure cannot be excluded.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-22",
+      "id": "p-fire-bench-rediscovery-260202905",
+      "tags": [
+        "capabilities",
+        "benchmarks"
+      ]
+    },
+    {
+      "title": "Many AI analysts, one dataset: Navigating the agentic data science multiverse",
+      "year": 2026,
+      "venue": "PNAS",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1073/pnas.2606495123",
+      "doi": "10.1073/pnas.2606495123",
+      "arxiv_id": "2602.18710",
+      "category": "impact",
+      "subcategory": "knowledge",
+      "summary_en": "Across three fixed datasets and hypotheses, compares autonomous analysts under different models and prompt personas, revealing systematic variation in analytical choices and conclusions even after automated methodological screening.",
+      "summary_zh": "在三个固定数据集及假设上比较不同模型和提示角色的自主分析，发现即使经过自动方法审核，分析选择和结论仍存在系统性差异。",
+      "source_urls": [
+        "https://www.pnas.org/doi/10.1073/pnas.2606495123",
+        "https://pubmed.ncbi.nlm.nih.gov/42446982/",
+        "https://arxiv.org/abs/2602.18710",
+        "https://github.com/amazon-science/agentic-forking-path"
+      ],
+      "verification_note": "PNAS version of record online 14 July 2026; methods, results, limitations and data availability checked. Four LLMs across three datasets, fixed hypotheses and estimands, controlled variations in model and persona. Automated auditor is not independent human gold standard; cannot generalize AI multiverse to all human analysts. Code and transcripts linked by publisher, not executed.",
+      "code_url": "https://github.com/amazon-science/agentic-forking-path",
+      "data_url": "https://github.com/amazon-science/agentic-forking-path",
+      "verified_on": "2026-12-22",
+      "id": "p-many-ai-analysts-one-dataset-2606495123",
+      "tags": [
+        "impact",
+        "knowledge"
+      ]
+    },
+    {
+      "title": "Converging Evidence for AI's Role in Reshaping Empirical Research Practices",
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2612.31175",
+      "doi": null,
+      "arxiv_id": "2612.31175",
+      "category": "impact",
+      "subcategory": "adoption",
+      "summary_en": "Combines longitudinal preprint and review analyses with matched agent experiments to examine shifts in statistical methods, preregistration claims and reviewer recommendations, including signs of improved reporting and weaker verifiable preregistration.",
+      "summary_zh": "结合预印本与审稿意见的纵向分析及配对智能体实验，考察统计方法、预注册声明和审稿建议的变化，发现部分统计报告改善与可核验预注册弱化并存。",
+      "source_urls": [
+        "https://arxiv.org/abs/2612.31175",
+        "https://arxiv.org/html/2612.31175v2"
+      ],
+      "verification_note": "Submitted 18 December 2026, revised 21 December. Latest HTML methods, discussion and appendices checked: 1.4 million preprints, 512,028 public reviews, matched analysis and review experiments on 200 studies each, six models; small human validation samples. Observational AI indicators imperfect; public timestamps cannot establish when private plans were made; experiments support mechanism but do not identify population-wide causal effect.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-22",
+      "id": "p-converging-evidence-ai-research-practices-261231175",
+      "tags": [
+        "impact",
+        "adoption"
+      ]
+    },
+    {
+      "title": "AI for scientific discovery: How researchers use Claude",
+      "year": 2026,
+      "venue": "Anthropic Institute Working Paper 2026-05",
+      "publication_type": "preprint",
+      "url": "https://www.anthropic.com/research/working-papers/2026-05",
+      "doi": null,
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "adoption",
+      "summary_en": "Uses Claude and Claude Code research-session records and a researcher survey to characterize disciplinary and task-level AI use and model potential research acceleration.",
+      "summary_zh": "利用 Claude 与 Claude Code 的科研会话记录和研究者调查，刻画不同学科及任务的 AI 使用差异，并建模分析潜在科研加速空间。",
+      "source_urls": [
+        "https://www.anthropic.com/research/working-papers/2026-05",
+        "https://www.anthropic.com/research/working-papers/2026-05/ai-for-scientific-discovery-how-researchers-use-claude.md",
+        "https://www.anthropic.com/research/how-researchers-use-claude"
+      ],
+      "verification_note": "Working paper dated 16 December 2026, official manuscript and classifier validation appendix checked. 207,000 research sessions and 528 surveyed scientists; validation on 5,000 synthetic transcripts and comparison of two field signals. Company-specific sample, no ground-truth real-session labels, survey selection and modeled acceleration rather than realized causal effect.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-22",
+      "id": "p-ai-for-scientific-discovery-claude-2026-05",
+      "tags": [
+        "impact",
+        "adoption"
+      ]
+    },
+    {
+      "title": "Research Output in the Age of AI: Early Evidence from Economics and the Social Sciences",
+      "year": 2026,
+      "venue": "IZA Discussion Paper 19189",
+      "publication_type": "preprint",
+      "url": "https://www.iza.org/de/publications/dp/19189/research-output-in-the-age-of-ai-early-evidence-from-economics-and-the-social-sciences",
+      "doi": null,
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "productivity",
+      "summary_en": "Tracks economics working-paper output and linked researcher records, documenting recent growth, differences across institutions and a rebound in single authorship around the spread of coding agents.",
+      "summary_zh": "追踪经济学工作论文产出及关联研究者记录，描述代码智能体普及前后论文增长、机构差异与独著比例回升。",
+      "source_urls": [
+        "https://www.iza.org/de/publications/dp/19189/research-output-in-the-age-of-ai-early-evidence-from-economics-and-the-social-sciences",
+        "https://docs.iza.org/dp19189.pdf"
+      ],
+      "verification_note": "IZA December 2026 working paper; original PDF data, methods and conclusion checked. 36,935 deduplicated working papers, 12 series, linked researcher panel of about 6,700; seasonality and pre-2020 trend comparisons and exclusion of pandemic papers. Time-series changes around coding-agent diffusion do not establish individual adoption or causal effects; only about 60% of authorships linked.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-22",
+      "id": "p-research-output-age-of-ai-iza19189",
+      "tags": [
+        "impact",
+        "productivity"
       ]
     }
   ]

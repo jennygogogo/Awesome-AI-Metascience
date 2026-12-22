@@ -9,9 +9,9 @@
 
 [English](README.md) · **简体中文**
 
-[![Publications](https://img.shields.io/badge/Publications-193-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-198-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-22-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--18-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--22-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,16 +30,16 @@
 <a id="updates"></a>
 ## 更新
 
-- **2026-12-18** — 收录 **193 篇文献**及 **22 个资源入口**。
+- **2026-12-22** — 收录 **198 篇文献**及 **22 个资源入口**。
 
 <a id="contents"></a>
 ## 目录
 
 | 方向 | 文献数 |
 | --- | ---: |
-| [AI 如何改变科学](#impact) | 59 |
+| [AI 如何改变科学](#impact) | 63 |
 | [AI 理解、测量与评价科学贡献](#evaluation) | 65 |
-| [科研智能体与科学发现能力](#capabilities) | 37 |
+| [科研智能体与科学发现能力](#capabilities) | 38 |
 | [科学学研究的 AI 方法与数据](#methods) | 22 |
 | [科学学与科研测量基础](#foundations) | 10 |
 
@@ -77,8 +77,10 @@
 | <a id="p-generative-artificial-intelligence-genai-in-the-4b59d7"></a>[Generative Artificial Intelligence (GenAI) in the research process – A survey of researchers’ practices and perceptions](https://doi.org/10.1016/j.techsoc.2025.102813)<br>[数据](https://doi.org/10.17605/OSF.IO/6HTFS) | Technology in Society · 2025 | 调查丹麦研究者在科研流程中的 32 类生成式 AI 用法，以及他们对这些做法是否符合科研规范的判断。 |
 | <a id="p-harnessing-gpt-for-enhanced-academic-writing-evi-97292c"></a>[Harnessing GPT for Enhanced Academic Writing: Evidence from a Field Experiment with Early-Career Researchers in the Social Sciences](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5313034) | SSRN · 2025<br>预印本 / 工作论文 | 以 22 名青年社科学者开展随机写作实验，发现 GPT 辅助改善了清晰度与连贯性，其他评价维度未检出显著提升。 |
 | <a id="p-quantifying-large-language-model-usage-in-scient-df18ed"></a>[Quantifying large language model usage in scientific papers](https://www.nature.com/articles/s41562-025-02273-8)<br>[代码](https://github.com/Weixin-Liang/Mapping-the-Increasing-Use-of-LLMs-in-Scientific-Papers) | Nature Human Behaviour · 2025 | 从总体词频变化估计预印本与已发表论文中的 LLM 辅助写作比例。 |
-| <a id="p-ai-in-science-early-insights-b3bad0"></a>[AI in Science: Early Insights](https://arxiv.org/abs/2609.28504) | arXiv · 2026<br>预印本 / 工作论文 | 结合 Gemini 使用记录、科学 AI 模型目录和研究者调查，分析任务分工、自报时间节省及新的科研瓶颈。 |
+| <a id="p-ai-for-scientific-discovery-claude-2026-05"></a>[AI for scientific discovery: How researchers use Claude](https://www.anthropic.com/research/working-papers/2026-05) | Anthropic Institute Working Paper 2026-05 · 2026<br>预印本 / 工作论文 | 利用 Claude 与 Claude Code 的科研会话记录和研究者调查，刻画不同学科及任务的 AI 使用差异，并建模分析潜在科研加速空间。 |
+| <a id="p-ai-in-science-early-insights-b3bad0"></a>[AI in Science: Early Insights](https://arxiv.org/abs/2609.28504) | arXiv · 2026<br>预印本 / 工作论文 | 结合 Gemini 会话、Antigravity 智能体轨迹、专用 AI 工具目录和研究者调查，考察任务互补、自报生产力及验证瓶颈。 |
 | <a id="p-artificial-intelligence-in-academic-research-ado-43af14"></a>[Artificial intelligence in academic research: Adoption, productivity, and skill perceptions](https://doi.org/10.1016/j.techsoc.2026.103536) | Technology in Society · 2026 | 调查 5,938 名意大利学者在不同科研阶段使用 AI 的情况，以及它与科研产出和技能变化感知之间的关系。 |
+| <a id="p-converging-evidence-ai-research-practices-261231175"></a>[Converging Evidence for AI's Role in Reshaping Empirical Research Practices](https://arxiv.org/abs/2612.31175) | arXiv · 2026<br>预印本 / 工作论文 | 结合预印本与审稿意见的纵向分析及配对智能体实验，考察统计方法、预注册声明和审稿建议的变化，发现部分统计报告改善与可核验预注册弱化并存。 |
 | <a id="p-how-heavily-are-phd-students-offloading-their-sc-6a11aa"></a>[How Heavily Are PhD Students Offloading Their Scientific Writing to AI? Evidence from US STEM PhD Dissertations](https://www.nber.org/papers/w35859) | NBER Working Paper 35859 · 2026<br>预印本 / 工作论文 | 将美国 STEM 博士论文中的 AI 写作信号与毕业生特征和职业去向关联起来；结果属于观察性证据。 |
 | <a id="p-science-at-the-frontier-how-scientists-use-chatg-9cd786"></a>[Science at the Frontier: How Scientists Use ChatGPT](https://openai.com/index/science-at-the-frontier/) | OpenAI research report · 2026<br>报告 | 分析科学家在各类科研任务中使用 ChatGPT 的方式，以及他们自报的时间节省和对科学发现的预期。 |
 | <a id="p-the-diffusion-of-artificial-intelligence-methods-55a11a"></a>[The diffusion of artificial intelligence methods in scientific research: growth pattern, disciplinary variation, and task alignment](https://doi.org/10.1016/j.joi.2026.101858) | Journal of Informetrics · 2026 | 将 AI 方法在各学科的扩散与具体科研任务联系起来，比较不同方法的使用位置。 |
@@ -100,6 +102,7 @@
 | <a id="p-generative-ai-adoption-and-scientific-output-qua-3a123a"></a>[Generative AI adoption and scientific output: Quasi-experimental evidence on heterogeneous changes across 26 disciplines](https://doi.org/10.1016/j.joi.2026.101890)<br>[数据](https://doi.org/10.5281/zenodo.23478840) | Journal of Informetrics · 2026 | 比较 ChatGPT 发布后 26 个学科的论文产出变化，发现总体增幅不显著，不同学科的变化有所差异，估计结果也受 AI 采用测量方式影响。 |
 | <a id="p-how-artificial-intelligence-shapes-science-evide-5bfb19"></a>[How Artificial Intelligence Shapes Science: Evidence from AlphaFold](https://www.nber.org/papers/w35143) | NBER Working Paper 35143 · 2026<br>预印本 / 工作论文 | 考察 AlphaFold 出现后，实验结构测定及原先缺乏结构信息的蛋白质研究发生了哪些变化。 |
 | <a id="p-llms-and-the-organization-of-scientific-work-5af957"></a>[LLMs and the Organization of Scientific Work](https://arxiv.org/abs/2611.02996) | arXiv · 2026<br>预印本 / 工作论文 | 利用 CRediT 作者贡献声明，考察 ChatGPT 发布后科研团队中的任务专门化与分工变化，发现新组建团队的变化更明显。 |
+| <a id="p-research-output-age-of-ai-iza19189"></a>[Research Output in the Age of AI: Early Evidence from Economics and the Social Sciences](https://www.iza.org/de/publications/dp/19189/research-output-in-the-age-of-ai-early-evidence-from-economics-and-the-social-sciences) | IZA Discussion Paper 19189 · 2026<br>预印本 / 工作论文 | 追踪经济学工作论文产出及关联研究者记录，描述代码智能体普及前后论文增长、机构差异与独著比例回升。 |
 | <a id="p-scientific-discovery-in-the-age-of-ai-and-superc-9b4135"></a>[Scientific discovery in the age of AI and supercomputing](https://www.nature.com/articles/s41598-026-63438-7) | Scientific Reports · 2026 | 研究 AI、高性能计算与科学新颖性之间的关联，同时考察计算资源获取的不平等。 |
 | <a id="p-scientific-production-in-the-era-of-large-langua-12fd1e"></a>[Scientific production in the era of large language models: Outcome-triggered treatment timing and spurious event-study dynamics](https://www.pnas.org/doi/10.1073/pnas.2618638123) | PNAS · 2026 | 说明以首篇被检测为 AI 辅助的论文确定采用时间，可能在不存在因果效应时也产生表面的生产力增长。 |
 
@@ -119,6 +122,7 @@
 | <a id="p-citing-less-critically-llms-reshape-the-rhetoric-7080c2"></a>[Citing Less Critically: LLMs Reshape the Rhetoric and Reach of Scientific Citation](https://aclanthology.org/2026.emnlp-main.725/) | EMNLP · 2026 | 比较人类与模型生成的引文语境，考察批判性、被引论文知名度及作者关系距离的差异。 |
 | <a id="p-how-ai-impacts-the-quest-for-knowledge-evidence-8f67fe"></a>[How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2](https://www.nber.org/papers/w36045) | NBER Working Paper 36045 · 2026<br>预印本 / 工作论文 | 考察 AlphaFold2 预测置信度与两类实验的关系：拓展蛋白质结构知识边界，或深化已有知识。 |
 | <a id="p-llm-assisted-writing-deserves-empirical-evaluation"></a>[LLM-assisted writing deserves empirical evaluation](https://www.nature.com/articles/s41746-026-03556-8) | npj Digital Medicine · 2026<br>观点 | 利用 SciBERT 分类器分析 69,209 篇健康信息学论文中 AI 写作信号与主题集中度、参考文献多样性及作者分布的关联；结果不代表因果效应。 |
+| <a id="p-many-ai-analysts-one-dataset-2606495123"></a>[Many AI analysts, one dataset: Navigating the agentic data science multiverse](https://doi.org/10.1073/pnas.2606495123)<br>[代码与数据](https://github.com/amazon-science/agentic-forking-path) | PNAS · 2026 | 在三个固定数据集及假设上比较不同模型和提示角色的自主分析，发现即使经过自动方法审核，分析选择和结论仍存在系统性差异。 |
 | <a id="p-the-rise-of-large-language-models-and-the-direct-4c9df0"></a>[The rise of large language models and the direction and impact of US federal research funding](https://doi.org/10.1073/pnas.2601439123) | PNAS · 2026 | 将 NSF、NIH 申请中的 AI 写作信号与既有资助项目相似度、获资助概率及后续产出联系起来。 |
 | <a id="p-use-ai-to-heterogenize-science-330b54"></a>[Use AI to heterogenize science](https://www.nature.com/articles/s41562-026-02618-x) | Nature Human Behaviour · 2026<br>观点 | 主张让 AI 帮助拓宽科学探索的差异性，而非进一步强化惯常表达与评价激励。 |
 
@@ -339,6 +343,7 @@ AI 能否判断研究质量、新颖性、影响力与证据强度？这里既�
 | <a id="p-paperbench-evaluating-ai-s-ability-to-replicate-34bd7a"></a>[PaperBench: Evaluating AI's Ability to Replicate AI Research](https://proceedings.mlr.press/v267/starace25a.html)<br>[代码](https://github.com/openai/preparedness) | ICML · 2025 | 利用结合原作者意见制定的细化评分标准，衡量智能体从头复现机器学习论文的实现与结果的能力。 |
 | <a id="p-scienceagentbench-toward-rigorous-assessment-of-ba3a11"></a>[ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery](https://proceedings.iclr.cc/paper_files/paper/2025/hash/f12b4df26344f3be803c06b555252efe-Abstract-Conference.html)<br>[代码](https://github.com/OSU-NLP-Group/ScienceAgentBench) | ICLR · 2025 | 从多个学科的已发表研究中提取任务，检验智能体能否编写可运行的科学数据分析程序。 |
 | <a id="p-astabench-rigorous-benchmarking-of-ai-agents-wit-4454a6"></a>[AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite](https://arxiv.org/abs/2510.21652)<br>[代码](https://github.com/allenai/asta-bench) | ICLR · 2026 | 将科学智能体任务纳入统一评估框架，使工具、模型和计算预算不同的系统之间更容易进行有意义的比较。 |
+| <a id="p-fire-bench-rediscovery-260202905"></a>[FIRE-Bench: Evaluating AI Agents on the Rediscovery of Scientific Insights](https://proceedings.mlr.press/v306/wang26d.html) | ICML · 2026 | 以高层次机器学习研究问题为输入，检验智能体能否自主设计并执行实验，通过论断级评价重新发现已有实证结果。 |
 | <a id="p-who-guards-the-benchmarks-automated-auditing-of-8a73ee"></a>[Who Guards the Benchmarks? Automated Auditing of LLM Agent Benchmarks](https://arxiv.org/abs/2604.24955) | COLM · 2026 | 提出 BenchGuard，联合审计基准的任务说明、数据和评估代码，识别可能扭曲科学智能体测评结果的缺陷。 |
 
 [返回目录](#contents)

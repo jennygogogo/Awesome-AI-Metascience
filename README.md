@@ -9,9 +9,9 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-[![Publications](https://img.shields.io/badge/Publications-193-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-198-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-22-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--18-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--22-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,16 +30,16 @@ This repository brings together research and resources on AI’s effects on scie
 <a id="updates"></a>
 ## Updates
 
-- **2026-12-18** — **193 publications** and **22 resource entries**.
+- **2026-12-22** — **198 publications** and **22 resource entries**.
 
 <a id="contents"></a>
 ## Contents
 
 | Research area | Publications |
 | --- | ---: |
-| [How AI changes science](#impact) | 59 |
+| [How AI changes science](#impact) | 63 |
 | [AI for scientific evaluation](#evaluation) | 65 |
-| [Scientific agents and research capabilities](#capabilities) | 37 |
+| [Scientific agents and research capabilities](#capabilities) | 38 |
 | [AI methods and data for metascience](#methods) | 22 |
 | [Foundations of metascience and research measurement](#foundations) | 10 |
 
@@ -77,8 +77,10 @@ Evidence on how researchers use AI, and what changes in scientific work, knowled
 | <a id="p-generative-artificial-intelligence-genai-in-the-4b59d7"></a>[Generative Artificial Intelligence (GenAI) in the research process – A survey of researchers’ practices and perceptions](https://doi.org/10.1016/j.techsoc.2025.102813)<br>[Data](https://doi.org/10.17605/OSF.IO/6HTFS) | Technology in Society · 2025 | Surveys Danish researchers about 32 uses of generative AI across the research process and how they judge the integrity of those practices. |
 | <a id="p-harnessing-gpt-for-enhanced-academic-writing-evi-97292c"></a>[Harnessing GPT for Enhanced Academic Writing: Evidence from a Field Experiment with Early-Career Researchers in the Social Sciences](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5313034) | SSRN · 2025<br>Preprint | A small randomized writing experiment with 22 early-career social scientists finds gains in clarity and coherence, with no detected gains in the other assessed dimensions. |
 | <a id="p-quantifying-large-language-model-usage-in-scient-df18ed"></a>[Quantifying large language model usage in scientific papers](https://www.nature.com/articles/s41562-025-02273-8)<br>[Code](https://github.com/Weixin-Liang/Mapping-the-Increasing-Use-of-LLMs-in-Scientific-Papers) | Nature Human Behaviour · 2025 | Estimates the prevalence of LLM-assisted writing from population-level vocabulary shifts across preprints and published papers. |
-| <a id="p-ai-in-science-early-insights-b3bad0"></a>[AI in Science: Early Insights](https://arxiv.org/abs/2609.28504) | arXiv · 2026<br>Preprint | Combines Gemini usage records, a catalogue of scientific AI models and a scientist survey to study tasks, self-reported time savings and emerging bottlenecks. |
+| <a id="p-ai-for-scientific-discovery-claude-2026-05"></a>[AI for scientific discovery: How researchers use Claude](https://www.anthropic.com/research/working-papers/2026-05) | Anthropic Institute Working Paper 2026-05 · 2026<br>Preprint | Uses Claude and Claude Code research-session records and a researcher survey to characterize disciplinary and task-level AI use and model potential research acceleration. |
+| <a id="p-ai-in-science-early-insights-b3bad0"></a>[AI in Science: Early Insights](https://arxiv.org/abs/2609.28504) | arXiv · 2026<br>Preprint | Combines Gemini interactions, Antigravity agent trajectories, specialized AI tool inventory and a scientist survey to examine task complementarity, reported productivity and verification bottlenecks. |
 | <a id="p-artificial-intelligence-in-academic-research-ado-43af14"></a>[Artificial intelligence in academic research: Adoption, productivity, and skill perceptions](https://doi.org/10.1016/j.techsoc.2026.103536) | Technology in Society · 2026 | Surveys 5,938 Italian academics about AI use across research stages, its association with productivity and perceived changes in research skills. |
+| <a id="p-converging-evidence-ai-research-practices-261231175"></a>[Converging Evidence for AI's Role in Reshaping Empirical Research Practices](https://arxiv.org/abs/2612.31175) | arXiv · 2026<br>Preprint | Combines longitudinal preprint and review analyses with matched agent experiments to examine shifts in statistical methods, preregistration claims and reviewer recommendations, including signs of improved reporting and weaker verifiable preregistration. |
 | <a id="p-how-heavily-are-phd-students-offloading-their-sc-6a11aa"></a>[How Heavily Are PhD Students Offloading Their Scientific Writing to AI? Evidence from US STEM PhD Dissertations](https://www.nber.org/papers/w35859) | NBER Working Paper 35859 · 2026<br>Preprint | Links detected AI-writing signals in US STEM dissertations to graduate characteristics and subsequent careers, with observational rather than causal evidence. |
 | <a id="p-science-at-the-frontier-how-scientists-use-chatg-9cd786"></a>[Science at the Frontier: How Scientists Use ChatGPT](https://openai.com/index/science-at-the-frontier/) | OpenAI research report · 2026<br>Report | Studies scientists’ ChatGPT use across research tasks and reports their perceived time savings and expectations for discovery. |
 | <a id="p-the-diffusion-of-artificial-intelligence-methods-55a11a"></a>[The diffusion of artificial intelligence methods in scientific research: growth pattern, disciplinary variation, and task alignment](https://doi.org/10.1016/j.joi.2026.101858) | Journal of Informetrics · 2026 | Connects the diffusion of AI methods across disciplines with the research tasks in which those methods are used. |
@@ -100,6 +102,7 @@ Evidence on how researchers use AI, and what changes in scientific work, knowled
 | <a id="p-generative-ai-adoption-and-scientific-output-qua-3a123a"></a>[Generative AI adoption and scientific output: Quasi-experimental evidence on heterogeneous changes across 26 disciplines](https://doi.org/10.1016/j.joi.2026.101890)<br>[Data](https://doi.org/10.5281/zenodo.23478840) | Journal of Informetrics · 2026 | Finds heterogeneous field-level publication changes after ChatGPT, with no significant pooled increase and sensitivity to how AI adoption is measured. |
 | <a id="p-how-artificial-intelligence-shapes-science-evide-5bfb19"></a>[How Artificial Intelligence Shapes Science: Evidence from AlphaFold](https://www.nber.org/papers/w35143) | NBER Working Paper 35143 · 2026<br>Preprint | Examines how AlphaFold changed experimental structure determination and downstream research on previously understudied proteins. |
 | <a id="p-llms-and-the-organization-of-scientific-work-5af957"></a>[LLMs and the Organization of Scientific Work](https://arxiv.org/abs/2611.02996) | arXiv · 2026<br>Preprint | Uses CRediT statements to document narrower individual task portfolios and less overlap within scientific teams after ChatGPT, especially among newly formed teams. |
+| <a id="p-research-output-age-of-ai-iza19189"></a>[Research Output in the Age of AI: Early Evidence from Economics and the Social Sciences](https://www.iza.org/de/publications/dp/19189/research-output-in-the-age-of-ai-early-evidence-from-economics-and-the-social-sciences) | IZA Discussion Paper 19189 · 2026<br>Preprint | Tracks economics working-paper output and linked researcher records, documenting recent growth, differences across institutions and a rebound in single authorship around the spread of coding agents. |
 | <a id="p-scientific-discovery-in-the-age-of-ai-and-superc-9b4135"></a>[Scientific discovery in the age of AI and supercomputing](https://www.nature.com/articles/s41598-026-63438-7) | Scientific Reports · 2026 | Studies associations between AI, high-performance computing and scientific novelty, alongside unequal access to computing resources. |
 | <a id="p-scientific-production-in-the-era-of-large-langua-12fd1e"></a>[Scientific production in the era of large language models: Outcome-triggered treatment timing and spurious event-study dynamics](https://www.pnas.org/doi/10.1073/pnas.2618638123) | PNAS · 2026 | Shows how dating AI adoption from the first detected paper can create apparent productivity gains even when no causal effect exists. |
 
@@ -119,6 +122,7 @@ Evidence on how researchers use AI, and what changes in scientific work, knowled
 | <a id="p-citing-less-critically-llms-reshape-the-rhetoric-7080c2"></a>[Citing Less Critically: LLMs Reshape the Rhetoric and Reach of Scientific Citation](https://aclanthology.org/2026.emnlp-main.725/) | EMNLP · 2026 | Compares human and model-generated citation contexts, finding differences in critical stance, cited-paper visibility and author-network distance. |
 | <a id="p-how-ai-impacts-the-quest-for-knowledge-evidence-8f67fe"></a>[How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2](https://www.nber.org/papers/w36045) | NBER Working Paper 36045 · 2026<br>Preprint | Studies how AlphaFold2 prediction confidence relates to experiments that extend the protein-structure frontier versus deepen existing knowledge. |
 | <a id="p-llm-assisted-writing-deserves-empirical-evaluation"></a>[LLM-assisted writing deserves empirical evaluation](https://www.nature.com/articles/s41746-026-03556-8) | npj Digital Medicine · 2026<br>Perspective | Uses a SciBERT classifier to relate LLM-writing signals in 69,209 health-informatics papers to topic concentration, reference diversity and authorship; the comparisons are observational. |
+| <a id="p-many-ai-analysts-one-dataset-2606495123"></a>[Many AI analysts, one dataset: Navigating the agentic data science multiverse](https://doi.org/10.1073/pnas.2606495123)<br>[Code &amp; data](https://github.com/amazon-science/agentic-forking-path) | PNAS · 2026 | Across three fixed datasets and hypotheses, compares autonomous analysts under different models and prompt personas, revealing systematic variation in analytical choices and conclusions even after automated methodological screening. |
 | <a id="p-the-rise-of-large-language-models-and-the-direct-4c9df0"></a>[The rise of large language models and the direction and impact of US federal research funding](https://doi.org/10.1073/pnas.2601439123) | PNAS · 2026 | Links AI-writing signals in NSF and NIH proposals to similarity with prior awards, funding success and later scientific output. |
 | <a id="p-use-ai-to-heterogenize-science-330b54"></a>[Use AI to heterogenize science](https://www.nature.com/articles/s41562-026-02618-x) | Nature Human Behaviour · 2026<br>Perspective | Argues for using AI to broaden scientific variation and inquiry rather than reinforce familiar formulations and evaluation incentives. |
 
@@ -339,6 +343,7 @@ Systems that carry out parts of research, and studies that test what they can ac
 | <a id="p-paperbench-evaluating-ai-s-ability-to-replicate-34bd7a"></a>[PaperBench: Evaluating AI's Ability to Replicate AI Research](https://proceedings.mlr.press/v267/starace25a.html)<br>[Code](https://github.com/openai/preparedness) | ICML · 2025 | Measures whether agents can reproduce machine-learning papers from scratch using detailed, author-informed rubrics for the required implementations and results. |
 | <a id="p-scienceagentbench-toward-rigorous-assessment-of-ba3a11"></a>[ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery](https://proceedings.iclr.cc/paper_files/paper/2025/hash/f12b4df26344f3be803c06b555252efe-Abstract-Conference.html)<br>[Code](https://github.com/OSU-NLP-Group/ScienceAgentBench) | ICLR · 2025 | Tests whether agents can produce working analysis programs for research tasks drawn from published studies across several scientific disciplines. |
 | <a id="p-astabench-rigorous-benchmarking-of-ai-agents-wit-4454a6"></a>[AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite](https://arxiv.org/abs/2510.21652)<br>[Code](https://github.com/allenai/asta-bench) | ICLR · 2026 | Brings scientific agent tasks into a shared evaluation framework to make comparisons of tools, models and computational budgets more interpretable. |
+| <a id="p-fire-bench-rediscovery-260202905"></a>[FIRE-Bench: Evaluating AI Agents on the Rediscovery of Scientific Insights](https://proceedings.mlr.press/v306/wang26d.html) | ICML · 2026 | Tests whether research agents can recover established empirical findings from high-level ML research questions by designing and executing experiments and comparing claim-level conclusions. |
 | <a id="p-who-guards-the-benchmarks-automated-auditing-of-8a73ee"></a>[Who Guards the Benchmarks? Automated Auditing of LLM Agent Benchmarks](https://arxiv.org/abs/2604.24955) | COLM · 2026 | Introduces BenchGuard to audit benchmark instructions, data and evaluation code, revealing defects that can distort measured scientific-agent performance. |
 
 [Back to contents](#contents)
