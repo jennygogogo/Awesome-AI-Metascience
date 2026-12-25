@@ -11,7 +11,7 @@
 
 [![Publications](https://img.shields.io/badge/Publications-198-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-22-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--22-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--25-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,7 +30,7 @@ This repository brings together research and resources on AI’s effects on scie
 <a id="updates"></a>
 ## Updates
 
-- **2026-12-22** — **198 publications** and **22 resource entries**.
+- **2026-12-25** — **198 publications** and **22 resource entries**.
 
 <a id="contents"></a>
 ## Contents
@@ -161,7 +161,7 @@ Evidence on how researchers use AI, and what changes in scientific work, knowled
 | <a id="p-gpt-fabricated-scientific-papers-on-google-schol-dcedb1"></a>[GPT-fabricated scientific papers on Google Scholar: Key features, spread, and implications for preempting evidence manipulation](https://doi.org/10.37016/mr-2020-156)<br>[Data](https://doi.org/10.7910/DVN/WUVD8X) | Harvard Kennedy School Misinformation Review · 2024 | Examines suspect GPT-generated papers indexed by Google Scholar and how they circulate through the scholarly information system. |
 | <a id="p-evaluation-possibly-fabricated-references-pnas-2623869123"></a>[Evaluation of possibly fabricated references in 500,000 science, engineering, and computing papers](https://doi.org/10.1073/pnas.2623869123) | PNAS · 2026 | Audits references in a stratified sample of 500,000 papers with masked expert validation of flagged references, documenting temporal and disciplinary differences in unverifiable citations. |
 | <a id="p-ghostcite-a-large-scale-analysis-of-citation-val-43e6bd"></a>[GhostCite: A Large-Scale Analysis of Citation Validity in the Age of Large Language Models](https://arxiv.org/abs/2602.06718) | arXiv · 2026<br>Preprint | Combines model citation-generation tests, an audit of published papers and a researcher survey to study invalid scientific references. |
-| <a id="p-llm-hallucinations-in-the-wild-large-scale-evide-07d143"></a>[LLM hallucinations in the wild: Large-scale evidence from non-existent citations](https://arxiv.org/abs/2605.07723) | arXiv · 2026<br>Preprint | Audits references across large scholarly corpora to study non-existent citations and their associations with AI-writing signals and scientific credit. |
+| <a id="p-llm-hallucinations-in-the-wild-large-scale-evide-07d143"></a>[Large language model use distorts the scientific record with hallucinated citations](https://www.nature.com/articles/s41586-026-11457-9)<br>[Code &amp; data](https://zenodo.org/records/24733015) | Nature · 2026 | Audits four scholarly corpora encompassing 5.5 million papers, tracing the rise of non-existent references, their unequal attribution of credit and their persistence through existing safeguards. |
 
 [Back to contents](#contents)
 

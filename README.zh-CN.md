@@ -11,7 +11,7 @@
 
 [![Publications](https://img.shields.io/badge/Publications-198-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-22-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--22-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--25-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,7 +30,7 @@
 <a id="updates"></a>
 ## 更新
 
-- **2026-12-22** — 收录 **198 篇文献**及 **22 个资源入口**。
+- **2026-12-25** — 收录 **198 篇文献**及 **22 个资源入口**。
 
 <a id="contents"></a>
 ## 目录
@@ -161,7 +161,7 @@
 | <a id="p-gpt-fabricated-scientific-papers-on-google-schol-dcedb1"></a>[GPT-fabricated scientific papers on Google Scholar: Key features, spread, and implications for preempting evidence manipulation](https://doi.org/10.37016/mr-2020-156)<br>[数据](https://doi.org/10.7910/DVN/WUVD8X) | Harvard Kennedy School Misinformation Review · 2024 | 分析 Google Scholar 收录的疑似 GPT 生成论文及其在学术信息系统中的传播。 |
 | <a id="p-evaluation-possibly-fabricated-references-pnas-2623869123"></a>[Evaluation of possibly fabricated references in 500,000 science, engineering, and computing papers](https://doi.org/10.1073/pnas.2623869123) | PNAS · 2026 | 对50万篇分层抽样论文的参考文献开展核查，并对疑似问题引文进行盲法专家验证，分析无法核实的引文在时间和学科上的差异。 |
 | <a id="p-ghostcite-a-large-scale-analysis-of-citation-val-43e6bd"></a>[GhostCite: A Large-Scale Analysis of Citation Validity in the Age of Large Language Models](https://arxiv.org/abs/2602.06718) | arXiv · 2026<br>预印本 / 工作论文 | 结合模型生成引文测试、已发表论文审查和研究者调查，分析无效参考文献问题。 |
-| <a id="p-llm-hallucinations-in-the-wild-large-scale-evide-07d143"></a>[LLM hallucinations in the wild: Large-scale evidence from non-existent citations](https://arxiv.org/abs/2605.07723) | arXiv · 2026<br>预印本 / 工作论文 | 大规模审查学术参考文献，分析不存在的引文及其与 AI 写作信号、学术荣誉分配的关系。 |
+| <a id="p-llm-hallucinations-in-the-wild-large-scale-evide-07d143"></a>[Large language model use distorts the scientific record with hallucinated citations](https://www.nature.com/articles/s41586-026-11457-9)<br>[代码与数据](https://zenodo.org/records/24733015) | Nature · 2026 | 审查四个学术语料库共550万篇论文，追踪不存在的引文增长、学术荣誉分配偏差及其在现有审核机制下的残留。 |
 
 [返回目录](#contents)
 
