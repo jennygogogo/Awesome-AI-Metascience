@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-29",
   "scope": "AI and metascience: changes in science, assessment of scientific contributions, research capabilities, methods and selected foundations.",
   "counting": "Each publication is counted once. Known preprint/published versions are merged. Resource entries and reading-guide links do not create additional publications.",
   "verification": "Primary-source bibliographic and abstract/content checks, with per-record notes; not a claim of complete full-text reading, replication or exhaustive systematic coverage.",
@@ -5146,7 +5146,7 @@
       "venue": "Anthropic Institute Working Paper 2026-05",
       "publication_type": "preprint",
       "url": "https://www.anthropic.com/research/working-papers/2026-05",
-      "doi": null,
+      "doi": "10.3386/w36184",
       "arxiv_id": null,
       "category": "impact",
       "subcategory": "adoption",
@@ -5155,12 +5155,13 @@
       "source_urls": [
         "https://www.anthropic.com/research/working-papers/2026-05",
         "https://www.anthropic.com/research/working-papers/2026-05/ai-for-scientific-discovery-how-researchers-use-claude.md",
-        "https://www.anthropic.com/research/how-researchers-use-claude"
+        "https://www.anthropic.com/research/how-researchers-use-claude",
+        "https://www.nber.org/papers/w36184"
       ],
-      "verification_note": "Working paper dated 16 December 2026, official manuscript and classifier validation appendix checked. 207,000 research sessions and 528 surveyed scientists; validation on 5,000 synthetic transcripts and comparison of two field signals. Company-specific sample, no ground-truth real-session labels, survey selection and modeled acceleration rather than realized causal effect.",
+      "verification_note": "Working paper dated 16 December 2026, official manuscript and classifier validation appendix checked. 207,000 research sessions and 528 surveyed scientists; validation on 5,000 synthetic transcripts and comparison of two field signals. Company-specific sample, no ground-truth real-session labels, survey selection and modeled acceleration rather than realized causal effect. NBER Working Paper 36184 is a parallel working-paper record with matching authors, title, sample and abstract; not a formal publication.",
       "code_url": null,
       "data_url": null,
-      "verified_on": "2026-12-22",
+      "verified_on": "2026-12-29",
       "id": "p-ai-for-scientific-discovery-claude-2026-05",
       "tags": [
         "impact",
@@ -5191,6 +5192,62 @@
       "tags": [
         "impact",
         "productivity"
+      ]
+    },
+    {
+      "title": "Do AI Reviewers Converge? Diversity Collapse in Model-Generated Peer Review",
+      "year": 2026,
+      "venue": "Findings of EMNLP",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1035/",
+      "doi": "10.18653/2026.findings-emnlp.1035",
+      "arxiv_id": "2612.12922",
+      "category": "evaluation",
+      "subcategory": "reliability",
+      "summary_en": "Compares 1,943 human and 10,172 model-generated reviews of 509 ICLR papers, finding more praise and cross-paper semantic similarity in model reviews, with partial mitigation by specialized tools.",
+      "summary_zh": "比较509篇 ICLR 论文的1,943份人工评审与10,172份模型评审，发现模型更偏向赞扬、跨论文评审语义更趋同，专用工具可部分缓解。",
+      "source_urls": [
+        "https://aclanthology.org/2026.findings-emnlp.1035/",
+        "https://aclanthology.org/2026.findings-emnlp.1035.pdf",
+        "https://arxiv.org/abs/2612.12922"
+      ],
+      "verification_note": "Official proceedings and full paper checked, including sections 4–5 and limitations. Five models and four prompts; expert validation of 25 general-model reviews and additional specialist-tool reviews is limited; text similarity does not establish convergence of actual publication decisions. Single English ML conference dataset.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-29",
+      "id": "p-do-ai-reviewers-converge-2026-emnlp-1035",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ]
+    },
+    {
+      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2612.41229",
+      "doi": null,
+      "arxiv_id": "2612.41229",
+      "category": "evaluation",
+      "subcategory": "reliability",
+      "summary_en": "Uses 117 matched manuscript triples and five LLM reviewers to find modest, reviewer-dependent rating advantages for neutral and acceptance-maximizing rewrites, with content equivalence assessed by models rather than human experts.",
+      "summary_zh": "基于117组配对稿件和五种 LLM 评审模型，发现中性润色和以录用为目标的改写均具有较小且依赖模型的评分优势；内容等价性由模型而非人类专家审核。",
+      "source_urls": [
+        "https://arxiv.org/abs/2612.41229",
+        "https://arxiv.org/html/2612.41229v1",
+        "https://github.com/12869741/AIRBench"
+      ],
+      "verification_note": "Author full text checked, including matched design, paper-level bootstrap, non-auditor reviewer analysis, attrition and repeated-call sensitivity. No matched human reviewer arm, single retained rewrite per condition, pre-ChatGPT source as proxy, model-audited equivalence, text-only protocol; not evidence of actual acceptance or a bias unique to AI reviewers. Author links code/data and repository existence verified.",
+      "code_url": "https://github.com/12869741/AIRBench",
+      "data_url": "https://github.com/12869741/AIRBench",
+      "verified_on": "2026-12-29",
+      "id": "p-do-llm-reviewers-favor-llm-rewritten-papers-2612-41229",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "impact",
+        "publishing"
       ]
     }
   ]

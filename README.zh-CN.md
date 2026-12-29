@@ -9,9 +9,9 @@
 
 [English](README.md) · **简体中文**
 
-[![Publications](https://img.shields.io/badge/Publications-198-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-200-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-22-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--25-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--29-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,7 +30,7 @@
 <a id="updates"></a>
 ## 更新
 
-- **2026-12-25** — 收录 **198 篇文献**及 **22 个资源入口**。
+- **2026-12-29** — 收录 **200 篇文献**及 **22 个资源入口**。
 
 <a id="contents"></a>
 ## 目录
@@ -38,7 +38,7 @@
 | 方向 | 文献数 |
 | --- | ---: |
 | [AI 如何改变科学](#impact) | 63 |
-| [AI 理解、测量与评价科学贡献](#evaluation) | 65 |
+| [AI 理解、测量与评价科学贡献](#evaluation) | 67 |
 | [科研智能体与科学发现能力](#capabilities) | 38 |
 | [科学学研究的 AI 方法与数据](#methods) | 22 |
 | [科学学与科研测量基础](#foundations) | 10 |
@@ -247,6 +247,8 @@ AI 能否判断研究质量、新颖性、影响力与证据强度？这里既�
 | <a id="p-research-evaluation-with-chatgpt-is-it-age-count-34c1ac"></a>[Research evaluation with ChatGPT: is it age, country, length, or field biased?](https://link.springer.com/article/10.1007/s11192-025-05393-0) | Scientometrics · 2025 | 在 117,650 篇论文中考察发表年份、学科、国家和摘要长度与 ChatGPT 质量评分的关系。 |
 | <a id="p-author-metadata-affects-large-language-model-sco-7f62d6"></a>[Author metadata affects Large Language Model scores in scientific peer review](https://link.springer.com/article/10.1007/s44163-026-02268-y)<br>[代码与数据](https://github.com/rospocher/contextual-bias-in-llm-manuscript-evaluation) | Discover Artificial Intelligence · 2026 | 固定 80 篇论文内容，改变作者身份、机构和引文履历，测量评分及候选名单的变化。 |
 | <a id="p-bias-and-reliability-of-ai-based-peer-review-a-c-53ed22"></a>[Bias and Reliability of AI-Based Peer Review: A Comparative Study of ChatGPT and Claude Evaluating Scientific Abstracts](https://link.springer.com/article/10.1007/s11606-026-10806-8) | Journal of General Internal Medicine · 2026 | 替换虚构作者身份并重复评价 50 篇医学摘要，检验身份效应和评分可重复性。 |
+| <a id="p-do-ai-reviewers-converge-2026-emnlp-1035"></a>[Do AI Reviewers Converge? Diversity Collapse in Model-Generated Peer Review](https://aclanthology.org/2026.findings-emnlp.1035/) | Findings of EMNLP · 2026 | 比较509篇 ICLR 论文的1,943份人工评审与10,172份模型评审，发现模型更偏向赞扬、跨论文评审语义更趋同，专用工具可部分缓解。 |
+| <a id="p-do-llm-reviewers-favor-llm-rewritten-papers-2612-41229"></a>[Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites](https://arxiv.org/abs/2612.41229)<br>[代码与数据](https://github.com/12869741/AIRBench) | arXiv · 2026<br>预印本 / 工作论文 | 基于117组配对稿件和五种 LLM 评审模型，发现中性润色和以录用为目标的改写均具有较小且依赖模型的评分优势；内容等价性由模型而非人类专家审核。 |
 | <a id="p-generative-ai-bias-against-scientific-novelty-a-0f1ee4"></a>[Generative AI bias against scientific novelty: a cautionary tale from a small-sample evaluation of research proposals](https://doi.org/10.1007/s11192-026-05792-x) | Scientometrics · 2026 | 比较 GPT-4o 对 139 份申请书的排序与专家评分、资助决定，发现分歧更多出现在专家认为较新颖的申请上。 |
 | <a id="p-hallupeer-taxonomy-driven-benchmark-scientific-peer-reviews"></a>[HalluPeer: A Taxonomy-driven Benchmark for Detecting Hallucinations in Scientific Peer Reviews](https://aclanthology.org/2026.findings-emnlp.1765/)<br>[代码](https://github.com/Lin-TzuLing/HalluPeer) | Findings of EMNLP · 2026 | 结合受控合成错误与独立人工标注的真实审稿意见，评测基于论文原文的评审幻觉检测，揭示召回率与误报率之间的权衡。 |
 | <a id="p-justice-in-judgment-unveiling-hidden-bias-in-llm-545414"></a>[Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews](https://aclanthology.org/2026.findings-acl.14/) | Findings of ACL · 2026 | 保持论文内容不变、替换作者信息，检验机构、性别、资历与发表记录对评审的影响。 |

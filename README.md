@@ -9,9 +9,9 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-[![Publications](https://img.shields.io/badge/Publications-198-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-200-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-22-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--25-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--29-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,7 +30,7 @@ This repository brings together research and resources on AI’s effects on scie
 <a id="updates"></a>
 ## Updates
 
-- **2026-12-25** — **198 publications** and **22 resource entries**.
+- **2026-12-29** — **200 publications** and **22 resource entries**.
 
 <a id="contents"></a>
 ## Contents
@@ -38,7 +38,7 @@ This repository brings together research and resources on AI’s effects on scie
 | Research area | Publications |
 | --- | ---: |
 | [How AI changes science](#impact) | 63 |
-| [AI for scientific evaluation](#evaluation) | 65 |
+| [AI for scientific evaluation](#evaluation) | 67 |
 | [Scientific agents and research capabilities](#capabilities) | 38 |
 | [AI methods and data for metascience](#methods) | 22 |
 | [Foundations of metascience and research measurement](#foundations) | 10 |
@@ -247,6 +247,8 @@ Novelty, disruption, citation impact and expert judgement are different targets.
 | <a id="p-research-evaluation-with-chatgpt-is-it-age-count-34c1ac"></a>[Research evaluation with ChatGPT: is it age, country, length, or field biased?](https://link.springer.com/article/10.1007/s11192-025-05393-0) | Scientometrics · 2025 | Examines how article year, field, country, and abstract length relate to ChatGPT quality scores across 117,650 papers. |
 | <a id="p-author-metadata-affects-large-language-model-sco-7f62d6"></a>[Author metadata affects Large Language Model scores in scientific peer review](https://link.springer.com/article/10.1007/s44163-026-02268-y)<br>[Code &amp; data](https://github.com/rospocher/contextual-bias-in-llm-manuscript-evaluation) | Discover Artificial Intelligence · 2026 | Holds 80 manuscripts fixed while varying author identities, institutions, and citation profiles to measure changes in scores and shortlists. |
 | <a id="p-bias-and-reliability-of-ai-based-peer-review-a-c-53ed22"></a>[Bias and Reliability of AI-Based Peer Review: A Comparative Study of ChatGPT and Claude Evaluating Scientific Abstracts](https://link.springer.com/article/10.1007/s11606-026-10806-8) | Journal of General Internal Medicine · 2026 | Varies fictional author identities and repeats ratings of 50 medical abstracts to examine identity effects and reproducibility. |
+| <a id="p-do-ai-reviewers-converge-2026-emnlp-1035"></a>[Do AI Reviewers Converge? Diversity Collapse in Model-Generated Peer Review](https://aclanthology.org/2026.findings-emnlp.1035/) | Findings of EMNLP · 2026 | Compares 1,943 human and 10,172 model-generated reviews of 509 ICLR papers, finding more praise and cross-paper semantic similarity in model reviews, with partial mitigation by specialized tools. |
+| <a id="p-do-llm-reviewers-favor-llm-rewritten-papers-2612-41229"></a>[Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites](https://arxiv.org/abs/2612.41229)<br>[Code & data](https://github.com/12869741/AIRBench) | arXiv · 2026<br>Preprint | Uses 117 matched manuscript triples and five LLM reviewers to find modest, reviewer-dependent rating advantages for neutral and acceptance-maximizing rewrites, with content equivalence assessed by models rather than human experts. |
 | <a id="p-generative-ai-bias-against-scientific-novelty-a-0f1ee4"></a>[Generative AI bias against scientific novelty: a cautionary tale from a small-sample evaluation of research proposals](https://doi.org/10.1007/s11192-026-05792-x) | Scientometrics · 2026 | Compares GPT-4o rankings with expert scores and funding decisions for 139 proposals, finding that disagreement concentrates on proposals experts rate as more novel. |
 | <a id="p-hallupeer-taxonomy-driven-benchmark-scientific-peer-reviews"></a>[HalluPeer: A Taxonomy-driven Benchmark for Detecting Hallucinations in Scientific Peer Reviews](https://aclanthology.org/2026.findings-emnlp.1765/)<br>[Code](https://github.com/Lin-TzuLing/HalluPeer) | Findings of EMNLP · 2026 | Benchmarks paper-grounded review hallucination detection using controlled synthetic errors and independently annotated authentic reviews, exposing a recall–false-positive tradeoff. |
 | <a id="p-justice-in-judgment-unveiling-hidden-bias-in-llm-545414"></a>[Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews](https://aclanthology.org/2026.findings-acl.14/) | Findings of ACL · 2026 | Changes author metadata while holding papers fixed to test affiliation, gender, seniority, and publication-history effects. |
