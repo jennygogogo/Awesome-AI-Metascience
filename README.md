@@ -9,9 +9,9 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-[![Publications](https://img.shields.io/badge/Publications-200-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-202-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-22-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--29-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2027--01--01-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,7 +30,7 @@ This repository brings together research and resources on AI’s effects on scie
 <a id="updates"></a>
 ## Updates
 
-- **2026-12-29** — **200 publications** and **22 resource entries**.
+- **2027-01-01** — **202 publications** and **22 resource entries**.
 
 <a id="contents"></a>
 ## Contents
@@ -38,7 +38,7 @@ This repository brings together research and resources on AI’s effects on scie
 | Research area | Publications |
 | --- | ---: |
 | [How AI changes science](#impact) | 63 |
-| [AI for scientific evaluation](#evaluation) | 67 |
+| [AI for scientific evaluation](#evaluation) | 69 |
 | [Scientific agents and research capabilities](#capabilities) | 38 |
 | [AI methods and data for metascience](#methods) | 22 |
 | [Foundations of metascience and research measurement](#foundations) | 10 |
@@ -256,6 +256,7 @@ Novelty, disruption, citation impact and expert judgement are different targets.
 | <a id="p-large-language-models-as-peer-reviewers-prompt-s-7baa99"></a>[Large Language Models as Peer Reviewers: Prompt Sensitivity and Model-Dependent Reproducibility](https://doi.org/10.1016/j.acra.2026.04.046) | Academic Radiology · 2026 | Repeats reviews of 15 radiology papers across models and prompts to distinguish decision stability from grounded critique. |
 | <a id="p-llm-as-a-reviewer-benchmarking-their-ability-div-c77eff"></a>[LLM-as-a-Reviewer: Benchmarking Their Ability, Divergence, and Prompt Injection Resistance as Paper Reviewers](https://arxiv.org/abs/2605.25415) | arXiv · 2026<br>Preprint | Benchmarks rating calibration, differences from human reviews, and resistance to hidden prompt injection across 898 papers. |
 | <a id="p-praib-peer-review-ai-benchmark-of-behaviour-of-l-d606f9"></a>[PRAIB: Peer Review AI Benchmark of Behaviour of LLM-Assisted Reviewing](https://arxiv.org/abs/2605.29815) | arXiv · 2026<br>Preprint | Compares model and human reviewing behavior through specificity, style, ratings, and coverage of concrete weaknesses. |
+| <a id="p-prestige-over-merit-2509-15122"></a>[Prestige over merit: an adapted audit of LLM bias in peer review](https://doi.org/10.1038/s41598-026-75468-2)<br>[Code](https://github.com/AntJam-Howell/LLM_PeerReview_Publishing_Bias) · [Data](https://zenodo.org/records/18598214) | Scientific Reports · 2026 | Randomizes author identities on ten identical manuscripts and finds that GPT-4o-mini assigns lower quality scores and slightly more rejection recommendations to lower-prestige affiliations. |
 | <a id="p-style-over-substance-linguistic-bias-in-llm-base-4bce67"></a>[Style over Substance? Linguistic Bias in LLM-based Peer Review](https://arxiv.org/abs/2610.35254) | arXiv · 2026<br>Preprint | Rewrites linguistic style while aiming to preserve scientific content, testing whether reviewers reward confident rhetoric. |
 
 <a id="evaluation-benchmarks"></a>
@@ -267,6 +268,7 @@ Novelty, disruption, citation impact and expert judgement are different targets.
 | <a id="p-nlpeer-a-unified-resource-for-the-computational-58f8bd"></a>[NLPeer: A Unified Resource for the Computational Study of Peer Review](https://aclanthology.org/2023.acl-long.277/)<br>[Code](https://github.com/UKPLab/nlpeer) | ACL · 2023 | Combines papers and reviews across venues with structured text, metadata and version information. |
 | <a id="p-can-ai-validate-science-benchmarking-llms-on-cla-442d60"></a>[Can AI Validate Science? Benchmarking LLMs on Claim →Evidence Reasoning in AI Papers](https://aclanthology.org/2025.ijcnlp-long.127/) | IJCNLP–AACL · 2025 | Introduces CLAIM-BENCH to test whether models can identify scientific claims and connect them to supporting evidence distributed across a paper. |
 | <a id="p-claimcheck-how-grounded-are-llm-critiques-of-sci-4d4bac"></a>[CLAIMCHECK: How Grounded are LLM Critiques of Scientific Papers?](https://aclanthology.org/2025.findings-emnlp.1185/) | Findings of EMNLP · 2025 | Links expert-annotated review weaknesses to the claims they challenge, testing whether model criticism is grounded in the paper. |
+| <a id="p-cooked-data-clean-report-2612-49090"></a>[Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results](https://arxiv.org/abs/2612.49090)<br>[Code](https://github.com/xi-xiaoran/cookedbench) · [Data](https://huggingface.co/datasets/xi-xiaoran/cookedbench) | arXiv · 2026<br>Preprint / working paper | Tests 14 models on controlled alterations of scientific result tables and unaltered controls, finding much weaker detection of implausible numerical patterns than arithmetic contradictions. |
 | <a id="p-paperaudit-bench-benchmarking-error-detection-in-3a628c"></a>[PaperAudit-Bench: Benchmarking Error Detection in Research Papers for Critical Automated Peer Review](https://aclanthology.org/2026.emnlp-main.474/)<br>[Code &amp; data](https://github.com/TU2021/PaperAudit) | EMNLP · 2026 | Inserts controlled scientific errors into 220 AI/ML papers to test error detection and whether manuscript-grounded evidence improves automated reviews. |
 | <a id="p-reviewbench-an-extensible-framework-for-benchmar-001fd3"></a>[ReviewBench: An Extensible Framework for Benchmarking Human and AI Manuscript Review](https://www.biorxiv.org/content/10.64898/2026.04.17.719279v1)<br>[Code &amp; data](https://github.com/researchbites/reviewbench) | bioRxiv · 2026<br>Preprint | Offers a cross-venue framework for comparing review structure, claim alignment, impact, and types of criticism. |
 | <a id="p-the-scientific-research-taste-benchmark-scitaste-6fefe1"></a>[The Scientific Research Taste Benchmark (SciTaste-Bench): A Multi-Disciplinary Benchmark for Assessing Large Language Models' Judgment of Research Taste in Scientific Papers](https://arxiv.org/abs/2610.28653)<br>[Code &amp; data](https://huggingface.co/datasets/skylenage/SciTaste-benchmark) | arXiv · 2026<br>Preprint | Tests research-value judgments across six fields against a composite of bibliometric indicators, without independent expert labels. |

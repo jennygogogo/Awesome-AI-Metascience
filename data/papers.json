@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "scope": "AI and metascience: changes in science, assessment of scientific contributions, research capabilities, methods and selected foundations.",
   "counting": "Each publication is counted once. Known preprint/published versions are merged. Resource entries and reading-guide links do not create additional publications.",
   "verification": "Primary-source bibliographic and abstract/content checks, with per-record notes; not a claim of complete full-text reading, replication or exhaustive systematic coverage.",
@@ -5248,6 +5248,64 @@
         "reliability",
         "impact",
         "publishing"
+      ]
+    },
+    {
+      "title": "Prestige over merit: an adapted audit of LLM bias in peer review",
+      "year": 2026,
+      "venue": "Scientific Reports",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1038/s41598-026-75468-2",
+      "doi": "10.1038/s41598-026-75468-2",
+      "arxiv_id": "2509.15122",
+      "category": "evaluation",
+      "subcategory": "reliability",
+      "summary_en": "Randomizes author identities on ten identical manuscripts and finds that GPT-4o-mini assigns lower quality scores and slightly more rejection recommendations to lower-prestige affiliations.",
+      "summary_zh": "在10篇固定稿件上随机改变作者身份，发现 GPT-4o-mini 对低声望机构署名给出较低质量评分及略多拒稿建议。",
+      "source_urls": [
+        "https://www.nature.com/articles/s41598-026-75468-2",
+        "https://arxiv.org/abs/2509.15122",
+        "https://github.com/AntJam-Howell/LLM_PeerReview_Publishing_Bias",
+        "https://zenodo.org/records/18598214"
+      ],
+      "verification_note": "Version of record published 21 December 2026; indexed publisher methods, outcomes, significance statement and data availability checked. Same title and authors as 2025 arXiv preprint. Randomized identity cues, manuscript fixed effects and author-name clustered standard errors; 402,500 responses from repeated assessments of only ten PNAS manuscripts, one evaluation model, synthetic names and affiliations, simulated editorial/reviewer outcomes, not actual decisions. Lower-prestige affiliation raised reviewer rejection by about 0.5 percentage points; no significant desk-rejection difference. Author code repository exists; data link from publisher, files not executed.",
+      "code_url": "https://github.com/AntJam-Howell/LLM_PeerReview_Publishing_Bias",
+      "data_url": "https://zenodo.org/records/18598214",
+      "verified_on": "2027-01-01",
+      "id": "p-prestige-over-merit-2509-15122",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "peer-review"
+      ]
+    },
+    {
+      "title": "Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results",
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2612.49090",
+      "doi": null,
+      "arxiv_id": "2612.49090",
+      "category": "evaluation",
+      "subcategory": "benchmarks",
+      "summary_en": "Tests 14 models on controlled alterations of scientific result tables and unaltered controls, finding much weaker detection of implausible numerical patterns than arithmetic contradictions.",
+      "summary_zh": "利用受控修改的科研结果表及未修改对照评测14种模型，发现模型识别异常数值模式的能力远弱于识别算术矛盾。",
+      "source_urls": [
+        "https://arxiv.org/abs/2612.49090",
+        "https://arxiv.org/html/2612.49090v1",
+        "https://github.com/xi-xiaoran/cookedbench",
+        "https://huggingface.co/datasets/xi-xiaoran/cookedbench"
+      ],
+      "verification_note": "Author full text, construction, scoring, source-table clustered bootstrap and limitations checked. 240 altered items and 120 unaltered controls from published tables and author-run experiments; labels programmatically verified. Text-only, no code execution, one call per model/item/prompt, synthetic defects, published controls not proven free of errors; not evidence of actual research misconduct or performance of tool-augmented systems. Author repository exists; code and dataset not executed.",
+      "code_url": "https://github.com/xi-xiaoran/cookedbench",
+      "data_url": "https://huggingface.co/datasets/xi-xiaoran/cookedbench",
+      "verified_on": "2027-01-01",
+      "id": "p-cooked-data-clean-report-2612-49090",
+      "tags": [
+        "evaluation",
+        "benchmarks",
+        "evidence"
       ]
     }
   ]

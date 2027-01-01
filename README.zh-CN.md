@@ -9,9 +9,9 @@
 
 [English](README.md) · **简体中文**
 
-[![Publications](https://img.shields.io/badge/Publications-200-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-202-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-22-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--29-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2027--01--01-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,7 +30,7 @@
 <a id="updates"></a>
 ## 更新
 
-- **2026-12-29** — 收录 **200 篇文献**及 **22 个资源入口**。
+- **2027-01-01** — 收录 **202 篇文献**及 **22 个资源入口**。
 
 <a id="contents"></a>
 ## 目录
@@ -38,7 +38,7 @@
 | 方向 | 文献数 |
 | --- | ---: |
 | [AI 如何改变科学](#impact) | 63 |
-| [AI 理解、测量与评价科学贡献](#evaluation) | 67 |
+| [AI 理解、测量与评价科学贡献](#evaluation) | 69 |
 | [科研智能体与科学发现能力](#capabilities) | 38 |
 | [科学学研究的 AI 方法与数据](#methods) | 22 |
 | [科学学与科研测量基础](#foundations) | 10 |
@@ -256,6 +256,7 @@ AI 能否判断研究质量、新颖性、影响力与证据强度？这里既�
 | <a id="p-large-language-models-as-peer-reviewers-prompt-s-7baa99"></a>[Large Language Models as Peer Reviewers: Prompt Sensitivity and Model-Dependent Reproducibility](https://doi.org/10.1016/j.acra.2026.04.046) | Academic Radiology · 2026 | 在不同模型和提示下重复评审 15 篇放射学论文，区分决定的稳定性与批评是否有原文依据。 |
 | <a id="p-llm-as-a-reviewer-benchmarking-their-ability-div-c77eff"></a>[LLM-as-a-Reviewer: Benchmarking Their Ability, Divergence, and Prompt Injection Resistance as Paper Reviewers](https://arxiv.org/abs/2605.25415) | arXiv · 2026<br>预印本 / 工作论文 | 在 898 篇论文上评测评分校准、与人工评审的差异，以及对隐藏提示注入的抵抗能力。 |
 | <a id="p-praib-peer-review-ai-benchmark-of-behaviour-of-l-d606f9"></a>[PRAIB: Peer Review AI Benchmark of Behaviour of LLM-Assisted Reviewing](https://arxiv.org/abs/2605.29815) | arXiv · 2026<br>预印本 / 工作论文 | 从具体程度、语言风格、评分和对具体缺陷的覆盖，比较模型与人工评审行为。 |
+| <a id="p-prestige-over-merit-2509-15122"></a>[Prestige over merit: an adapted audit of LLM bias in peer review](https://doi.org/10.1038/s41598-026-75468-2)<br>[代码](https://github.com/AntJam-Howell/LLM_PeerReview_Publishing_Bias) · [数据](https://zenodo.org/records/18598214) | Scientific Reports · 2026 | 在10篇固定稿件上随机改变作者身份，发现 GPT-4o-mini 对低声望机构署名给出较低质量评分及略多拒稿建议。 |
 | <a id="p-style-over-substance-linguistic-bias-in-llm-base-4bce67"></a>[Style over Substance? Linguistic Bias in LLM-based Peer Review](https://arxiv.org/abs/2610.35254) | arXiv · 2026<br>预印本 / 工作论文 | 在尽量保留科学内容的前提下改变语言风格，测试模型评审是否偏爱自信的表达。 |
 
 <a id="evaluation-benchmarks"></a>
@@ -267,6 +268,7 @@ AI 能否判断研究质量、新颖性、影响力与证据强度？这里既�
 | <a id="p-nlpeer-a-unified-resource-for-the-computational-58f8bd"></a>[NLPeer: A Unified Resource for the Computational Study of Peer Review](https://aclanthology.org/2023.acl-long.277/)<br>[代码](https://github.com/UKPLab/nlpeer) | ACL · 2023 | 整合不同发表渠道的论文与评审，并提供结构化文本、元数据和版本信息。 |
 | <a id="p-can-ai-validate-science-benchmarking-llms-on-cla-442d60"></a>[Can AI Validate Science? Benchmarking LLMs on Claim →Evidence Reasoning in AI Papers](https://aclanthology.org/2025.ijcnlp-long.127/) | IJCNLP–AACL · 2025 | 提出 CLAIM-BENCH，检验模型能否识别论文中的科学论断，并将其与分散在全文中的支持证据对应起来。 |
 | <a id="p-claimcheck-how-grounded-are-llm-critiques-of-sci-4d4bac"></a>[CLAIMCHECK: How Grounded are LLM Critiques of Scientific Papers?](https://aclanthology.org/2025.findings-emnlp.1185/) | Findings of EMNLP · 2025 | 将专家标注的评审缺陷与所质疑的论文主张关联，检验模型批评是否有论文证据支撑。 |
+| <a id="p-cooked-data-clean-report-2612-49090"></a>[Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results](https://arxiv.org/abs/2612.49090)<br>[代码](https://github.com/xi-xiaoran/cookedbench) · [数据](https://huggingface.co/datasets/xi-xiaoran/cookedbench) | arXiv · 2026<br>预印本 / 工作论文 | 利用受控修改的科研结果表及未修改对照评测14种模型，发现模型识别异常数值模式的能力远弱于识别算术矛盾。 |
 | <a id="p-paperaudit-bench-benchmarking-error-detection-in-3a628c"></a>[PaperAudit-Bench: Benchmarking Error Detection in Research Papers for Critical Automated Peer Review](https://aclanthology.org/2026.emnlp-main.474/)<br>[代码与数据](https://github.com/TU2021/PaperAudit) | EMNLP · 2026 | 在 220 篇 AI/ML 论文中加入受控错误，检验模型找错的能力，以及基于原文证据的分析能否改进自动评审。 |
 | <a id="p-reviewbench-an-extensible-framework-for-benchmar-001fd3"></a>[ReviewBench: An Extensible Framework for Benchmarking Human and AI Manuscript Review](https://www.biorxiv.org/content/10.64898/2026.04.17.719279v1)<br>[代码与数据](https://github.com/researchbites/reviewbench) | bioRxiv · 2026<br>预印本 / 工作论文 | 提供跨发表渠道的比较框架，分析评审结构、与论文主张的对应、影响及批评类型。 |
 | <a id="p-the-scientific-research-taste-benchmark-scitaste-6fefe1"></a>[The Scientific Research Taste Benchmark (SciTaste-Bench): A Multi-Disciplinary Benchmark for Assessing Large Language Models' Judgment of Research Taste in Scientific Papers](https://arxiv.org/abs/2610.28653)<br>[代码与数据](https://huggingface.co/datasets/skylenage/SciTaste-benchmark) | arXiv · 2026<br>预印本 / 工作论文 | 以六个学科的论文检验研究价值判断，参照科学计量综合分数，尚无独立专家标签。 |
